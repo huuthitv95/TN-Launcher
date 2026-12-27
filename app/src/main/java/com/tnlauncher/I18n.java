@@ -13,7 +13,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Idiomas de TN Launcher (español, inglés, portugués, italiano, alemán, malayo, árabe, turco, francés, chino, húngaro, polaco, ruso). El código se escribe en español y cada texto se traduce al
+ * Idiomas de TN Launcher (vietnamita, español, inglés, portugués, italiano, alemán, malayo, árabe, turco, francés, chino, húngaro, polaco, ruso). El código se escribe en español y cada texto se traduce al
  * mostrarse (tv(), toast(), ventanas TB, etc.) buscándolo en assets/i18n/LANG.txt.
  *
  * Formato del archivo: una línea por texto, «español<TAB>traducción». «\n» representa un salto de línea.
@@ -21,11 +21,12 @@ import java.util.regex.Pattern;
  * tabla. En la traducción, {1}, {2}… permiten cambiar el orden. Si un texto no está en la tabla queda en español.
  */
 public class I18n {
-    static final String[] CODES = {"es", "en", "pt", "it", "de", "ms", "ar", "tr", "fr", "zh", "hu", "pl", "ru"};
-    static final String[] NAMES = {"Español", "English", "Português", "Italiano", "Deutsch", "Melayu", "العربية", "Türkçe", "Français", "中文", "Magyar", "Polski", "Русский"};
+    static final String[] CODES = {"vi", "es", "en", "pt", "it", "de", "ms", "ar", "tr", "fr", "zh", "hu", "pl", "ru"};
+    static final String[] NAMES = {"Tiếng Việt", "Español", "English", "Português", "Italiano", "Deutsch", "Melayu", "العربية", "Türkçe", "Français", "中文", "Magyar", "Polski", "Русский"};
 
-    static String lang = "es";
-    static Locale loc = new Locale("es", "CO");
+    /** Vietnamita por defecto: es el idioma principal de TN Launcher. */
+    static String lang = "vi";
+    static Locale loc = new Locale("vi", "VN");
     /** Locale de los números: en árabe se usan dígitos latinos (0-9), no ٠-٩. */
     static Locale num = loc;
     private static final HashMap<String, String> map = new HashMap<String, String>();
@@ -42,21 +43,21 @@ public class I18n {
         int lit;   // letras fijas: se prueban primero los patrones más específicos
     }
 
-    /** Idioma guardado («auto», «es», «en», «pt», «it», «de», «ms», «ar», «tr», «fr», «zh», «hu»). Instalaciones anteriores a los idiomas siguen en español. */
+    /** Idioma guardado («auto», «vi», «es», «en», «pt», «it», «de», «ms», «ar», «tr», «fr», «zh», «hu», «pl», «ru»). Por defecto vietnamita, el idioma principal. */
     static String pref(SharedPreferences p) {
         String v = p.getString("lang", null);
         if (v == null) {
-            v = p.getBoolean("setup_done", false) ? "es" : "auto";
+            v = "vi";
             p.edit().putString("lang", v).apply();
         }
         return v;
     }
 
-    /** Idioma del sistema si es uno de los disponibles; si no, inglés. */
+    /** Idioma del sistema si es uno de los disponibles; si no, el principal (vietnamita). */
     static String system() {
         String l = Locale.getDefault().getLanguage();
         for (String c : CODES) if (c.equals(l)) return l;
-        return "en";
+        return "vi";
     }
 
     static void init(Context c, SharedPreferences p) {
@@ -65,11 +66,12 @@ public class I18n {
     }
 
     static synchronized void set(Context c, String code) {
-        if (code == null) code = "es";
+        if (code == null) code = "vi";
         lang = code;
         audit = c != null && c.getPackageName().endsWith(".debug");
         missed.clear();
-        loc = "en".equals(code) ? Locale.US : "pt".equals(code) ? new Locale("pt", "BR")
+        loc = "vi".equals(code) ? new Locale("vi", "VN")
+            : "en".equals(code) ? Locale.US : "pt".equals(code) ? new Locale("pt", "BR")
             : "it".equals(code) ? Locale.ITALY : "de".equals(code) ? Locale.GERMANY
             : "ms".equals(code) ? new Locale("ms", "MY") : "ar".equals(code) ? new Locale("ar")
             : "tr".equals(code) ? new Locale("tr", "TR") : "fr".equals(code) ? Locale.FRANCE
@@ -222,6 +224,7 @@ public class I18n {
 
     /** Patrón de la fecha de la pantalla de inicio. */
     static String datePattern() {
+        if ("vi".equals(lang)) return "EEEE, d MMMM";
         if ("en".equals(lang)) return "EEEE, MMMM d";
         if ("it".equals(lang) || "fr".equals(lang)) return "EEEE d MMMM";
         if ("de".equals(lang)) return "EEEE, d. MMMM";

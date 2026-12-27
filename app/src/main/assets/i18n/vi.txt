@@ -1,0 +1,2598 @@
+# TN Launcher · traducción vi. Formato: español<TAB>traducción. Ver I18n.java.
+Radio	Đài FM
+Cámara	Camera
+Archivos	Tệp
+Ajustes	Cài đặt
+Música	Nhạc
+Navegación	Điều hướng
+Navegador	Trình duyệt
+Navegador web	Trình duyệt web
+Equipo	Thiết bị
+Elige primero la app de música Bluetooth	Hãy chọn trước ứng dụng nhạc Bluetooth
+Música Bluetooth	Nhạc Bluetooth
+No se pudo abrir la app	Không thể mở ứng dụng
+Mi app	Ứng dụng của tôi
+Mi vehículo	Xe của tôi
+Toca para poner la foto de tu vehículo	Nhấn để đặt ảnh xe của bạn
+Velocidad	Tốc độ
+Diagnóstico del mapa	Chẩn đoán bản đồ
+Buscando GPS…	Đang tìm GPS…
+Buscando GPS	Đang tìm GPS
+En vivo · sin internet	Trực tiếp · không cần internet
+Última posición · sin internet	Vị trí cuối · không cần internet
+Mapa en vivo	Bản đồ trực tiếp
+Última posición conocida	Vị trí cuối đã biết
+Nada sonando	Không có nhạc đang phát
+Radio, Bluetooth o USB	Đài FM, Bluetooth hoặc USB
+Internet desde la pantalla	Internet từ màn hình
+No se pudo abrir «{}». Déjalo presionado para elegir otra app.	Không thể mở «{}». Nhấn giữ để chọn ứng dụng khác.
+Botón {} · {}	Nút {} · {}
+Cambiar app o función	Đổi ứng dụng hoặc chức năng
+Cambiar el nombre	Đổi tên
+Restablecer ({})	Đặt lại ({})
+Botón restablecido	Đã đặt lại nút
+Cerrar	Đóng
+Cerrar  ✕	Đóng  ✕
+★  Funciones de TN Launcher (Música, Navegación, Android Auto…)	★  Tính năng của TN Launcher (Nhạc, Điều hướng, Android Auto…)
+¿Qué abre el botón {}?	Nút {} mở ứng dụng gì?
+Función del botón {}	Chức năng của nút {}
+Nombre del botón {} (vacío = el de la app)	Tên nút {} (để trống = tên của ứng dụng)
+Guardar	Lưu
+Cancelar	Hủy
+Guardado: {}	Đã lưu: {}
+Elige tu app de música	Chọn ứng dụng nhạc của bạn
+Elige tu app de navegación	Chọn ứng dụng điều hướng của bạn
+Automático · {}	Tự động · {}
+{}\n    → {}	{}\n    → {}
+Buenos días	Chào buổi sáng
+Buenas tardes	Chào buổi chiều
+Buenas noches	Chào buổi tối
+Diagnóstico del reproductor	Chẩn đoán trình phát
+Accesibilidad	Trợ năng
+Activa «Carátula de Android Auto» (TN Launcher)	Bật «Bìa album Android Auto» (TN Launcher)
+No se pudo abrir Accesibilidad	Không thể mở Trợ năng
+Activa «Pista actual de AA» en Open Headunit	Bật «Bài hát hiện tại của AA» trong Open Headunit
+«Ninguna aplic. funciona con este accesorio USB»	«Không có ứng dụng nào hoạt động với phụ kiện USB này»
+Ese aviso lo causa una app de espejo de fábrica (EasyConnection/CarbitLink) que toma el USB antes que la app que elegiste.\n\n1. Desconecta el celular.\n2. Ajustes → Aplicaciones → EasyConnection → «Borrar datos».\n3. Apaga y enciende el carro.\n4. En Open Headunit → USB, si tu celular aparece como «Ignorado», tócalo para permitirlo.	Cảnh báo này do một ứng dụng chiếu gương của hãng (EasyConnection/CarbitLink) chiếm USB trước ứng dụng bạn chọn.\n\n1. Rút điện thoại ra.\n2. Cài đặt → Ứng dụng → EasyConnection → «Xóa dữ liệu».\n3. Tắt rồi bật lại xe.\n4. Trong Open Headunit → USB, nếu điện thoại hiện «Bỏ qua», hãy nhấn vào để cho phép.
+Abrir EasyConnection	Mở EasyConnection
+No hay apps de espejo instaladas	Không có ứng dụng chiếu gương nào được cài đặt
+Exportando… puede tardar un minuto	Đang xuất… có thể mất khoảng một phút
+Diagnóstico listo	Chẩn đoán sẵn sàng
+Se guardó en:\n{}\n\nCopia la carpeta TNL-Diag a una memoria USB y adjúntala en un «issue» del repositorio de TN Launcher en GitHub.	Đã lưu vào:\n{}\n\nSao chép thư mục TNL-Diag vào USB rồi đính kèm trong một «issue» trên kho GitHub của TN Launcher.
+12 horas	12 giờ
+24 horas	24 giờ
+Automático	Tự động
+Automática	Tự động
+Auto	Tự động
+12 horas (a.m./p.m.)	12 giờ (sáng/chiều)
+Formato de hora	Định dạng giờ
+Se aplicará al reiniciar TN Launcher	Sẽ áp dụng khi khởi động lại TN Launcher
+Rojo	Đỏ
+Naranja	Cam
+Amarillo	Vàng
+Verde	Xanh lá
+Turquesa	Xanh ngọc
+Azul	Xanh dương
+Morado	Tím
+Rosa	Hồng
+Plata	Bạc
+Bienvenido a TN Launcher	Chào mừng đến với TN Launcher
+Vamos a dejar el launcher a tu gusto: tu nombre, tu vehículo, el color y la foto. Toma menos de un minuto y lo puedes cambiar después en el engranaje ⚙.	Chúng ta sẽ tùy chỉnh launcher theo ý bạn: tên, xe, màu sắc và ảnh. Chưa đầy một phút và bạn có thể đổi sau trong biểu tượng bánh răng ⚙.
+Empezar	Bắt đầu
+¿Cómo te llamas?	Bạn tên gì?
+Nombre del vehículo (ej.: Mazda 2, Spark GT)	Tên xe (vd: Mazda 2, Spark GT)
+Etiqueta corta (versión o placa). Déjalo vacío si no quieres	Nhãn ngắn (phiên bản hoặc biển số). Để trống nếu không muốn
+Después	Để sau
+No encontrada	Không tìm thấy
+¿Qué app abre cada botón?	Ứng dụng nào mở từng nút?
+Están bien	Ổn rồi
+Siguiente	Tiếp theo
+Color de acento	Màu nhấn
+Elegir otra foto	Chọn ảnh khác
+Quitar la foto	Xóa ảnh
+Elegir foto	Chọn ảnh
+Foto del vehículo	Ảnh xe
+¿De dónde sacamos la foto?	Lấy ảnh ở đâu?
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	Mẹo: dùng ảnh chụp xe từ bên hông hoặc phía trước. Ảnh được dùng nguyên bản nên đẹp hơn khi đã cắt gọn (PNG nền trong suốt) hoặc có nền trơn.
+Memoria / USB	Bộ nhớ / USB
+Galería	Thư viện ảnh
+Elige la foto	Chọn ảnh
+Buscando fotos…	Đang tìm ảnh…
+No encontré fotos (.jpg/.png). Cópialas a la memoria USB o a Download.	Không tìm thấy ảnh (.jpg/.png). Hãy chép vào USB hoặc thư mục Download.
+Quitando el fondo…	Đang xóa nền…
+No se pudo abrir la imagen	Không thể mở hình ảnh
+No se pudo abrir la imagen: {}	Không thể mở hình ảnh: {}
+La foto ya trae fondo transparente	Ảnh đã có nền trong suốt
+No se detectó un fondo liso (se usará tal cual)	Không phát hiện nền trơn (sẽ dùng ảnh nguyên bản)
+Vista previa · nivel {} de 4	Xem trước · mức {} trên 4
+Vista previa · nivel {} de 4 (también quita el reflejo del piso)	Xem trước · mức {} trên 4 (cũng xóa cả bóng dưới sàn)
+Usar esta	Dùng ảnh này
+Foto guardada	Đã lưu ảnh
+No se pudo guardar la foto	Không thể lưu ảnh
+Quitar más fondo	Xóa thêm nền
+Quitando más fondo…	Đang xóa thêm nền…
+No es una imagen válida	Không phải hình ảnh hợp lệ
+App elegida	Ứng dụng đã chọn
+CarPlay necesita un chip de autenticación de Apple dentro del equipo, así que no se puede activar solo con una app.\n\n• Si tu pantalla trae CarPlay integrado, deja presionado este botón y elige su app (ZLink, CarLink, TLink…).\n• Si no, puedes usar un adaptador CarPlay USB para pantallas Android (tipo Carlinkit/AutoKit): instala su app y este botón la abrirá.	CarPlay cần chip xác thực của Apple bên trong đầu máy, nên không thể bật chỉ bằng một ứng dụng.\n\n• Nếu màn hình của bạn có CarPlay tích hợp, hãy nhấn giữ nút này và chọn ứng dụng của nó (ZLink, CarLink, TLink…).\n• Nếu không, bạn có thể dùng bộ chuyển tiếp CarPlay USB cho màn hình Android (như Carlinkit/AutoKit): cài ứng dụng của nó và nút này sẽ mở ứng dụng đó.
+Entendido	Đã hiểu
+Elegir app	Chọn ứng dụng
+Volver al inicio	Về màn hình chính
+Tu vehículo	Xe của bạn
+Apariencia	Giao diện
+Conexión	Kết nối
+Accesos y apps	Lối tắt và ứng dụng
+Mapa y clima	Bản đồ và thời tiết
+Sistema	Hệ thống
+Acerca de	Giới thiệu
+Datos	Dữ liệu
+Tu nombre	Tên của bạn
+Aparece en el saludo de la pantalla de inicio	Hiện trong lời chào trên màn hình chính
+Nombre del vehículo	Tên xe
+Etiqueta	Nhãn
+Versión o placa. Déjala vacía para ocultarla	Phiên bản hoặc biển số. Để trống để ẩn
+Etiqueta (vacío para ocultarla)	Nhãn (để trống để ẩn)
+Foto	Ảnh
+Se recorta y se le quita el fondo automáticamente	Tự động cắt và xóa nền
+Configurada	Đã thiết lập
+Sin foto	Chưa có ảnh
+Idioma	Ngôn ngữ
+Automático: el del sistema	Tự động: theo hệ thống
+Tema	Chủ đề
+Modo	Chế độ
+Automático: claro de 6 a.m. a 6 p.m.	Tự động: sáng từ 6h sáng đến 6h chiều
+Oscuro	Tối
+Claro	Sáng
+Color	Màu
+Botones, anillo del reproductor, ruta y etiquetas	Nút, vòng trình phát, tuyến đường và nhãn
+Reloj	Đồng hồ
+Celular	Điện thoại
+Cómo conectar el celular	Cách kết nối điện thoại
+La app que se abre al conectar por USB	Ứng dụng mở khi kết nối qua USB
+Preguntar	Hỏi
+App de Android Auto	Ứng dụng Android Auto
+Botón naranja de la tarjeta central	Nút màu cam trên thẻ trung tâm
+App de CarPlay	Ứng dụng CarPlay
+Requiere pantalla con CarPlay o un adaptador	Cần màn hình có CarPlay hoặc bộ chuyển tiếp
+Ninguna	Không có
+Ninguno	Không có
+Ayuda	Trợ giúp
+El celular dice «Ninguna aplic. funciona…»	Điện thoại báo «Không có ứng dụng nào hoạt động…»
+Cómo evitar que EasyConnection tome el USB	Cách ngăn EasyConnection chiếm USB
+Barra inferior (déjalos presionados en el inicio para cambiarlos)	Thanh dưới (nhấn giữ trên màn hình chính để đổi)
+App: {}	Ứng dụng: {}
+Función: {}	Chức năng: {}
+Apps preferidas	Ứng dụng yêu thích
+Se abre al tocar el reproductor	Mở khi nhấn vào trình phát
+Toca para elegir	Nhấn để chọn
+Se abre con el botón del mapa	Mở bằng nút bản đồ
+Apps de cada función	Ứng dụng cho từng chức năng
+La app que hace sonar el Bluetooth (se usa para pasar el sonido)	Ứng dụng phát nhạc qua Bluetooth (dùng để chuyển âm thanh)
+Revisar todos los botones	Kiểm tra tất cả các nút
+Lista rápida de qué abre cada uno, como en el asistente	Danh sách nhanh nút nào mở gì, như trong trình hướng dẫn
+Restablecer	Đặt lại
+Restablecer accesos	Đặt lại lối tắt
+La barra vuelve a lo de siempre y se buscan las apps de fábrica	Thanh dưới trở về mặc định và tìm lại các ứng dụng của hãng
+Accesos restablecidos	Đã đặt lại lối tắt
+Clima	Thời tiết
+Mostrar el clima	Hiển thị thời tiết
+Arriba, junto al saludo (necesita internet)	Ở trên, cạnh lời chào (cần internet)
+Unidad	Đơn vị
+Ciudad	Thành phố
+Vacío = automática por GPS	Để trống = tự động theo GPS
+{} (GPS)	{} (GPS)
+Ciudad (vacío = automática por GPS)	Thành phố (để trống = tự động theo GPS)
+App de navegación preferida	Ứng dụng điều hướng yêu thích
+Se abre con el botón del mapa (Waze, Maps, OsmAnd…)	Mở bằng nút bản đồ (Waze, Maps, OsmAnd…)
+Mapa	Bản đồ
+Brillo del mapa	Độ sáng bản đồ
+Solo en modo oscuro	Chỉ trong chế độ tối
+Bajo	Thấp
+Medio	Trung bình
+Alto	Cao
+Fuentes probadas y errores	Nguồn đã thử và lỗi
+Mapa no disponible	Không có bản đồ
+Fuente del mapa (avanzado)	Nguồn bản đồ (nâng cao)
+URL propia con {z}/{x}/{y}	URL tự với {z}/{x}/{y}
+Personalizada	Tùy chỉnh
+URL de teselas {z}/{x}/{y} (vacío = automático)	URL ô bản đồ {z}/{x}/{y} (để trống = tự động)
+© colaboradores de OpenStreetMap	© những người đóng góp OpenStreetMap
+App de música	Ứng dụng nhạc
+App de música preferida	Ứng dụng nhạc yêu thích
+Se abre al tocar el reproductor del inicio	Mở khi nhấn trình phát trên màn hình chính
+Pista en reproducción	Bài đang phát
+Carátula de Android Auto	Bìa album Android Auto
+Lee la notificación de Open Headunit (accesibilidad)	Đọc thông báo của Open Headunit (trợ năng)
+Activada	Đã bật
+Desactivada	Đã tắt
+Activado	Đã bật
+Desactivado	Đã tắt
+Música de cualquier app	Nhạc từ mọi ứng dụng
+Android 5+: acceso a notificaciones	Android 5+: quyền truy cập thông báo
+No se pudo abrir el ajuste	Không thể mở cài đặt
+Fuente activa, lector de notificaciones y Bluetooth	Nguồn đang hoạt động, trình đọc thông báo và Bluetooth
+Audio Bluetooth	Âm thanh Bluetooth
+Volver al Bluetooth al desconectar Android Auto	Quay lại Bluetooth khi ngắt Android Auto
+Al quitar el cable, abre un instante la app de música Bluetooth para que el sonido siga por Bluetooth	Khi rút cáp, mở nhanh ứng dụng nhạc Bluetooth để âm thanh tiếp tục qua Bluetooth
+Escuchar el Bluetooth	Nghe Bluetooth
+En esta pantalla, toca ▶ en el inicio: TN Launcher pasa el sonido a Bluetooth (por ejemplo, si venías de la radio)	Trên màn hình này, nhấn ▶ ở trang chính: TN Launcher chuyển âm thanh sang Bluetooth (ví dụ nếu bạn đang nghe đài FM)
+Pasar a Bluetooth al dar play en el celular (en prueba)	Chuyển sang Bluetooth khi nhấn phát trên điện thoại (đang thử nghiệm)
+Abre un instante «Audio Bluetooth» y vuelve. En algunas pantallas no detecta el play del celular	Mở nhanh «Âm thanh Bluetooth» rồi quay lại. Một số màn hình không nhận được lệnh phát từ điện thoại
+Probar ahora	Thử ngay
+Abre «Audio Bluetooth» un instante y vuelve al inicio	Mở «Âm thanh Bluetooth» một lát rồi quay về màn hình chính
+Abrir la app de música Bluetooth al conectar el celular	Mở ứng dụng nhạc Bluetooth khi kết nối điện thoại
+Para pantallas que solo dejan sonar el Bluetooth con su app abierta: la abre un momento y vuelve al inicio	Với màn hình chỉ phát Bluetooth khi ứng dụng của nó mở: mở ứng dụng đó một lát rồi quay về màn hình chính
+App de música Bluetooth	Ứng dụng nhạc Bluetooth
+La que hace sonar el Bluetooth en esta pantalla	Ứng dụng phát âm thanh Bluetooth trên màn hình này
+Tiempo antes de volver al inicio	Thời gian trước khi quay về màn hình chính
+Súbelo si el audio se corta al volver	Tăng lên nếu âm thanh bị ngắt khi quay lại
+Abre la app de música Bluetooth y vuelve al inicio	Mở ứng dụng nhạc Bluetooth rồi quay về màn hình chính
+Avanzado	Nâng cao
+Avisos extra de música	Thông báo nhạc bổ sung
+Nombres de avisos (broadcast) de otros equipos	Tên thông báo (broadcast) của các đầu máy khác
+Configurados	Đã cấu hình
+Acciones de aviso extra (separadas por coma)	Hành động thông báo bổ sung (phân cách bằng dấu phẩy)
+Ajustes del equipo	Cài đặt đầu máy
+Los ajustes de la pantalla (los de la marca si los tiene)	Cài đặt của màn hình (của hãng nếu có)
+Asistente de configuración inicial	Trình hướng dẫn thiết lập ban đầu
+Nombre, vehículo, color y foto	Tên, xe, màu và ảnh
+Compatibilidad	Khả năng tương thích
+Qué funciona en esta pantalla	Chức năng nào hoạt động trên màn hình này
+Cada función, desde qué Android sirve y su estado aquí	Từng chức năng, từ Android nào trở lên và trạng thái tại đây
+Soporte	Hỗ trợ
+Exportar diagnóstico	Xuất chẩn đoán
+Guarda información de las apps de audio en la memoria interna	Lưu thông tin về các ứng dụng âm thanh vào bộ nhớ trong
+Esta pantalla:	Màn hình này:
+Ojo: la pantalla dice Android {}, pero por dentro es {}.	Lưu ý: màn hình báo Android {}, nhưng bên trong là {}.
+Requiere:	Yêu cầu:
+Aquí:	Tại đây:
+Inicio, mapa, clima, velocímetro	Trang chính, bản đồ, thời tiết, đồng hồ tốc độ
+Pista y carátula por Bluetooth	Bài hát và bìa qua Bluetooth
+app Bluetooth de fábrica detectada	đã phát hiện ứng dụng Bluetooth của hãng
+depende de la marca	phụ thuộc vào hãng
+Botón ▶ del inicio pasa el sonido a Bluetooth	Nút ▶ trên trang chính chuyển âm thanh sang Bluetooth
+Pantallas Clinkway / Autochips	Màn hình Clinkway / Autochips
+funciona aunque vengas de la radio	hoạt động cả khi đang nghe đài FM
+en otras marcas: «Abrir la app de música Bluetooth al conectar»	ở các hãng khác: «Mở ứng dụng nhạc Bluetooth khi kết nối»
+activado	đã bật
+activada	đã bật
+desactivado; en algunas pantallas no detecta el play del celular	đã tắt; ở một số màn hình không nhận lệnh phát từ điện thoại
+Carátula de Android Auto (Open Headunit)	Bìa album Android Auto (Open Headunit)
+Android 4.1+ · accesibilidad	Android 4.1+ · trợ năng
+falta activar la accesibilidad	chưa bật trợ năng
+Música de cualquier app (Spotify, YouTube…)	Nhạc từ mọi ứng dụng (Spotify, YouTube…)
+falta dar acceso a notificaciones	chưa cấp quyền thông báo
+no disponible en {}	không có trên {}
+Android Auto con Open Headunit	Android Auto với Open Headunit
+Android 4.1+ · cable USB	Android 4.1+ · cáp USB
+Open Headunit instalado	Đã cài Open Headunit
+falta instalar Open Headunit	chưa cài Open Headunit
+Android Auto / CarPlay de la pantalla	Android Auto / CarPlay của màn hình
+Si la pantalla lo trae	Nếu màn hình có sẵn
+no detectado	không phát hiện
+Pantalla con CarPlay o adaptador USB	Màn hình có CarPlay hoặc bộ chuyển tiếp USB
+Mapa con internet seguro (TLS 1.2)	Bản đồ có internet an toàn (TLS 1.2)
+Android 4.1+ (TN Launcher lo activa)	Android 4.1+ (TN Launcher tự bật)
+en Android 4.x solo algunos servidores de mapas responden	trên Android 4.x chỉ một số máy chủ bản đồ phản hồi
+Instalar actualizaciones desde la app	Cài đặt cập nhật từ trong ứng dụng
+pide permiso «Instalar apps desconocidas»	cần cấp quyền «Cài đặt ứng dụng không rõ nguồn gốc»
+No hay fallos registrados	Không có lỗi được ghi nhận
+Registro de fallos	Nhật ký lỗi
+Borrar	Xóa
+Registro borrado	Đã xóa nhật ký
+Gratis y de código abierto. Una nueva vida para las pantallas Android del carro.	Miễn phí và mã nguồn mở. Một cuộc sống mới cho màn hình Android trên xe.
+Versión	Phiên bản
+Android de la pantalla	Android của màn hình
+Real: {} · ver qué funciona aquí	Thực tế: {} · xem chức năng nào hoạt động ở đây
+Cierres inesperados o bloqueos de TN Launcher en esta pantalla	TN Launcher bị đóng đột ngột hoặc treo trên màn hình này
+Sin fallos	Không có lỗi
+Ver	Xem
+Actualizaciones	Cập nhật
+Instalado desde {}	Cài đặt từ {}
+Las actualizaciones llegan por esa app	Cập nhật được gửi qua ứng dụng đó
+Avisar también de versiones en GitHub	Cũng báo phiên bản mới trên GitHub
+Comprobar actualizaciones automáticamente	Tự động kiểm tra cập nhật
+Opcional: las descargas de GitHub no pasan por la revisión de la tienda	Không bắt buộc: tải từ GitHub không qua kiểm duyệt của cửa hàng
+Al abrir TN Launcher con internet, una vez al día	Khi mở TN Launcher có internet, mỗi ngày một lần
+Actualizaciones desde GitHub	Cập nhật từ GitHub
+Instalaste TN Launcher desde {}. Si activas esto, TN Launcher revisará una vez al día las versiones publicadas en github.com/{} y te ofrecerá descargarlas desde ahí.\n\nEsas descargas no pasan por la revisión de la tienda. Puede que GitHub tenga una versión un poco antes que la tienda.	Bạn đã cài TN Launcher từ {}. Nếu bật tính năng này, TN Launcher sẽ kiểm tra mỗi ngày một lần các phiên bản phát hành trên github.com/{} và đề nghị bạn tải về từ đó.\n\nCác lượt tải này không qua kiểm duyệt của cửa hàng. GitHub có thể có phiên bản sớm hơn cửa hàng một chút.
+Activar	Bật
+Canal de actualizaciones	Kênh cập nhật
+Buscar actualizaciones	Kiểm tra cập nhật
+Aún no se ha comprobado	Chưa kiểm tra
+Última comprobación: {}	Lần kiểm tra cuối: {}
+Comunidad	Cộng đồng
+Dar una estrella en GitHub	Đánh sao trên GitHub
+Ayuda a que más personas encuentren TN Launcher	Giúp nhiều người tìm thấy TN Launcher hơn
+Dar una estrella ⭐	Đánh sao ⭐
+Abre el repositorio y toca «Star». ¡Gracias!	Mở kho mã rồi nhấn «Star». Cảm ơn bạn!
+Donar	Ủng hộ
+Si TN Launcher revivió tu pantalla, invítame un café	Nếu TN Launcher đã làm mới màn hình của bạn, hãy mời tôi một ly cà phê
+Apoya el proyecto ☕	Ủng hộ dự án ☕
+TN Launcher es gratis. Las donaciones ayudan a mantenerlo y a probarlo en más pantallas.	TN Launcher miễn phí. Quyên góp giúp duy trì và thử nghiệm trên nhiều màn hình hơn.
+Reportar un problema o sugerir algo	Báo lỗi hoặc góp ý
+Crea un «issue» en GitHub (adjunta el diagnóstico)	Tạo một «issue» trên GitHub (đính kèm chẩn đoán)
+Reportar un problema	Báo lỗi
+Cuenta tu modelo de pantalla y su versión de Android. Puedes adjuntar la carpeta TNL-Diag (Sistema → Exportar diagnóstico).	Hãy nêu model màn hình và phiên bản Android. Bạn có thể đính kèm thư mục TNL-Diag (Hệ thống → Xuất chẩn đoán).
+Código fuente	Mã nguồn
+Licencia GPL-3.0	Giấy phép GPL-3.0
+Créditos y licencias	Ghi công và giấy phép
+Licencia	Giấy phép
+Mapas	Bản đồ
+© colaboradores de OpenStreetMap, OpenTopoMap, Esri	© những người đóng góp OpenStreetMap, OpenTopoMap, Esri
+Open Headunit (GPL-3.0) · Android Auto es marca de Google	Open Headunit (GPL-3.0) · Android Auto là nhãn hiệu của Google
+Códigos QR	Mã QR
+Íconos	Biểu tượng
+Certificados raíz	Chứng chỉ gốc
+Buscando actualizaciones…	Đang tìm cập nhật…
+No se pudo comprobar	Không thể kiểm tra
+Esta pantalla no logró conectarse con GitHub ({}). Puedes revisar las versiones desde tu celular:	Màn hình này không kết nối được với GitHub ({}). Bạn có thể kiểm tra phiên bản bằng điện thoại:
+Tienes la última versión ({})	Bạn đang dùng phiên bản mới nhất ({})
+Fuentes consultadas:\n{}	Nguồn đã truy vấn:\n{}
+cifrado no compatible	mã hóa không tương thích
+sin internet	không có internet
+sin internet / DNS	không có internet / DNS
+tiempo agotado	hết thời gian chờ
+error de red	lỗi mạng
+tu tienda de apps	cửa hàng ứng dụng của bạn
+Tienes la {} · nueva: {}	Bạn đang có {} · mới: {}
+Mejoras y correcciones.	Cải tiến và sửa lỗi.
+Nueva versión de TN Launcher	Phiên bản mới của TN Launcher
+Tienes la {} · en GitHub: {}\nActualiza desde {} cuando llegue. Descargar de GitHub omite la revisión de la tienda.	Bạn đang có {} · trên GitHub: {}\nCập nhật từ {} khi có. Tải từ GitHub bỏ qua kiểm duyệt của cửa hàng.
+Ver en GitHub	Xem trên GitHub
+Descarga desde GitHub:	Tải từ GitHub:
+Descargar e instalar	Tải và cài đặt
+Descarga la nueva versión desde:	Tải phiên bản mới từ:
+Omitir esta versión	Bỏ qua phiên bản này
+Más tarde	Để sau
+Descargando TN Launcher {}…	Đang tải TN Launcher {}…
+Descárgala desde tu celular	Tải bằng điện thoại của bạn
+Esta pantalla no pudo descargar el archivo. Escanea el código, descarga el APK y pásalo por USB.	Màn hình này không tải được tệp. Hãy quét mã, tải APK rồi chép qua USB.
+¿Disfrutando TN Launcher?	Đang dùng TN Launcher?
+Si te gusta usar TN Launcher, dale una estrella en GitHub. Y si revivió tu pantalla, considera invitarme un café ☕	Nếu bạn thích dùng TN Launcher, hãy đánh sao trên GitHub. Và nếu nó làm mới màn hình của bạn, hãy cân nhắc mời tôi một ly cà phê ☕
+Dar una estrella	Đánh sao
+TN Launcher es gratis. Las donaciones ayudan a mantenerlo.	TN Launcher miễn phí. Quyên góp giúp duy trì dự án.
+Escanéalo con la cámara de tu celular o entra a:	Quét bằng camera điện thoại hoặc truy cập:
+Abrir aquí	Mở tại đây
+No hay navegador disponible	Không có trình duyệt
+Open Headunit · USB	Open Headunit · USB
+Toca para instalar	Nhấn để cài đặt
+Pantalla o adaptador	Màn hình hoặc bộ chuyển tiếp
+Elige la app de ajustes de tu pantalla	Chọn ứng dụng cài đặt của màn hình
+No se pudieron abrir los ajustes	Không thể mở cài đặt
+No encontré la app de {}. Elígela de la lista.	Không tìm thấy ứng dụng của {}. Hãy chọn từ danh sách.
+↺  Automático (por defecto)	↺  Tự động (mặc định)
+¿Qué app abre «{}»?	Ứng dụng nào mở «{}»?
+Restablecido	Đã đặt lại
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app gratuita «Open Headunit» (github.com/andreknieriem/headunit-revived): copia su APK en la memoria USB o en Download y vuelve a tocar el botón. Luego conecta el celular por cable USB.	Màn hình này không có Android Auto tích hợp.\n\nHãy cài ứng dụng miễn phí «Open Headunit» (github.com/andreknieriem/headunit-revived): chép APK vào USB hoặc thư mục Download rồi nhấn lại nút này. Sau đó kết nối điện thoại bằng cáp USB.
+Android Auto por cable USB (necesita la app Android Auto en el celular)	Android Auto qua cáp USB (cần ứng dụng Android Auto trên điện thoại)
+Espejo de pantalla (necesita la app CarbitLink en el celular)	Chiếu gương màn hình (cần ứng dụng CarbitLink trên điện thoại)
+Android Auto / CarPlay integrados en la pantalla	Android Auto / CarPlay tích hợp trong màn hình
+Otra app…	Ứng dụng khác…
+¿Cómo quieres conectar tu celular?	Bạn muốn kết nối điện thoại như thế nào?
+Conexión: {}. Cámbiala dejando presionado el botón.	Kết nối: {}. Đổi bằng cách nhấn giữ nút.
+el navegador	trình duyệt
+«{}» necesita un Android más nuevo que el de esta pantalla. Abro el navegador de fábrica.	«{}» cần Android mới hơn màn hình này. Tôi sẽ mở trình duyệt của hãng.
+No encontré un navegador. Déjalo presionado para elegir uno.	Không tìm thấy trình duyệt. Nhấn giữ để chọn một trình duyệt.
+Permite «Instalar apps desconocidas» para TN Launcher y vuelve a tocar.	Hãy cho phép «Cài đặt ứng dụng không rõ nguồn gốc» cho TN Launcher rồi nhấn lại.
+Activa «Orígenes desconocidos» y vuelve a tocar.	Bật «Nguồn không xác định» rồi nhấn lại.
+No se pudo preparar {}	Không thể chuẩn bị {}
+No se pudo abrir el instalador para {}	Không thể mở trình cài đặt cho {}
+Aplicaciones  ·  Android {} (API {})	Ứng dụng  ·  Android {} (API {})
+Despejado	Trời quang
+Parcialmente nublado	Ít mây
+Nublado	Âm u
+Niebla	Sương mù
+Llovizna	Mưa phùn
+Lluvia	Mưa
+Nieve	Tuyết
+Tormenta	Giông
+Mapa en vivo apagado	Bản đồ trực tiếp đã tắt
+Rendimiento	Hiệu năng
+Apágalo si la pantalla va lenta: queda un mapa de adorno y el velocímetro sigue funcionando	Tắt đi nếu màn hình chạy chậm: vẫn có bản đồ trang trí và đồng hồ tốc độ hoạt động bình thường
+TN Launcher aún no es tu pantalla de inicio	TN Launcher chưa phải màn hình chính của bạn
+Por eso al encender el carro o al tocar Inicio aparece el menú de fábrica.\n\nToca «Fijar ahora», elige TN Launcher y luego «Siempre».	Vì vậy khi bật xe hoặc nhấn Home sẽ hiện menu của hãng.\n\nHãy nhấn «Đặt làm mặc định ngay», chọn TN Launcher rồi «Luôn luôn».
+Fijar ahora	Đặt ngay
+Ahora no	Để sau
+No volver a preguntar	Không hỏi lại
+Elige TN Launcher y toca «Siempre»	Chọn TN Launcher rồi nhấn «Luôn luôn»
+Listo: TN Launcher es tu pantalla de inicio	Xong: TN Launcher là màn hình chính của bạn
+Fijar TN Launcher a mano	Đặt TN Launcher làm màn hình chính thủ công
+Algunas pantallas no muestran la lista para elegir. Prueba así:\n\n1. Toca el botón Inicio (la casita) de la pantalla. Si pregunta qué app usar, elige TN Launcher → Siempre.\n2. Si no pregunta: en los ajustes de la pantalla busca Aplicaciones → Aplicaciones predeterminadas → Pantalla de inicio (o «App de inicio») y elige TN Launcher.\n3. Con Android 10 o más nuevo, no lo elijas desde el modo fábrica de la pantalla («Launcher», «Interfaz» o «UI»): en algunas marcas eso deja las demás apps sin poder abrirse. En Android 4 a 9 sí puedes usar esa opción.\n\nSi tu pantalla siempre vuelve a su menú de fábrica al encender, activa «Abrir TN Launcher al encender» en Ajustes → Sistema.	Một số màn hình không hiện danh sách lựa chọn. Thử cách này:\n\n1. Nhấn nút Home (hình ngôi nhà) trên màn hình. Nếu hỏi chọn ứng dụng, chọn TN Launcher → Luôn luôn.\n2. Nếu không hỏi: trong cài đặt màn hình, vào Ứng dụng → Ứng dụng mặc định → Màn hình chính (hoặc «Ứng dụng Home») rồi chọn TN Launcher.\n3. Với Android 10 trở lên, đừng chọn từ chế độ của hãng («Launcher», «Giao diện» hay «UI»): ở một số hãng cách đó khiến các ứng dụng khác không mở được. Trên Android 4 đến 9 thì dùng được.\n\nNếu màn hình luôn quay về menu của hãng khi bật xe, hãy bật «Mở TN Launcher khi bật nguồn» trong Cài đặt → Hệ thống.
+Pantalla de inicio	Màn hình chính
+La que aparece al encender y al tocar Inicio	Hiện khi bật nguồn và khi nhấn Home
+TN Launcher ✓	TN Launcher ✓
+Otra · toca para cambiar	Khác · nhấn để đổi
+Abrir TN Launcher al encender	Mở TN Launcher khi bật nguồn
+Para pantallas que siempre arrancan en su menú de fábrica (Android 4 a 9)	Cho màn hình luôn khởi động vào menu của hãng (Android 4 đến 9)
+¿La música Bluetooth se corta o no aparece?	Nhạc Bluetooth bị ngắt hoặc không hiện?
+Qué hacer en cada caso	Cách xử lý từng trường hợp
+• Se corta al salir de la app Bluetooth: sal con el botón Inicio (la casita), no con Atrás. Atrás cierra la app de fábrica y con ella la música.\n\n• No suena hasta abrir la app Bluetooth: activa «Abrir la app de música Bluetooth al conectar el celular» (aquí mismo). Abre la app un instante y vuelve al inicio.\n\n• La canción no aparece en el inicio (Android 5 o más nuevo): activa «Música de cualquier app» arriba y dale acceso a notificaciones a TN Launcher.\n\n• Revisa en Ajustes → Accesos y apps que «Música Bluetooth» sea la app Bluetooth de tu pantalla.	• Bị ngắt khi thoát ứng dụng Bluetooth: thoát bằng nút Home (hình ngôi nhà), không dùng nút Back. Back sẽ đóng ứng dụng của hãng và nhạc cũng tắt theo.\n\n• Không phát cho đến khi mở ứng dụng Bluetooth: bật «Mở ứng dụng nhạc Bluetooth khi kết nối điện thoại» (ngay tại đây). Ứng dụng sẽ mở một lát rồi quay về màn hình chính.\n\n• Bài hát không hiện trên màn hình chính (Android 5 trở lên): bật «Nhạc từ mọi ứng dụng» ở trên và cấp quyền thông báo cho TN Launcher.\n\n• Kiểm tra trong Cài đặt → Lối tắt và ứng dụng xem «Nhạc Bluetooth» có đúng là ứng dụng Bluetooth của màn hình bạn không.
+Sin permiso	Không có quyền
+GPS apagado	GPS đã tắt
+Unidades	Đơn vị
+Automático: mph en EE. UU. y Reino Unido	Tự động: mph ở Mỹ và Vương quốc Anh
+Permisos → Ubicación → Permitir	Quyền → Vị trí → Cho phép
+Activa la ubicación para TN Launcher en los ajustes de la pantalla	Bật vị trí cho TN Launcher trong cài đặt màn hình
+Activa la ubicación (GPS)	Bật vị trí (GPS)
+Activa la ubicación (GPS) en los ajustes de la pantalla	Bật vị trí (GPS) trong cài đặt màn hình
+Sin permiso de ubicación · toca aquí	Không có quyền vị trí · nhấn vào đây
+Ubicación apagada · toca aquí	Đã tắt vị trí · nhấn vào đây
+Sin señal GPS · toca aquí	Không có tín hiệu GPS · nhấn vào đây
+Versión de prueba	Phiên bản thử nghiệm
+Simular pantalla	Giả lập màn hình
+Para probar otros tamaños en una tablet o celular	Để thử các kích thước khác trên máy tính bảng hoặc điện thoại
+Real	Thực tế
+Aceite	Dầu
+Configurar	Thiết lập
+¡Cambiar!	Đổi ngay!
+Kilometraje estimado	Số km ước tính
+Próximo cambio	Lần thay tiếp
+Faltan {}	Còn {} nữa
+¡Ya toca!	Đã đến lúc!
+Cambio de aceite	Thay dầu
+Ya hice el cambio de aceite	Tôi đã thay dầu rồi
+Corregir el kilometraje actual	Sửa số km hiện tại
+Cambiar cada cuánto se hace	Thay sau mỗi bao nhiêu
+Desactivar el recordatorio	Tắt nhắc nhở
+Recordatorio de cambio de aceite	Nhắc thay dầu
+TN Launcher no puede leer el kilometraje del tablero del carro. Escríbelo una vez y TN Launcher le irá sumando lo que recorras con el GPS, para avisarte cuando toque el cambio.\n\nDe vez en cuando puedes corregirlo con el valor real del tablero.	TN Launcher không đọc được số km trên đồng hồ xe. Hãy nhập một lần, TN Launcher sẽ cộng dần quãng đường bạn đi qua GPS để nhắc khi đến lúc thay.\n\nThỉnh thoảng bạn có thể chỉnh lại theo số thực trên đồng hồ.
+¿A cuántos {} fue el último cambio de aceite?	Lần thay dầu cuối ở {} km là bao nhiêu?
+Kilometraje actual del tablero	Số km hiện tại trên đồng hồ
+¿Cada cuántos {} cambias el aceite?	Bạn thay dầu sau mỗi bao nhiêu {}?
+Escribe un número válido	Hãy nhập một số hợp lệ
+Kilometraje del tablero al hacer el cambio	Số km trên đồng hồ lúc thay
+Es hora del cambio de aceite	Đã đến lúc thay dầu
+El kilometraje estimado es ≈ {} y ya toca el cambio de aceite (cada {}).	Số km ước tính là ≈ {} và đã đến lúc thay dầu (mỗi {}).
+¿Ya lo hiciste?	Bạn đã thay chưa?
+Ya lo hice	Đã rồi
+Aún no	Chưa
+Se muestra al lado de la velocidad y avisa cuando toca	Hiện cạnh tốc độ và nhắc khi đến lúc
+Kilometraje actual	Số km hiện tại
+Estimado con el GPS. Corrígelo con el del tablero cuando quieras	Ước tính bằng GPS. Chỉnh theo số trên đồng hồ bất cứ lúc nào
+Cada cuánto	Sau mỗi bao nhiêu
+Orientación del mapa	Hướng bản đồ
+El mapa apunta	Bản đồ hướng
+Según tu dirección: gira con el carro mientras te mueves	Theo chiều đi: xoay theo xe khi đang di chuyển
+Norte arriba	Bắc ở trên
+Según tu dirección	Theo chiều đi
+Último cambio	Lần thay cuối
+Corregir el último cambio	Sửa lần thay cuối
+¿Tu tablero marca kilómetros o millas?	Đồng hồ xe của bạn hiện km hay dặm?
+Kilómetros (km)	Kilômét (km)
+Millas (mi)	Dặm (mi)
+Revisa el último cambio	Kiểm tra lần thay cuối
+El último cambio ({}) queda por encima del kilometraje actual ({}). ¿Lo escribiste en otra unidad?	Lần thay cuối ({}) lớn hơn số km hiện tại ({}). Có phải bạn nhập nhầm đơn vị không?
+Corregir	Sửa
+Guardar igual	Vẫn lưu
+Kilometraje del tablero cuando se hizo	Số km trên đồng hồ lúc thay
+Ocultas: {}	Đã ẩn: {}
+Ocultar del cajón	Ẩn khỏi ngăn kéo
+Información de la app	Thông tin ứng dụng
+Oculta. Para volver a verla: Ajustes → Accesos y apps → Apps ocultas	Đã ẩn. Để hiện lại: Cài đặt → Lối tắt và ứng dụng → Ứng dụng ẩn
+Cajón de apps	Ngăn kéo ứng dụng
+Apps ocultas	Ứng dụng ẩn
+No se ven en el cajón, pero siguen instaladas y se pueden poner en los botones	Không hiện trong ngăn kéo nhưng vẫn được cài và có thể gán vào nút
+Buscar app	Tìm ứng dụng
+Apps ocultas en el cajón	Ứng dụng bị ẩn khỏi ngăn kéo
+Se muestran todas las apps	Hiển thị tất cả ứng dụng
+Apps ocultas: {}	Ứng dụng ẩn: {}
+Desinstalar	Gỡ cài đặt
+Salir de TN Launcher	Thoát TN Launcher
+Abrir el launcher de fábrica	Mở launcher của hãng
+Sale de TN Launcher sin desinstalarlo	Thoát TN Launcher mà không gỡ cài đặt
+Desactivar TN Launcher	Tắt TN Launcher
+Si la pantalla quedó atrapada en TN Launcher: se apaga solo, sin ventanas de Android	Nếu màn hình bị kẹt trong TN Launcher: tự tắt, không hiện hộp thoại Android
+Desinstalar TN Launcher	Gỡ cài đặt TN Launcher
+Android pide confirmar	Android sẽ yêu cầu xác nhận
+No encontré otra pantalla de inicio en este equipo	Không tìm thấy màn hình chính khác trên thiết bị này
+¿Cuál es el launcher de fábrica?	Launcher của hãng là gì?
+No se pudo abrir	Không thể mở
+No encontré otra pantalla de inicio: TN Launcher no se puede desactivar en este equipo	Không tìm thấy màn hình chính khác: không thể tắt TN Launcher trên thiết bị này
+¿Desactivar TN Launcher?	Tắt TN Launcher?
+TN Launcher deja de ser la pantalla de inicio, ya no se abre al encender y vuelve el launcher de fábrica. No pide confirmaciones de Android, así que sirve aunque la pantalla haya quedado atrapada.\n\nPara volver a usarlo después: desinstálalo desde los ajustes de la pantalla e instálalo de nuevo.	TN Launcher thôi không còn là màn hình chính, không tự mở khi bật nguồn và launcher của hãng sẽ trở lại. Không cần xác nhận của Android nên vẫn dùng được ngay cả khi màn hình bị kẹt.\n\nĐể dùng lại sau này: gỡ cài đặt trong cài đặt màn hình rồi cài lại.
+Desactivar	Tắt
+Diseño del inicio	Bố cục màn hình chính
+Reproductor de música	Trình phát nhạc
+Ponlo del lado del conductor para tenerlo a la mano	Đặt bên phía người lái để tiện thao tác
+Derecha	Bên phải
+Izquierda	Bên trái
+Tarjeta del vehículo	Thẻ xe
+Si la ocultas, la velocidad pasa arriba y el mapa y el reproductor ganan espacio	Nếu ẩn thẻ này, tốc độ chuyển lên trên và bản đồ cùng trình phát có thêm không gian
+Barra de botones	Thanh nút
+Lateral: los botones van al costado y todo se ve más grande en pantallas bajas como 1280×480	Side: các nút nằm ở cạnh và mọi thứ trông to hơn trên màn hình thấp như 1280×480
+Normal	Bình thường
+Compacta	Gọn
+Lateral	Side
+Aceite: configurar	Dầu: thiết lập
+¡Cambiar aceite!	Đổi dầu ngay!
+Aceite: {}	Dầu: {}
+Mapa sin conexión	Bản đồ ngoại tuyến
+Archivo del mapa	Tệp bản đồ
+Un archivo .map (p. ej. colombia.map) en la memoria de la pantalla o en una USB: el mapa se ve sin internet	Một tệp .map (vd: vietnam.map) trong bộ nhớ màn hình hoặc USB: xem bản đồ khi không có internet
+Error	Lỗi
+No se pudo abrir: {}	Không thể mở: {}
+Toca para dejar de usarlo	Nhấn để ngưng sử dụng
+Mapa sin conexión quitado	Đã gỡ bản đồ ngoại tuyến
+¿Dónde consigo el mapa?	Lấy bản đồ ở đâu?
+Mapas gratis de OpenStreetMap por país	Bản đồ OpenStreetMap miễn phí theo từng quốc gia
+Buscando mapas…	Đang tìm bản đồ…
+No se encontró ningún mapa	Không tìm thấy bản đồ nào
+No hay archivos .map en la memoria de la pantalla ni en las USB conectadas. Toca «Cómo conseguirlo» para ver de dónde bajarlo.	Không có tệp .map trong bộ nhớ màn hình hay USB đã cắm. Nhấn «Cách lấy» để xem nơi tải về.
+Cómo conseguirlo	Cách lấy
+Elige el mapa	Chọn bản đồ
+No se pudo usar este archivo	Không thể dùng tệp này
+Debe ser un mapa de mapsforge (.map) copiado completo.	Phải là bản đồ mapsforge (.map) được chép đầy đủ.
+Mapa sin conexión listo: {}	Bản đồ ngoại tuyến sẵn sàng: {}
+Sin permiso de almacenamiento no se pueden buscar mapas	Không có quyền lưu trữ nên không thể tìm bản đồ
+Última posición · mapa sin conexión	Vị trí cuối · bản đồ ngoại tuyến
+no se encuentra el archivo	không tìm thấy tệp
+sin permiso para leer el archivo	không có quyền đọc tệp
+no es un mapa de mapsforge (.map)	không phải bản đồ mapsforge (.map)
+el archivo está incompleto (¿se copió entero?)	tệp chưa đầy đủ (đã chép trọn chưa?)
+1. En un computador o celular, descarga el mapa de tu país (formato mapsforge, gratis):\ndownload.mapsforge.org/maps/v5\n\nColombia:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Cópialo a una memoria USB o a la carpeta Download de la pantalla.\n\n3. En Ajustes → Mapa y clima → Mapa sin conexión, toca «Archivo del mapa» y elígelo.\n\nEl mapa se usa en el inicio incluso con internet. Para actualizarlo, descarga uno nuevo y reemplaza el archivo.	1. Trên máy tính hoặc điện thoại, tải bản đồ quốc gia của bạn (định dạng mapsforge, miễn phí):\ndownload.mapsforge.org/maps/v5\n\nViệt Nam:\ndownload.mapsforge.org/maps/v5/asia/vietnam.map\n\n2. Chép vào USB hoặc thư mục Download của màn hình.\n\n3. Vào Cài đặt → Bản đồ và thời tiết → Bản đồ ngoại tuyến, nhấn «Tệp bản đồ» rồi chọn tệp.\n\nBản đồ được dùng trên màn hình chính cả khi có internet. Để cập nhật, tải bản đồ mới rồi thay thế tệp cũ.
+Toca para dejar de usarlo o borrarlo	Nhấn để ngưng sử dụng hoặc xóa
+Descargar un mapa	Tải bản đồ
+Elige tu país: se descarga gratis de OpenStreetMap (mapsforge) y se usa sin internet	Chọn quốc gia: tải miễn phí từ OpenStreetMap (mapsforge) và dùng khi không có internet
+Cargando la lista de mapas…	Đang tải danh sách bản đồ…
+No se pudo cargar la lista de mapas	Không thể tải danh sách bản đồ
+Revisa la conexión a internet e inténtalo de nuevo.	Kiểm tra kết nối internet rồi thử lại.
+por regiones	theo khu vực
+Elige el continente	Chọn châu lục
+Tamaño	Kích thước
+Se guarda en	Lưu vào
+Espacio libre	Dung lượng trống
+memoria	bộ nhớ
+Usa datos: mejor con WiFi o un plan amplio. Puedes seguir usando la pantalla; si se corta la señal o la apagas, la descarga continúa después.	Dùng dữ liệu di động: nên dùng WiFi hoặc gói lớn. Bạn vẫn dùng được màn hình; nếu mất tín hiệu hoặc tắt máy, lượt tải sẽ tiếp tục sau.
+No hay espacio suficiente en la memoria.	Không đủ dung lượng trong bộ nhớ.
+Descargar	Tải xuống
+Descargando el mapa… puedes seguir usando la pantalla	Đang tải bản đồ… bạn vẫn dùng được màn hình
+Descarga en curso	Đang tải
+Descarga en pausa	Tải tạm dừng
+Pausar	Tạm dừng
+Continuar	Tiếp tục
+Cancelar descarga	Hủy tải
+Descarga cancelada	Đã hủy tải
+Este mapa lo descargó TN Launcher. Puedes dejar de usarlo o borrarlo para liberar espacio.	Bản đồ này do TN Launcher tải về. Bạn có thể ngưng dùng hoặc xóa để giải phóng dung lượng.
+Puedes dejar de usar este mapa (el archivo no se borra).	Bạn có thể ngưng dùng bản đồ này (tệp không bị xóa).
+Dejar de usarlo	Ngưng sử dụng
+Borrar el archivo	Xóa tệp
+Mapa borrado	Đã xóa bản đồ
+Mapa descargado y listo: {}	Đã tải và sẵn sàng bản đồ: {}
+Descargando	Đang tải
+África	Châu Phi
+Australia y Oceanía	Úc và Châu Đại Dương
+Centroamérica y el Caribe	Trung Mỹ và Caribe
+Europa	Châu Âu
+Norteamérica	Bắc Mỹ
+Rusia	Nga
+Sudamérica	Nam Mỹ
+sin conexión, reintentando…	mất kết nối, đang thử lại…
+el archivo quedó incompleto	tệp bị thiếu
+no se pudo guardar el archivo	không thể lưu tệp
+no hay espacio suficiente	không đủ dung lượng
+se cortó la descarga	lượt tải bị ngắt
+Sin señal GPS · mapa sin conexión	Không có tín hiệu GPS · bản đồ ngoại tuyến
+Sin señal GPS ni internet	Không có tín hiệu GPS lẫn internet
+Sin señal GPS · última posición	Không có tín hiệu GPS · vị trí cuối
+Auto: por horario. Sistema: sigue el modo oscuro de la pantalla (algunas lo cambian al encender las luces)	Tự động: theo khung giờ. Hệ thống: theo chế độ tối của màn hình (một số màn hình tự đổi khi bật đèn xe)
+Oscuro desde	Tối từ
+Claro desde	Sáng từ
+Íconos de Wi-Fi y Bluetooth	Biểu tượng Wi-Fi và Bluetooth
+Arriba, junto al clima. Toca para encender o apagar; déjalo presionado para abrir sus ajustes	Ở trên, cạnh thời tiết. Nhấn để bật/tắt; nhấn giữ để mở cài đặt
+¿Apagar el Wi-Fi?	Tắt Wi-Fi?
+La pantalla se queda sin internet (mapa en vivo, clima y actualizaciones).	Màn hình sẽ mất internet (bản đồ trực tiếp, thời tiết và cập nhật).
+Apagar	Tắt
+Esta pantalla no deja cambiar el Wi-Fi desde otra app: abre sus ajustes	Màn hình này không cho đổi Wi-Fi từ ứng dụng khác: mở cài đặt của màn hình
+Encendiendo el Wi-Fi…	Đang bật Wi-Fi…
+Wi-Fi apagado	Wi-Fi đã tắt
+¿Apagar el Bluetooth?	Tắt Bluetooth?
+Se desconecta el celular (música y llamadas).	Điện thoại sẽ ngắt kết nối (nhạc và cuộc gọi).
+Esta pantalla no deja cambiar el Bluetooth desde otra app: abre sus ajustes	Màn hình này không cho đổi Bluetooth từ ứng dụng khác: mở cài đặt của màn hình
+Encendiendo el Bluetooth…	Đang bật Bluetooth…
+Bluetooth apagado	Bluetooth đã tắt
+Lado de la barra lateral	Cạnh thanh bên
+Automático: del lado del reproductor	Tự động: cùng phía với trình phát
+Nombres de los botones	Tên các nút
+Debajo de cada ícono de la barra	Bên dưới mỗi biểu tượng trên thanh
+Permiso de ubicación: {}	Quyền vị trí: {}
+NO (toca el letrero del mapa)	KHÔNG (nhấn vào bảng bản đồ)
+sí	có
+GPS del equipo: {} · ubicación por red: {}	GPS thiết bị: {} · định vị mạng: {}
+no encontrado	không tìm thấy
+encendido	đã bật
+apagado	đã tắt
+encendida	đã bật
+apagada	đã tắt
+Última señal: {}	Tín hiệu cuối: {}
+ninguna desde que abrió TN Launcher	chưa có từ khi mở TN Launcher
+hace {} s	{} giây trước
+hace {} min	{} phút trước
+Buscando desde hace {} min	Đang tìm từ {} phút
+Posición: {}	Vị trí: {}
+sin GPS	không có GPS
+Zoom: {}	Zoom: {}
+Mapa sin conexión: {}	Bản đồ ngoại tuyến: {}
+ninguno	không có
+error: {}	lỗi: {}
+{} · en uso	{} · đang dùng
+{} · fuera del área del archivo	{} · ngoài vùng của tệp
+Teselas dibujadas desde el archivo: {} · {} ms cada una	Ô bản đồ vẽ từ tệp: {} · {} ms mỗi ô
+Proveedor: {}	Nhà cung cấp: {}
+{} · ninguna fuente respondió ({} vueltas)	{} · không nguồn nào phản hồi ({} vòng)
+Teselas descargadas: {} · en caché: {}	Ô đã tải: {} · trong bộ nhớ đệm: {}
+Errores seguidos: {}	Lỗi liên tiếp: {}
+Último error: {}	Lỗi cuối: {}
+Fuentes probadas:	Nguồn đã thử:
+• {}: {}	• {}: {}
+sin probar	chưa thử
+certificado	chứng chỉ
+OSM Alemania	OSM Đức
+OSM Francia	OSM Pháp
+OSM Humanitario	OSM Nhân đạo
+Esri gris oscuro	Esri xám đậm
+sin iniciar	chưa khởi tạo
+TLS listo ({}), {} raíces	TLS sẵn sàng ({}), {} chứng chỉ gốc
+TLS listo ({}), {} raíces, {} omitidas	TLS sẵn sàng ({}), {} chứng chỉ gốc, {} bỏ qua
+TLS no disponible: {}	TLS không khả dụng: {}
+Íconos de Wi-Fi y Bluetooth arriba	Biểu tượng Wi-Fi và Bluetooth ở trên
+Bluetooth: estado del celular desde la app de fábrica; toca para abrirla	Bluetooth: trạng thái điện thoại từ ứng dụng của hãng; nhấn để mở ứng dụng đó
+Tema según el modo oscuro del sistema	Chủ đề theo chế độ tối của hệ thống
+Pantallas que lo cambian (p. ej. con las luces)	Màn hình tự đổi (vd: theo đèn xe)
+el sistema está en modo oscuro	hệ thống đang ở chế độ tối
+el sistema está en modo claro	hệ thống đang ở chế độ sáng
+Cargando…	Đang tải…
+Esperando la ubicación…	Đang chờ vị trí…
+Máx {} · Mín {}	Cao {} · Thấp {}
+Sensación {}	Cảm giác {}
+Humedad {}	Độ ẩm {}
+Viento {}	Gió {}
+PRÓXIMAS HORAS	GIỜ TỚI
+PRÓXIMOS DÍAS	NGÀY TỚI
+Ahora	Bây giờ
+Hoy	Hôm nay
+El clima está apagado en Ajustes → Mapa y clima	Thời tiết đã tắt trong Cài đặt → Bản đồ và thời tiết
+Esperando la ubicación para el clima…	Đang chờ vị trí để lấy thời tiết…
+Cargando el clima…	Đang tải thời tiết…
+Velocidad y servicio	Tốc độ và dịch vụ
+En la tarjeta del vehículo (o arriba si la ocultas). Apágalo si tu carro o pantalla no tiene GPS: la foto ocupa ese espacio	Trong thẻ xe (hoặc ở trên nếu bạn ẩn thẻ). Tắt nếu xe hoặc màn hình không có GPS: ảnh sẽ lấp vào khoảng đó
+Aceite en el inicio	Dầu trên màn hình chính
+Junto a la velocidad. Aunque lo ocultes, el aviso del cambio de aceite sigue saliendo	Cạnh tốc độ. Dù bạn ẩn, nhắc thay dầu vẫn hiện
+Tarjeta del reproductor	Thẻ trình phát
+Si la ocultas, el mapa gana espacio	Nếu ẩn, bản đồ có thêm không gian
+Botones de conexión	Nút kết nối
+Con uno o ninguno, el clima ocupa el espacio libre del mapa	Với một nút hoặc không có nút, thời tiết lấp khoảng trống của bản đồ
+Android Auto y CarPlay	Android Auto và CarPlay
+Solo Android Auto	Chỉ Android Auto
+Solo CarPlay	Chỉ CarPlay
+Botón del navegador	Nút trình duyệt
+El botón redondo del mapa que abre tu app de navegación	Nút tròn bản đồ mở ứng dụng điều hướng của bạn
+Grande	Lớn
+Muy grande	Rất lớn
+Oculto	Ẩn
+Lado del botón del navegador	Cạnh nút trình duyệt
+Automático: del lado del reproductor (el del conductor)	Tự động: cùng phía với trình phát (phía người lái)
+Usar la foto original, sin recortar ni quitar el fondo	Dùng ảnh gốc, không cắt cũng không xóa nền
+Se le quita el fondo automáticamente, o la puedes usar tal cual	Tự động xóa nền, hoặc bạn có thể dùng ảnh nguyên bản
+Lluvia {}	Mưa {}
+Abriendo la foto…	Đang mở ảnh…
+Vista previa	Xem trước
+Sin fondo · nivel {} de 4	Không nền · mức {} trên 4
+Sin fondo · nivel {} de 4 (también quita el reflejo del piso)	Không nền · mức {} trên 4 (cũng xóa bóng dưới sàn)
+Usar la foto original, con fondo	Dùng ảnh gốc, có nền
+Quitar el fondo	Xóa nền
+No se detectó un fondo liso: se usa la foto tal cual	Không phát hiện nền trơn: dùng ảnh nguyên bản
+Se usa tal cual; si quieres, le puedes quitar el fondo	Dùng nguyên bản; nếu muốn, bạn có thể xóa nền
+Cantidad de botones	Số lượng nút
+«Apps» siempre queda al final	«Ứng dụng» luôn nằm cuối
+Tamaño de los íconos	Kích thước biểu tượng
+Pequeño	Nhỏ
+Pequeña	Nhỏ
+Íconos de la barra	Biểu tượng trên thanh
+Apps: el ícono de la app que abre cada botón (radio, cámara…)	Ứng dụng: biểu tượng của ứng dụng mà mỗi nút mở (đài, camera…)
+Pack de íconos	Gói biểu tượng
+Instala uno (los de Nova o ADW sirven) y elígelo aquí	Cài một gói (gói của Nova hoặc ADW đều dùng được) rồi chọn ở đây
+Cambia los íconos de la barra y del cajón de apps	Đổi biểu tượng trên thanh và trong ngăn kéo ứng dụng
+Ninguno (íconos de siempre)	Không có (biểu tượng mặc định)
+No hay packs de íconos instalados	Không có gói biểu tượng nào được cài đặt
+Ese pack no trae la lista de íconos (appfilter)	Gói này không có danh sách biểu tượng (appfilter)
+Pack listo: {} íconos	Gói sẵn sàng: {} biểu tượng
+Lateral: los botones van al costado y todo se ve más grande en pantallas bajas como 1280×480. Oculta: el botón Apps va arriba	Side: các nút nằm ở cạnh và mọi thứ to hơn trên màn hình thấp như 1280×480. Ẩn: nút Apps chuyển lên trên
+Oculta	Ẩn
+Tamaño de la letra	Cỡ chữ
+Para leer mejor de lejos o que quepa más	Đọc rõ hơn từ xa hoặc để vừa thêm nội dung
+Velocímetro	Đồng hồ tốc độ
+En la tarjeta del vehículo. Toma el color de acento	Trong thẻ xe. Lấy màu nhấn
+Digital	Số
+Analógico	Kim
+Mixto	Hỗn hợp
+Velocímetro sobre el mapa	Đồng hồ tốc độ trên bản đồ
+Redondo, en una esquina del mapa (en vez de la velocidad de arriba)	Hình tròn, ở một góc bản đồ (thay cho tốc độ ở trên)
+Mantenimiento	Bảo dưỡng
+Otros mantenimientos	Bảo dưỡng khác
+Agregar mantenimiento	Thêm bảo dưỡng
+Filtros, bujías, frenos, correa, SOAT… Avisa por kilómetros, por tiempo o lo que llegue primero	Lọc gió, bugi, phanh, dây curoa, bảo hiểm… Nhắc theo số km, theo thời gian hoặc cái nào đến trước
+Filtro de aire	Lọc gió
+Bujías	Bugi
+Pastillas de freno	Má phanh
+Líquido de frenos	Dầu phanh
+Refrigerante	Nước làm mát
+Correa de distribución	Dây curoa tổng
+Rotación de llantas	Đảo lốp
+Alineación y balanceo	Cân chỉnh và cân bằng lốp
+Revisión de la batería	Kiểm tra ắc quy
+Seguro obligatorio (SOAT)	Bảo hiểm bắt buộc (SOAT)
+Revisión técnico-mecánica	Kiểm định kỹ thuật
+Otro (escribe el nombre)	Khác (ghi tên)
+Nombre del mantenimiento	Tên hạng mục bảo dưỡng
+Por kilómetros	Theo số km
+Por tiempo	Theo thời gian
+Lo que llegue primero	Cái nào đến trước
+¿Cada cuántos meses?	Sau mỗi bao nhiêu tháng?
+¿Cada cuántos {}?	Sau mỗi bao nhiêu {}?
+¿A cuántos {} fue la última vez?	Lần cuối ở bao nhiêu {}?
+¿Cuándo fue la última vez?	Lần cuối vào lúc nào?
+Kilometraje del tablero	Số km trên đồng hồ
+TN Launcher no puede leer el kilometraje del carro. Escríbelo una vez y TN Launcher le suma lo que recorras con el GPS.	TN Launcher không đọc được số km của xe. Nhập một lần, TN Launcher sẽ cộng dần quãng đường bạn đi qua GPS.
+Escribirlo	Nhập số km
+Última vez	Lần cuối
+Cambiar cada cuánto	Đổi chu kỳ
+Corregir la última vez	Sửa lần cuối
+¿Borrar «{}»?	Xóa «{}»?
+Kilometraje del tablero al hacerlo	Số km trên đồng hồ lúc làm
+Es hora de: {}	Đã đến lúc: {}
+¡Toca: {}!	Đến hạn: {}!
+Cada {}	Mỗi {}
+cada {} mes	mỗi {} tháng
+cada {} meses	mỗi {} tháng
+¿Cada cuánto tiempo?	Sau bao lâu?
+Días	Ngày
+Semanas	Tuần
+Meses	Tháng
+cada día	mỗi ngày
+cada semana	mỗi tuần
+cada mes	mỗi tháng
+cada {} días	mỗi {} ngày
+cada {} semanas	mỗi {} tuần
+(lo primero)	(cái nào trước)
+{} meses	{} tháng
+{} día	{} ngày
+{} días	{} ngày
+Mantenimientos	Các hạng mục bảo dưỡng
+Barra de apps	Thanh ứng dụng
+Tarjetas	Thẻ
+Barra de arriba	Thanh trên
+Diseño de la barra	Thiết kế thanh
+Botones (déjalos presionados en el inicio para cambiarlos)	Các nút (nhấn giữ trên màn hình chính để đổi)
+Texto	Chữ
+Kilometraje	Số km
+Escríbelo una vez y TN Launcher le suma lo que recorras con el GPS	Nhập một lần, TN Launcher cộng dần quãng đường bạn đi qua GPS
+Avisa cuando toca el cambio	Nhắc khi đến lúc thay
+En el inicio	Trên màn hình chính
+Mantenimiento en el inicio	Bảo dưỡng trên màn hình chính
+Junto a la velocidad se ve el más próximo (el aceite u otro). Los avisos siguen saliendo aunque lo ocultes	Cạnh tốc độ hiện hạng mục gần nhất (dầu hoặc hạng mục khác). Các lời nhắc vẫn hiện dù bạn ẩn
+Se muestra junto a la velocidad: activa «Velocidad y servicio» en Pantalla de inicio	Hiện cạnh tốc độ: bật «Tốc độ và dịch vụ» trong Màn hình chính
+Aceite, filtros, SOAT y más	Dầu, lọc gió, bảo hiểm và hơn nữa
+Ahora están en su propia sección	Nay đã có mục riêng
+Al encender	Khi bật nguồn
+Launcher predeterminado	Launcher mặc định
+Esquina del velocímetro	Góc đồng hồ tốc độ
+Automático: arriba, en el lado contrario al botón del navegador	Tự động: ở trên, phía đối diện nút trình duyệt
+Arriba a la izquierda	Trên bên trái
+Arriba a la derecha	Trên bên phải
+Abajo a la izquierda	Dưới bên trái
+Abajo a la derecha	Dưới bên phải
+Tamaño del velocímetro	Cỡ đồng hồ tốc độ
+En pantallas bajas se limita para no tapar el mapa	Trên màn hình thấp bị giới hạn để không che bản đồ
+Elige un ícono	Chọn biểu tượng
+Cambiar el ícono	Đổi biểu tượng
+Filtro de combustible	Lọc nhiên liệu
+Aire acondicionado	Điều hòa
+Lavado	Rửa xe
+Fuente: {}	Nguồn: {}
+Pista: {}	Bài: {}
+Carátula: {}	Bìa: {}
+Lector de notificaciones (accesibilidad): {}	Trình đọc thông báo (trợ năng): {}
+ACTIVO	ĐANG HOẠT ĐỘNG
+Última notificación de Open Headunit: {}	Thông báo cuối từ Open Headunit: {}
+ninguna	không có
+{} s, carátula {}, textos {}	{} giây, bìa {}, văn bản {}
+Open Headunit corriendo: {} · celular por USB en modo Android Auto: {}	Open Headunit đang chạy: {} · điện thoại qua USB ở chế độ Android Auto: {}
+no se sabe	không rõ
+Android Auto conectado (para TN Launcher): {}	Android Auto đã kết nối (với TN Launcher): {}
+App Bluetooth conectada: {}	Ứng dụng Bluetooth đã kết nối: {}
+Audio Bluetooth automático: {}	Âm thanh Bluetooth tự động: {}
+desactivado	đã tắt
+no aplica (otra marca)	không áp dụng (hãng khác)
+App de música Bluetooth: {} · abrir al conectar: {}	Ứng dụng nhạc Bluetooth: {} · mở khi kết nối: {}
+no encontrada	không tìm thấy
+Sonido en Bluetooth (estimado): {} · app al frente: {}	Âm thanh qua Bluetooth (ước tính): {} · ứng dụng đang ở trước: {}
+Activaciones: {}	Số lần kích hoạt: {}
+Eventos Bluetooth:	Sự kiện Bluetooth:
+(sin eventos)	(không có sự kiện)
+no	không
+conectado a la app Bluetooth	đã kết nối với ứng dụng Bluetooth
+la app Bluetooth se cerró	ứng dụng Bluetooth đã đóng
+se reinicia muy seguido: pausa de 15 min	tự khởi động quá thường xuyên: tạm dừng 15 phút
+activar audio: el celular no está conectado por Bluetooth	kích hoạt âm thanh: điện thoại chưa kết nối Bluetooth
+activar audio: el celular está en pausa	kích hoạt âm thanh: điện thoại đang tạm dừng
+modo de audio Bluetooth solicitado	đã yêu cầu chế độ âm thanh Bluetooth
+activar audio falló: {}	kích hoạt âm thanh thất bại: {}
+el celular empezó a sonar	điện thoại bắt đầu phát nhạc
+revisión falló: {}	kiểm tra thất bại: {}
+otra fuente al frente: {}	nguồn khác đang ở trước: {}
+no se cambió: TN Launcher acaba de arrancar	không đổi: TN Launcher vừa khởi động
+no se cambió: llamada en curso	không đổi: đang có cuộc gọi
+no se cambió: Android Auto tiene el sonido	không đổi: Android Auto đang giữ âm thanh
+el sonido ya es Bluetooth	âm thanh đã là Bluetooth rồi
+celular conectado por Bluetooth	điện thoại đã kết nối Bluetooth
+no se abrió la app BT: cámara de reversa al frente	không mở ứng dụng BT: camera lùi đang ở trước
+no se abrió la app BT: no sé qué app está al frente	không mở ứng dụng BT: không rõ ứng dụng nào đang ở trước
+no se abrió la app BT: ajustes abiertos	không mở ứng dụng BT: đang mở cài đặt
+abierta {} para tomar el sonido (luego vuelve a {})	đã mở {} để lấy âm thanh (sau đó quay lại {})
+abierta {} para tomar el sonido	đã mở {} để lấy âm thanh
+no se volvió: el usuario abrió {}	không quay lại: người dùng đã mở {}
+Android Auto se desconectó	Android Auto đã ngắt kết nối
+Registro técnico para enviar al desarrollador (se guarda en español).	Nhật ký kỹ thuật gửi cho nhà phát triển (lưu bằng tiếng Tây Ban Nha).
+Preparando {}…	Đang chuẩn bị {}…
+Copia de seguridad	Sao lưu
+Guardar una copia	Lưu bản sao
+Ajustes, mantenimientos, kilometraje y la foto del vehículo en un archivo, en la pantalla o en una USB. Nada se sube a internet	Cài đặt, bảo dưỡng, số km và ảnh xe vào một tệp trên màn hình hoặc USB. Không tải gì lên internet
+Restaurar una copia	Khôi phục bản sao
+Recupera todo después de restablecer la pantalla, o pásalo a otra pantalla	Lấy lại mọi thứ sau khi đặt lại màn hình, hoặc chuyển sang màn hình khác
+Copia automática	Sao lưu tự động
+Cada vez que cambias algo se actualiza una copia en la pantalla y en la USB que esté conectada	Mỗi khi bạn thay đổi gì đó, một bản sao được cập nhật trên màn hình và trên USB đang cắm
+Memoria de la pantalla	Bộ nhớ màn hình
+Memoria USB	USB
+Elegir otra carpeta…	Chọn thư mục khác…
+¿Dónde guardar la copia?	Lưu bản sao vào đâu?
+No se pudo abrir el selector de archivos	Không thể mở bộ chọn tệp
+No se pudo guardar la copia	Không thể lưu bản sao
+Esa memoria no dejó escribir el archivo. Prueba con otra memoria o con «Elegir otra carpeta…».	Ổ nhớ này không cho ghi tệp. Thử ổ khác hoặc «Chọn thư mục khác…».
+Copia guardada	Đã lưu bản sao
+Se guardó en:	Đã lưu vào:
+Al restablecer la pantalla de fábrica también se puede borrar su memoria: guarda otra copia en una USB para tenerla a salvo.	Khi đặt lại màn hình về mặc định có thể xóa cả bộ nhớ: hãy lưu thêm một bản sao vào USB để giữ an toàn.
+No se pudo leer el archivo	Không thể đọc tệp
+Buscando copias…	Đang tìm bản sao…
+No se encontró ninguna copia	Không tìm thấy bản sao nào
+No hay copias de TN Launcher en la memoria de la pantalla ni en las USB conectadas. El archivo se llama «TN-Launcher-backup» y termina en .json.	Không có bản sao của TN Launcher trong bộ nhớ màn hình hay USB đã cắm. Tệp có tên «TN-Launcher-backup» và đuôi .json.
+automática	tự động
+Buscar el archivo…	Tìm tệp…
+Elige la copia	Chọn bản sao
+No se pudo restaurar	Không thể khôi phục
+Este archivo no es una copia de seguridad de TN Launcher	Tệp này không phải bản sao lưu của TN Launcher
+Copia del	Bản sao ngày
+Pantalla:	Màn hình:
+Ajustes guardados:	Cài đặt đã lưu:
+con la foto del vehículo	có kèm ảnh xe
+Se reemplaza toda la configuración actual de TN Launcher por la de la copia.	Toàn bộ cấu hình hiện tại của TN Launcher sẽ được thay bằng bản sao.
+¿Restaurar esta copia?	Khôi phục bản sao này?
+Restaurar	Khôi phục
+Copia restaurada	Đã khôi phục bản sao
+Esta copia se hizo con una versión más nueva de TN Launcher. Actualiza TN Launcher y vuelve a intentarlo	Bản sao này được tạo bằng phiên bản TN Launcher mới hơn. Hãy cập nhật TN Launcher rồi thử lại
+No se pudo guardar la configuración	Không thể lưu cài đặt
+La copia está dañada o incompleta	Bản sao bị hỏng hoặc thiếu
+Abrir una app al encender	Mở một ứng dụng khi bật nguồn
+TN Launcher la abre un momento al arrancar (por ejemplo la radio, para que empiece a sonar) y vuelve al inicio	TN Launcher mở ứng dụng đó một lát lúc khởi động (ví dụ đài FM để bắt đầu phát) rồi quay về màn hình chính
+Copia de seguridad en un archivo (pantalla o USB)	Sao lưu ra tệp (màn hình hoặc USB)
+en Android 10+ la carpeta se elige con el selector de archivos	trên Android 10+ chọn thư mục bằng bộ chọn tệp
+Diseño vertical	Bố cục dọc
+Pantallas en vertical (tipo Tesla)	Màn hình dọc (kiểu Tesla)
+en uso	đang dùng
+esta pantalla es horizontal	màn hình này là ngang
+Pantalla completa	Toàn màn hình
+Ocultar la barra del sistema	Ẩn thanh hệ thống
+Esconde también la barra de navegación de tu pantalla (abajo o al costado). Desliza desde el borde para verla un momento	Cũng ẩn thanh điều hướng của màn hình (dưới hoặc bên cạnh). Vuốt từ cạnh để hiện trong chốc lát
+Corrección del velocímetro	Hiệu chỉnh đồng hồ tốc độ
+Suma o resta a la velocidad del GPS para que coincida con el tablero de tu carro	Cộng hoặc trừ vào tốc độ GPS để khớp với đồng hồ xe
+Diseño	Thiết kế
+Diseño de la pantalla	Thiết kế màn hình
+Automático: según la forma de la pantalla. Elige Vertical si tu pantalla es vertical y se ve chica en el medio	Tự động: theo hình dạng màn hình. Chọn Dọc nếu màn hình của bạn là dọc và hiển thị nhỏ ở giữa
+Horizontal	Ngang
+Vertical	Dọc
+se puede elegir en Ajustes → Pantalla de inicio → Diseño	có thể chọn trong Cài đặt → Màn hình chính → Thiết kế
+Área útil de la pantalla:	Khu vực hiển thị hợp lệ:
+Horario	Giờ
+Amanecer y atardecer: se calcula con el GPS, sin internet	Bình minh và hoàng hôn: tính bằng GPS, không cần internet
+Horas fijas	Giờ cố định
+Amanecer y atardecer	Bình minh và hoàng hôn
+Amanecer	Bình minh
+Atardecer	Hoàng hôn
+oscuro desde el atardecer hasta el amanecer	tối từ hoàng hôn đến bình minh
+Esperando la ubicación del GPS	Đang chờ vị trí GPS
+Mientras tanto usa las horas fijas	Tạm thời dùng giờ cố định
+Orden	Thứ tự
+Usadas recientemente	Dùng gần đây
+Instaladas recientemente	Cài đặt gần đây
+A mano	Thủ công
+Orden de las apps	Thứ tự ứng dụng
+Deja presionada una app y elige «Mover» para cambiarla de lugar	Nhấn giữ một ứng dụng rồi chọn «Di chuyển» để đổi vị trí
+Mover	Di chuyển
+Toca el lugar donde quieres poner «{}»	Nhấn vào vị trí bạn muốn đặt «{}»
+Pantalla en reposo	Màn hình ngủ
+Si no tocas la pantalla un rato, se pone negra con la hora, la fecha y la velocidad. Un toque la quita	Nếu không chạm một lúc, màn hình chuyển đen với giờ, ngày và tốc độ. Một cú chạm sẽ đánh thức
+1 minuto	1 phút
+{} minutos	{} phút
+Después de	Sau
+Tiempo sin tocar la pantalla	Thời gian không chạm màn hình
+Con el diseño de velocímetro que prefieras	Với kiểu đồng hồ tốc độ bạn thích
+Sin velocidad	Không hiện tốc độ
+Color de la letra	Màu chữ
+Blanco	Trắng
+Gris suave	Xám nhẹ
+Ámbar	Hổ phách
+Ver ahora	Xem ngay
+Toca la pantalla para volver	Chạm vào màn hình để quay lại
+Ir a…	Đi tới…
+Recalculando…	Đang tính lại…
+Llegaste a tu destino	Bạn đã đến nơi
+Activa el mapa en vivo en Ajustes → Mapa y clima	Bật bản đồ trực tiếp trong Cài đặt → Bản đồ và thời tiết
+Escribe una dirección o lugar	Nhập địa chỉ hoặc địa điểm
+RECIENTES	GẦN ĐÂY
+¿A dónde vamos?	Chúng ta đi đâu?
+Buscar	Tìm
+Detener	Dừng
+Buscando…	Đang tìm…
+No se pudo buscar	Không thể tìm kiếm
+No se encontraron resultados	Không có kết quả
+Resultados	Kết quả
+Esperando señal GPS para calcular la ruta	Đang chờ tín hiệu GPS để tính đường đi
+Calculando ruta…	Đang tính đường đi…
+No se pudo calcular la ruta	Không thể tính đường đi
+Cambiar destino	Đổi điểm đến
+Silenciar voz de guía	Tắt giọng dẫn đường
+Activar voz de guía	Bật giọng dẫn đường
+Vista Norte arriba	Hướng Bắc ở trên
+Vista en dirección de marcha	Hướng theo chiều đi
+Abrir en otra app	Mở trong ứng dụng khác
+Detener navegación	Dừng dẫn đường
+Navegación en el mapa	Dẫn đường trên bản đồ
+Voz activada	Đã bật giọng
+Voz silenciada	Đã tắt giọng
+En el mapa de TN Launcher	Trên bản đồ TN Launcher
+Se abre con el botón del mapa (Waze, Maps, OsmAnd… o integrada en el mapa)	Mở bằng nút bản đồ (Waze, Maps, OsmAnd… hoặc tích hợp trong bản đồ)
+Voz de navegación	Giọng dẫn đường
+Indicaciones paso a paso habladas durante el recorrido	Chỉ dẫn bằng giọng nói từng bước trong suốt hành trình
+★  En el mapa de TN Launcher (integrada)	★  Trên bản đồ TN Launcher (tích hợp)
+Guardado: Navegación en el mapa	Đã lưu: Dẫn đường trên bản đồ
+Coordenadas	Tọa độ
+No se encontró ruta	Không tìm thấy đường đi
+Ruta recalculada	Đã tính lại đường đi
+Sal por {}	Ra tại {}
+Inicia el recorrido	Bắt đầu hành trình
+En la rotonda, salida {} hacia {}	Tại vòng xoay, ra lối {} hướng {}
+En la rotonda, toma la salida {}	Tại vòng xoay, lấy lối ra {}
+En la rotonda, sigue hacia {}	Tại vòng xoay, đi hướng {}
+En la rotonda, toma la salida	Tại vòng xoay, lấy lối ra
+Haz un giro en U en {}	Quay đầu tại {}
+Haz un giro en U	Quay đầu
+Gira levemente a la derecha en {}	Rẽ nhẹ phải tại {}
+Gira levemente a la derecha	Rẽ nhẹ phải
+Gira a la derecha en {}	Rẽ phải tại {}
+Gira a la derecha	Rẽ phải
+Gira fuerte a la derecha en {}	Rẽ gắt phải tại {}
+Gira fuerte a la derecha	Rẽ gắt phải
+Gira levemente a la izquierda en {}	Rẽ nhẹ trái tại {}
+Gira levemente a la izquierda	Rẽ nhẹ trái
+Gira a la izquierda en {}	Rẽ trái tại {}
+Gira a la izquierda	Rẽ trái
+Gira fuerte a la izquierda en {}	Rẽ gắt trái tại {}
+Gira fuerte a la izquierda	Rẽ gắt trái
+Incorpórate a {}	Nhập vào {}
+Toma el desvío	Lấy lối rẽ
+Continúa por {}	Tiếp tục trên {}
+Sigue recto	Đi thẳng
+En 500 metros	Sau 500 mét
+En 150 metros	Sau 150 mét
+En 500 pies	Sau 500 feet
+En un cuarto de milla	Sau một phần tư dặm
+En {}	Sau {}
+Sin conexión · vuelve a la ruta	Mất kết nối · quay lại đường đi
+Casa	Nhà
+Trabajo	Công việc
+Toca para guardar GPS	Nhấn để lưu GPS
+Ir ahora	Đi ngay
+Actualizar con GPS actual	Cập nhật bằng GPS hiện tại
+Eliminado	Đã xóa
+Esperando señal GPS para guardar ubicación	Đang chờ tín hiệu GPS để lưu vị trí
+Guardado en Casa	Đã lưu vào Nhà
+Guardado en Trabajo	Đã lưu vào Công việc
+Gasolina	Xăng
+Salud	Sức khỏe
+Parqueo	Đỗ xe
+Comida	Ăn uống
+FAVORITOS	YÊU THÍCH
+Quitar de favoritos	Xóa khỏi yêu thích
+Añadir a favoritos	Thêm vào yêu thích
+Guardar como Casa	Lưu làm Nhà
+Guardar como Trabajo	Lưu làm Công việc
+Añadido a favoritos	Đã thêm vào yêu thích
+Quitado de favoritos	Đã xóa khỏi yêu thích
+Ruta aproximada (mapa local sin conexión)	Đường đi ước tính (bản đồ địa phương ngoại tuyến)
+Ruta guardada (sin conexión)	Đường đi đã lưu (ngoại tuyến)
+Recalcular ruta	Tính lại đường đi
+ruta guardada	đường đi đã lưu
+sin conexión · aproximada	ngoại tuyến · ước tính
+aproximada	ước tính
+Para rutas largas o sin mapa local hace falta internet	Đường đi xa hoặc không có bản đồ địa phương cần internet
+Mapa local	Bản đồ địa phương
+Pueblo	Thị trấn
+Barrio	Khu phố
+Calle	Đường
+Estación de servicio	Trạm xăng
+Hospital	Bệnh viện
+Clínica	Phòng khám
+Farmacia	Nhà thuốc
+Parqueadero	Bãi đỗ xe
+Restaurante	Nhà hàng
+Cafetería	Quán cà phê
+Supermercado	Siêu thị
+Hotel	Khách sạn
+Aeropuerto	Sân bay
+Estación	Ga
+Lugar	Địa điểm
+con tráfico	có giao thông
+Tráfico en vivo activado	Đã bật giao thông trực tiếp
+Tráfico en vivo	Giao thông trực tiếp
+Muestra congestión en el mapa y evita trancones (usa clave gratis de TomTom)	Hiển thị tắc đường trên bản đồ và tránh kẹt xe (dùng khóa miễn phí của TomTom)
+Clave gratis de TomTom	Khóa miễn phí TomTom
+Para capas de tráfico y rutas con tráfico (regístrate gratis en developer.tomtom.com)	Cho lớp giao thông và đường đi có giao thông (đăng ký miễn phí tại developer.tomtom.com)
+Clave API gratis de TomTom	Khóa API miễn phí TomTom
+Capa de tráfico propia (avanzado)	Lớp giao thông tự nhập (nâng cao)
+URL transparente de tráfico con {z}/{x}/{y}	URL lớp giao thông trong suốt với {z}/{x}/{y}
+URL capa de tráfico {z}/{x}/{y} (vacío = automático)	URL lớp giao thông {z}/{x}/{y} (để trống = tự động)
+Servidor de rutas OSRM (avanzado)	Máy chủ tính đường OSRM (nâng cao)
+URL propia compatible con OSRM (vacío = automático)	URL tự tương thích OSRM (để trống = tự động)
+URL servidor OSRM (vacío = automático)	URL máy chủ OSRM (để trống = tự động)
+Compatibilidad TLS en rutas	Tương thích TLS cho đường đi
+Para radios antiguas donde falle el HTTPS de rutas o búsqueda	Cho đầu máy cũ khi HTTPS đường đi hoặc tìm kiếm bị lỗi
+Mostrando hora de llegada	Đang hiện giờ đến nơi
+Mostrando tiempo restante	Đang hiện thời gian còn lại
+Radar	Radar
+Ir a Casa	Đi về Nhà
+Ir a Trabajo	Đi đến Công việc
+Configura «{}» primero en Navegación	Hãy thiết lập «{}» trong Điều hướng trước
+PARADAS	ĐIỂM DỪNG
+Limpiar	Xóa
++ Añadir parada intermedia	+ Thêm điểm dừng giữa đường
+Modo parada activo: elige una parada	Chế độ điểm dừng đang bật: hãy chọn điểm dừng
+Buscar parada intermedia	Tìm điểm dừng giữa đường
+Añadir parada en ruta	Thêm điểm dừng trên đường đi
+Elegir destino final	Chọn điểm đến cuối
+Añadir como parada	Thêm làm điểm dừng
+Parada añadida	Đã thêm điểm dừng
+Elegir parada	Chọn điểm dừng
+Elegir ruta	Chọn đường đi
+Ruta	Đường đi
+Más rápida	Nhanh nhất
+incidente	sự cố
+incidentes	các sự cố
+incidente en la ruta	sự cố trên đường đi
+incidentes en la ruta	các sự cố trên đường đi
+Incidentes en la ruta	Sự cố trên đường đi
+Mostrar tiempo restante	Hiển thị thời gian còn lại
+Mostrar hora de llegada	Hiển thị giờ đến nơi
+Evitar peajes	Tránh trạm thu phí
+Intenta evitar vías de peaje al calcular la ruta	Cố gắng tránh đường thu phí khi tính đường đi
+Evitar autopistas	Tránh cao tốc
+Intenta evitar autopistas o vías rápidas	Cố gắng tránh cao tốc hoặc đường cao tốc
+Rutas alternativas	Đường đi thay thế
+Muestra 2 o 3 opciones de ruta antes de iniciar	Hiện 2 hoặc 3 lựa chọn trước khi bắt đầu
+Muestra la hora estimada en lugar del tiempo restante	Hiện giờ dự kiến thay cho thời gian còn lại
+Consulta cierres o accidentes una sola vez al calcular ruta (TomTom)	Kiểm tra đóng đường hoặc tai nạn một lần khi tính đường (TomTom)
+Límite y alerta de velocidad	Giới hạn tốc độ và cảnh báo
+Muestra la señal de límite en el mapa y avisa al excederlo	Hiện biển báo giới hạn trên bản đồ và cảnh báo khi vượt quá
+Tolerancia de exceso	Dung sai vượt tốc
+Margen sobre el límite antes de activar alerta	Biên độ trên giới hạn trước khi phát cảnh báo
+Sonido al exceder límite	Âm thanh khi vượt giới hạn
+Pitido de alerta cuando superas la tolerancia	Tiếng bíp cảnh báo khi vượt dung sai
+Alertas de radares sin conexión	Cảnh báo radar ngoại tuyến
+Avisa al acercarse a radares del mapa local .map	Báo khi đến gần radar trong tệp bản đồ địa phương .map
+Vía cerrada	Đường đóng
+Carril cerrado	Làn đóng
+Accidente	Tai nạn
+Obras en la vía	Công trình trên đường
+Tráfico detenido	Kẹt xe
+Incidente en la vía	Sự cố trên đường
+Radar de velocidad adelante	Radar tốc độ phía trước
+Personalización	Cá nhân hóa
+Cambia el aspecto de la pantalla de inicio con un toque. Puedes seguir ajustando cada detalle en las demás secciones.	Đổi diện mạo màn hình chính chỉ với một chạm. Bạn vẫn tinh chỉnh từng chi tiết trong các mục khác.
+Temas gratis	Chủ đề miễn phí
+Temas premium	Chủ đề cao cấp
+Próximamente	Sắp ra mắt
+Temas exclusivos para quienes apoyan TN Launcher con una donación. Todas las funciones siguen siendo gratis.	Chủ đề dành riêng cho người ủng hộ TN Launcher bằng quyên góp. Mọi tính năng vẫn miễn phí.
+En uso	Đang dùng
+Tema aplicado:	Chủ đề đã áp dụng:
+Clásico	Cổ điển
+Música a la izquierda	Nhạc bên trái
+Mapa amplio	Bản đồ rộng
+Minimalista	Tối giản
+Vehículo a la izquierda, mapa en el centro y música a la derecha	Xe bên trái, bản đồ ở giữa và nhạc bên phải
+Mapa arriba; debajo, vehículo a la izquierda y música a la derecha	Bản đồ ở trên; bên dưới, xe bên trái và nhạc bên phải
+Música a la izquierda, mapa en el centro y vehículo a la derecha	Nhạc bên trái, bản đồ ở giữa và xe bên phải
+Mapa arriba; debajo, música a la izquierda y vehículo a la derecha	Bản đồ ở trên; bên dưới, nhạc bên trái và xe bên phải
+Sin tarjeta del vehículo: mapa más ancho, velocímetro abajo a la izquierda y música a la derecha	Không có thẻ xe: bản đồ rộng hơn, đồng hồ tốc độ dưới bên trái và nhạc bên phải
+Sin tarjeta del vehículo: mapa más alto con el velocímetro abajo a la izquierda y la música a lo ancho	Không có thẻ xe: bản đồ cao hơn với đồng hồ tốc độ dưới bên trái và nhạc trải ngang
+Música a la izquierda, velocímetro abajo a la derecha, panel de conexión plegado y barra compacta	Nhạc bên trái, đồng hồ tốc độ dưới bên phải, bảng kết nối thu gọn và thanh gọn
+Mapa casi completo: velocímetro abajo a la derecha, panel de conexión plegado, música a lo ancho y barra compacta	Bản đồ gần như toàn màn hình: đồng hồ tốc độ dưới bên phải, bảng kết nối thu gọn, nhạc trải ngang và thanh gọn
+Cada tema se adapta solo a la orientación de la pantalla.	Mỗi chủ đề tự thích ứng với hướng màn hình.
+Tema premium	Chủ đề cao cấp
+Aurora en uso	Aurora đang dùng
+El tema arma la pantalla de inicio. Las tarjetas, la barra y el velocímetro de aquí se usan otra vez al quitarlo en Personalización.	Chủ đề sắp xếp màn hình chính. Các thẻ, thanh và đồng hồ tốc độ ở đây được dùng lại khi bạn gỡ chủ đề trong Cá nhân hóa.
+Tema premium quitado	Đã gỡ chủ đề cao cấp
+Premium	Cao cấp
+Fondo con un arco de color difuminado y granulado, tarjetas translúcidas, la hora en grande con música, vehículo y clima arriba, el mapa a lo ancho y una barra tipo píldora. El botón «Solo mapa» agranda el mapa.	Nền với vòng cung màu mờ và hạt nhiễu, thẻ trong suốt, giờ lớn cùng nhạc, xe và thời tiết ở trên, bản đồ trải ngang và thanh dạng viên thuốc. Nút «Chỉ bản đồ» phóng to bản đồ.
+Sigue el modo claro u oscuro de Apariencia.	Theo chế độ sáng hoặc tối trong Giao diện.
+Quitar el tema premium	Gỡ chủ đề cao cấp
+Aplicar	Áp dụng
+Versión de prueba: se puede aplicar sin código.	Phiên bản thử nghiệm: có thể áp dụng không cần mã.
+Disponible pronto con una donación. Todas las funciones siguen siendo gratis.	Sắp có với quyên góp. Mọi tính năng vẫn miễn phí.
+Cobalto	Cobalt
+Azul noche en tres columnas: el mapa se difumina hasta el reproductor de carátula redonda, y tu vehículo muestra el velocímetro arriba, su foto en el medio y el mantenimiento abajo. La temperatura va sobre el mapa.	Xanh đêm ba cột: bản đồ mờ dần về phía trình phát có bìa tròn, còn xe của bạn hiện đồng hồ tốc độ trên, ảnh ở giữa và bảo dưỡng dưới. Nhiệt độ nằm trên bản đồ.
+Gratis	Miễn phí
+Gratis para todos. Los próximos temas premium se desbloquearán con una donación.	Miễn phí cho mọi người. Các chủ đề cao cấp sắp tới mở khóa bằng quyên góp.
+Brillo de la pantalla	Độ sáng màn hình
+Amanecer y atardecer: se calcula con el GPS, sin internet. Brillo: para pantallas que bajan el brillo al encender las luces	Bình minh và hoàng hôn tính bằng GPS, không cần internet. Độ sáng: cho màn hình tự giảm sáng khi bật đèn xe
+Brillo actual	Độ sáng hiện tại
+Prende y apaga las luces del carro para ver cuánto cambia	Bật rồi tắt đèn xe để xem mức thay đổi
+Oscuro con brillo menor a	Tối khi độ sáng dưới
+Elige un nivel entre el brillo de día y el de noche	Chọn mức giữa độ sáng ban ngày và ban đêm
+Esta pantalla no informa su brillo	Màn hình này không báo độ sáng
+Países del Golfo	Các nước vùng Vịnh
+Irlanda del Norte	Bắc Ireland
+Islas Canarias	Quần đảo Canary
+Tiempo en TN Launcher: {}	Giờ tại TN Launcher: {}
+Último tiempo por Bluetooth: {}	Giờ cuối qua Bluetooth: {}
+Fondo carbón (o perla en claro) con un haz de luz diagonal. A la izquierda, el velocímetro y un carro visto desde arriba que enciende los faros de noche; en el centro, el mapa integrado al fondo; a la derecha, el clima por horas y tus próximos mantenimientos, con el reproductor y la barra de apps debajo.	Nền than đá (hoặc ngọc trai khi sáng) với chùm sáng chéo. Bên trái là đồng hồ tốc độ và xe nhìn từ trên xuống, tự bật đèn khi trời tối; ở giữa là bản đồ hòa vào nền; bên phải là thời tiết theo giờ và các hạng mục bảo dưỡng sắp tới, với trình phát và thanh ứng dụng bên dưới.
+Color del carro	Màu xe
+El carro del tema Faro, visto desde arriba. También se cambia con una presión larga sobre el carro.	Xe trong chủ đề Đèn pha, nhìn từ trên xuống. Cũng đổi được bằng nhấn giữ lên xe.
+Intensidad del mapa	Cường độ bản đồ
+Qué tan visible es el mapa sobre el fondo. Auto lo pone más fuerte en las pantallas sencillas de los radios y suave en las de alta gama. Súbela si al sol no se ve bien.	Độ rõ của bản đồ trên nền. Tự động tăng trên đầu máy đơn giản và giảm nhẹ trên dòng cao cấp. Tăng nếu trời nắng không nhìn rõ.
+Baja	Thấp
+Media	Trung bình
+Alta	Cao
+Negro	Đen
+Sin mantenimientos programados	Không có bảo dưỡng nào được lên lịch
+Toca para agregar uno	Nhấn để thêm
+Navegar	Điều hướng
+Música sonando	Đang có nhạc phát
+Toca para ver la canción	Nhấn để xem bài hát
+Ver la canción de tus apps	Xem bài hát từ các ứng dụng của bạn
+Para mostrar la canción, el artista y la carátula de Spotify, YouTube Music y otras apps, TN Launcher necesita «Acceso a notificaciones». Solo lo usa para leer lo que suena: no guarda ni envía nada.	Để hiển thị tên bài, nghệ sĩ và bìa từ Spotify, YouTube Music và các ứng dụng khác, TN Launcher cần «Quyền truy cập thông báo». Chỉ dùng để đọc nội dung đang phát: không lưu hay gửi đi đâu cả.
+No volver a mostrar	Không hiện lại
+Esta pantalla no tiene el ajuste de «Acceso a notificaciones». Se puede activar una sola vez desde una computadora con ADB:	Màn hình này không có mục «Quyền truy cập thông báo». Có thể bật một lần từ máy tính bằng ADB:
+Spotify, YouTube Music y otras apps de la pantalla (acceso a notificaciones)	Spotify, YouTube Music và các ứng dụng khác trên màn hình (quyền truy cập thông báo)
+Encendidas	Đã bật
+Apagadas	Đã tắt
+Espera para pasar a oscuro	Chờ chuyển sang tối
+Cuánto debe durar el cambio (luces encendidas, poco brillo…) antes de oscurecer	Phải duy trì bao lâu trước khi chuyển tối (bật đèn xe, độ sáng thấp…)
+Espera para pasar a claro	Chờ chuyển sang sáng
+Útil si al apagar el carro de noche se apagan las luces y la pantalla pasa a claro de golpe	Hữu ích khi tắt xe vào ban đêm làm tắt đèn và màn hình sáng đột ngột
+Sin espera	Không chờ
+Marca de la pantalla	Hãng màn hình
+Genérica	Chung
+Detectada:	Đã phát hiện:
+No se detectó una marca con funciones propias	Không phát hiện hãng có tính năng riêng
+Datos del carro	Dữ liệu xe
+Lectura actual	Giá trị hiện tại
+Servicio com.syu.ms:	Dịch vụ com.syu.ms:
+sin caja CAN	không có hộp CAN
+Esperando datos	Đang chờ dữ liệu
+Luces del carro	Đèn xe
+Sin datos	Không có dữ liệu
+sin conectar	chưa kết nối
+conectando	đang kết nối
+conectado	đã kết nối
+desconectado	đã ngắt kết nối
+no se encontró com.syu.ms	không tìm thấy com.syu.ms
+com.syu.ms no respondió	com.syu.ms không phản hồi
+com.syu.ms se reinició	com.syu.ms đã khởi động lại
+Tema según las luces, batería y temperatura exterior	Chủ đề theo đèn xe, ắc quy và nhiệt độ ngoài trời
+Pantallas FYT (com.syu.ms)	Màn hình FYT (com.syu.ms)
+luces detectadas	đã phát hiện đèn
+Auto: por horario. Sistema: sigue las luces del carro (pantalla FYT)	Tự động: theo giờ. Hệ thống: theo đèn xe (màn hình FYT)
+Espera para cambiar de tema	Chờ đổi chủ đề
+Evita cambios de golpe, p. ej. al apagar el carro de noche	Tránh đổi đột ngột, vd: khi tắt xe vào ban đêm
+Para seguirlas, elige Apariencia → Tema → Modo → Sistema	Để theo dõi, chọn Giao diện → Chủ đề → Chế độ → Hệ thống
+Elige qué datos del carro se ven arriba, junto al Wi-Fi	Chọn dữ liệu xe nào hiển thị ở trên, cạnh Wi-Fi
+Tensión de la batería	Điện áp ắc quy
+Medida por la pantalla; no necesita la caja CAN	Do màn hình đo; không cần hộp CAN
+Temperatura exterior	Nhiệt độ ngoài trời
+Del sensor del carro; necesita la caja CAN	Từ cảm biến xe; cần hộp CAN
+pantalla FYT detectada: elígela en Tu vehículo → Equipo	đã phát hiện màn hình FYT: hãy chọn trong Xe của tôi → Thiết bị
+esta pantalla no informa las luces	màn hình này không báo trạng thái đèn
+Vehículo	Xe
+Monitor del vehículo	Giám sát xe
+Batería	Ắc quy
+Carga del motor	Tải động cơ
+Acelerador	Bàn đạp ga
+Aire de admisión	Khí nạp
+Combustible	Nhiên liệu
+Mezcla corta	Hòa khí ngắn hạn
+Mezcla larga	Hòa khí dài hạn
+Flujo de aire	Lưu lượng khí
+Presión del múltiple	Áp suất cổng nạp
+Consumo del motor	Tiêu thụ động cơ
+Consumo por hora	Tiêu thụ theo giờ
+Aceite del motor	Dầu động cơ
+Panel de datos	Bảng dữ liệu
+Datos del panel	Dữ liệu bảng
+Datos del motor	Dữ liệu động cơ
+Cilindrada del motor	Dung tích động cơ
+Cilindrada del motor (litros)	Dung tích động cơ (lít)
+Protocolo	Giao thức
+CAN 11 bits · 500 kbps	CAN 11 bit · 500 kbps
+CAN 29 bits · 500 kbps	CAN 29 bit · 500 kbps
+CAN 11 bits · 250 kbps	CAN 11 bit · 250 kbps
+CAN 29 bits · 250 kbps	CAN 29 bit · 250 kbps
+Escribe un número entre 0,5 y 8	Nhập số từ 0,5 đến 8
+Máximo 6 datos	Tối đa 6 dữ liệu
+Hasta 6 datos del escáner, por ejemplo RPM, velocidad, refrigerante y consumo	Tối đa 6 dữ liệu từ máy chẩn đoán, ví dụ RPM, tốc độ, nước làm mát và tiêu thụ
+Conectando con el escáner…	Đang kết nối với máy chẩn đoán…
+Conectado	Đã kết nối
+Esperando al auto (¿contacto apagado?)	Đang chờ xe (đã tắt máy?)
+Escáner conectado. Vigilando el motor.	Đã kết nối máy chẩn đoán. Đang theo dõi động cơ.
+Se perdió la conexión con el escáner.	Đã mất kết nối với máy chẩn đoán.
+Códigos borrados.	Đã xóa mã lỗi.
+El auto no aceptó borrar los códigos.	Xe không chấp nhận xóa mã lỗi.
+El escáner no logra hablar con el auto. ¿Está el contacto puesto?	Máy chẩn đoán không giao tiếp được với xe. Đã bật máy chưa?
+El escáner no responde	Máy chẩn đoán không phản hồi
+El escáner cerró la conexión	Máy chẩn đoán đã đóng kết nối
+El Bluetooth está apagado	Bluetooth đã tắt
+Este equipo no tiene Bluetooth	Thiết bị này không có Bluetooth
+No se pudo conectar	Không thể kết nối
+Motor sobrecalentado: {}	Động cơ quá nóng: {}
+Refrigerante alto: {}	Nước làm mát cao: {}
+El refrigerante sube rápido: {}	Nước làm mát tăng nhanh: {}
+Voltaje alto: {}	Điện áp cao: {}
+Voltaje bajo: {}	Điện áp thấp: {}
+RPM muy altas: {}	RPM quá cao: {}
+Motor muy exigido: {}	Động cơ bị quá tải: {}
+Aire de admisión muy caliente: {}	Khí nạp quá nóng: {}
+Poco combustible: {}	Nhiên liệu ít: {}
+Mezcla pobre ({}): {}	Hòa khí nghèo ({}): {}
+Mezcla rica ({}): {}	Hòa khí giàu ({}): {}
+Aceite del motor muy caliente: {}	Dầu động cơ quá nóng: {}
+Código de falla {}	Mã lỗi {}
+Código pendiente {}	Mã lỗi chờ {}
+revisa el detalle en la pantalla	xem chi tiết trên màn hình
+Detente en un lugar seguro y apaga el motor. No abras la tapa del radiador en caliente. Espera que enfríe y revisa el nivel de refrigerante, el electroventilador y la correa.	Dừng xe nơi an toàn và tắt máy. Không mở nắp két nước khi còn nóng. Đợi nguội rồi kiểm tra mức nước làm mát, quạt két nước và dây curoa.
+Baja la exigencia: usa una marcha más baja, apaga el aire acondicionado y, si sigue subiendo, pon la calefacción al máximo y busca dónde parar.	Giảm tải: dùng số thấp hơn, tắt điều hòa và nếu nhiệt vẫn tăng thì bật sưởi max rồi tìm chỗ dừng.
+Baja la exigencia: usa una marcha más baja, apaga el aire acondicionado y vigila que el electroventilador encienda.	Giảm tải: dùng số thấp hơn, tắt điều hòa và theo dõi quạt két nước có bật không.
+El alternador está cargando de más y puede dañar la batería. Revísalo pronto.	Máy phát đang sạc quá mức, có thể hỏng ắc quy. Hãy kiểm tra sớm.
+El alternador no está cargando bien: apaga lo que no necesites (aire, luces extra) y ve a un taller antes de que se descargue la batería. Revisa la correa.	Máy phát không sạc tốt: tắt thiết bị không cần thiết (điều hòa, đèn phụ) và đi sửa trước khi ắc quy hết điện. Kiểm tra dây curoa.
+Baja la velocidad o usa una marcha más alta. En bajadas, frena con motor sin pasar la zona roja.	Giảm tốc độ hoặc dùng số cao hơn. Khi xuống dốc, dùng phanh động cơ nhưng đừng để vòng tua vào vùng đỏ.
+El motor va al máximo hace rato. En cuestas largas usa una marcha más baja y deja descansar el motor y la caja.	Động cơ đã chạy max tải một lúc. Trên dốc dài hãy dùng số thấp hơn và cho động cơ cùng hộp số nghỉ.
+El aire que entra al motor está muy caliente: pierde potencia. Si estás detenido, avanza para que circule aire.	Khí vào động cơ quá nóng nên mất công suất. Nếu đang đứng yên, hãy đi chậm để khí lưu thông.
+Carga combustible en la próxima estación. En la montaña puede no haber más adelante.	Đổ nhiên liệu tại trạm kế tiếp. Trên miền núi phía trước có thể không còn trạm.
+El motor recibe menos combustible del que necesita: puede ser una fuga de vacío, el filtro de combustible o el sensor MAF. Puede perder fuerza en subidas.	Động cơ nhận ít nhiên liệu hơn cần: có thể lọt khí, tắc lọc nhiên liệu hoặc hỏng cảm biến MAF. Có thể yếu khi lên dốc.
+El motor recibe más combustible del necesario: revisa el filtro de aire, el sensor MAF o un inyector que gotee.	Động cơ nhận nhiều nhiên liệu hơn cần: kiểm tra lọc gió, cảm biến MAF hoặc kim phun bị rỉ.
+Baja la exigencia y revisa el nivel de aceite cuando puedas parar.	Giảm tải và kiểm tra mức dầu khi có thể dừng xe.
+código	mã
+códigos	các mã
+Carrocería (airbag, cinturones, luces, cierre…)	Thân xe (túi khí, dây an toàn, đèn, khóa…)
+Chasis (frenos ABS, dirección, suspensión, 4x4)	Khung gầm (phanh ABS, lái, treo, 4x4)
+Comunicación entre computadores del auto	Giao tiếp giữa các bộ điều khiển trên xe
+Motor: mezcla de aire y combustible	Động cơ: hòa khí không khí và nhiên liệu
+Motor: encendido y fallas de encendido	Động cơ: đánh lửa và lỗi đánh lửa
+Control de emisiones	Kiểm soát khí thải
+Velocidad, ralentí y entradas auxiliares	Tốc độ, chạy không tải và đầu vào phụ
+Computador del motor y sus salidas	Máy tính động cơ và đầu ra của nó
+Caja de cambios	Hộp số
+Motor o caja (sistema híbrido u otro)	Động cơ hoặc hộp số (hybrid hoặc khác)
+código propio de la marca	mã riêng của hãng
+La API key no es válida	Khóa API không hợp lệ
+La IA está ocupada o sin saldo. Intenta más tarde.	AI đang bận hoặc hết hạn mức. Thử lại sau.
+La IA no quiso responder	AI từ chối trả lời
+La IA respondió vacío	AI trả lời trống
+Luz del motor	Đèn báo động cơ
+Conectar	Kết nối
+Auto simulado	Xe giả lập
+Apagado	Đã tắt
+En vivo	Trực tiếp
+Conecta tu escáner OBD-II	Kết nối máy chẩn đoán OBD-II
+1. Enchufa el escáner ELM327 en el conector OBD (bajo el volante) y pon el contacto.\n2. Si es Bluetooth, emparéjalo primero en los ajustes de Bluetooth del equipo (clave 1234 o 0000).\n3. Toca ⚙ para elegirlo y luego Conectar.\n\nTN Launcher vigila la temperatura, el voltaje, la mezcla y los códigos de falla, y te avisa por voz aunque estés en otra app.	1. Cắm máy ELM327 vào cổng OBD (dưới vô lăng) rồi bật máy.\\n2. Nếu dùng Bluetooth, ghép đôi trước trong cài đặt Bluetooth của thiết bị (mã 1234 hoặc 0000).\\n3. Nhấn ⚙ để chọn máy rồi nhấn Kết nối.\\n\\nTN Launcher theo dõi nhiệt độ, điện áp, hòa khí và mã lỗi, đồng thời cảnh báo bằng giọng nói dù bạn đang ở ứng dụng khác.
+Elegir escáner	Chọn máy chẩn đoán
+Probar con un auto simulado	Thử với xe giả lập
+Alertas	Cảnh báo
+Todo normal por ahora.	Mọi thứ bình thường hiện tại.
+Sin monitor activo.	Không có giám sát nào đang chạy.
+Códigos de falla	Mã lỗi
+El auto no tiene códigos guardados.	Xe không lưu mã lỗi nào.
+Se revisan al conectar y cada 30 segundos.	Được kiểm tra lúc kết nối và mỗi 30 giây.
+Pendiente	Đang chờ
+Grave	Nghiêm trọng
+Leve	Nhẹ
+Revisar	Kiểm tra
+Toca para ver qué hacer	Nhấn để xem cách xử lý
+Borrar códigos	Xóa mã lỗi
+Hace {} min	Cách {} phút trước
+Qué hacer	Cách xử lý
+Explicación de la IA	Giải thích của AI
+Este código no está en la tabla sin conexión: suele ser un código propio de la marca. La IA puede explicarlo.	Mã này không có trong bảng ngoại tuyến: thường là mã riêng của hãng. AI có thể giải thích.
+Ojo: los códigos de airbag, ABS y carrocería normalmente no se leen con OBD-II genérico; si aparece aquí es porque el auto lo reporta al computador del motor.	Lưu ý: mã túi khí, ABS và thân xe thường không đọc được bằng OBD-II chung; nếu xuất hiện ở đây là do xe báo lên máy tính động cơ.
+Volver a preguntar a la IA	Hỏi lại AI
+Explicar con IA	Giải thích bằng AI
+Para que una IA explique los códigos, pon tu API key (Claude, Groq, Gemini u otra) en ⚙ → Inteligencia artificial. Las explicaciones se guardan en el equipo y después funcionan sin internet.	Để AI giải thích mã lỗi, hãy nhập API key (Claude, Groq, Gemini hoặc khác) trong ⚙ → Trí tuệ nhân tạo. Các giải thích được lưu trên thiết bị và sau đó hoạt động cả khi không có internet.
+Preguntando a la IA…	Đang hỏi AI…
+No se pudo consultar la IA	Không thể truy vấn AI
+Apaga el motor y deja solo el contacto puesto para borrar los códigos.	Tắt động cơ, chỉ bật máy rồi mới xóa mã lỗi.
+¿Borrar los códigos de falla?	Xóa mã lỗi?
+Se apaga la luz del motor y se borran los datos que usa el taller para diagnosticar. Si la falla sigue, el código volverá a aparecer. Anota los códigos antes.	Đèn báo động cơ sẽ tắt và dữ liệu dùng để chẩn đoán tại gara bị xóa. Nếu lỗi còn, mã sẽ xuất hiện lại. Hãy ghi lại mã trước.
+Escáner	Máy chẩn đoán
+Mi vehículo (para la IA)	Xe của tôi (cho AI)
+Inteligencia artificial	Trí tuệ nhân tạo
+Sin configurar	Chưa thiết lập
+Avisos por voz	Cảnh báo bằng giọng nói
+Sí	Có
+Encender el monitor al iniciar TN Launcher	Bật giám sát khi khởi động TN Launcher
+Registro de la conexión	Nhật ký kết nối
+Ajustes del vehículo	Cài đặt xe
+Tu vehículo: marca, modelo, año, motor y caja	Xe của bạn: hãng, model, năm, động cơ và hộp số
+Ej.: Kia Sorento 2010 2.4 bencina 4x4 automático	Vd: Kia Sorento 2010 2.4 xăng 4x4 tự động
+Escáner Wi-Fi (escribir IP y puerto)	Máy chẩn đoán Wi-Fi (nhập IP và cổng)
+Auto simulado (para probar)	Xe giả lập (để thử)
+No hay escáneres Bluetooth emparejados: emparéjalo en los ajustes del equipo	Không có máy Bluetooth nào được ghép đôi: hãy ghép trong cài đặt thiết bị
+Elige tu escáner	Chọn máy chẩn đoán của bạn
+IP y puerto del escáner Wi-Fi	IP và cổng của máy Wi-Fi
+Escribe IP:puerto, por ejemplo 192.168.0.10:35000	Nhập IP:cổng, ví dụ 192.168.0.10:35000
+Proveedor	Nhà cung cấp
+Modelo	Model
+Dirección de la API	Địa chỉ API
+Borrar la API key	Xóa API key
+La IA recibe solo el código, el vehículo que escribiste y los datos del motor; nunca tu ubicación. Cada consulta la cobra tu proveedor con tu API key.	AI chỉ nhận mã lỗi, thông tin xe bạn nhập và dữ liệu động cơ; không bao giờ nhận vị trí của bạn. Mỗi lần hỏi đều được nhà cung cấp tính phí bằng API key của bạn.
+Aviso sobre	Cảnh báo trên
+alerta sobre	cảnh báo trên
+Aviso bajo	Cảnh báo dưới
+alerta bajo	cảnh báo dưới
+Aviso sobre ±	Cảnh báo trên ±
+alerta sobre ±	cảnh báo trên ±
+Con el motor en marcha debe estar entre 13,5 y 14,8 V. Con el motor apagado, 12,4 a 12,8 V es normal.	Khi máy đang chạy phải từ 13,5 đến 14,8 V. Khi tắt máy, 12,4 đến 12,8 V là bình thường.
+Normal en marcha: 85 a 98 °C. También avisa si sube más de 4 °C por minuto sobre 95 °C.	Bình thường khi chạy: 85 đến 98 °C. Cũng cảnh báo nếu tăng hơn 4 °C/phút trên 95 °C.
+Cuánto corrige el computador la mezcla. Positivo = le falta combustible (fuga de aire); negativo = le sobra.	Mức máy tính điều chỉnh hòa khí. Dương = thiếu nhiên liệu (lọt khí); âm = thừa.
+Solo informativo: este dato no genera alertas.	Chỉ mang tính thông tin: dữ liệu này không tạo cảnh báo.
+Otra compatible con OpenAI	Khác tương thích OpenAI
+elegir…	chọn…
+Probar la IA	Thử AI
+Primero escribe la API key	Hãy nhập API key trước
+Buscando los modelos del proveedor…	Đang tìm model của nhà cung cấp…
+recomendado	được khuyến nghị
+Escribir otro…	Nhập khác…
+Preguntando por el código de ejemplo P0711…	Đang hỏi về mã mẫu P0711…
+La IA funciona · P0711 de ejemplo	AI hoạt động · P0711 mẫu
+Volver	Quay lại
+Elige el modelo de la IA en los ajustes	Chọn model AI trong cài đặt
+Escribe la dirección de la API en los ajustes	Nhập địa chỉ API trong cài đặt
+Escaneando	Đang quét
+Escaneo terminado.	Đã quét xong.
+El escaneo se cortó	Quét bị ngắt
+Escanear todo lo que entrega el auto	Quét mọi dữ liệu xe cung cấp
+Conecta el escáner con el contacto puesto (mejor con el motor en marcha) y vuelve a intentarlo.	Cắm máy chẩn đoán, bật máy (tốt nhất là đang chạy động cơ) rồi thử lại.
+Pregunta al auto por cada dato estándar y por los datos propios de la marca del motor y la caja. Tarda hasta 2 minutos y mientras tanto las alertas se pausan: hazlo detenido. Solo lee, no cambia nada en el auto.	Hỏi xe từng dữ liệu chuẩn và dữ liệu riêng của hãng động cơ, hộp số. Mất tới 2 phút, trong lúc đó các cảnh báo tạm dừng: hãy làm khi đứng yên. Chỉ đọc, không thay đổi gì trên xe.
+Escanear	Quét
+Guardado en	Lưu vào
+Lo que entrega tu auto	Những gì xe bạn cung cấp
+Consumo	Tiêu thụ
+calculado	được tính
+Panel	Bảng
+Todos los datos	Tất cả dữ liệu
+Datos en vivo	Dữ liệu trực tiếp
+Monitores de emisiones	Giám sát khí thải
+✓ listo · ✗ aún no termina su prueba (normal después de borrar códigos o desconectar la batería).	✓ sẵn sàng · ✗ chưa hoàn tất bài kiểm tra (bình thường sau khi xóa mã hoặc ngắt ắc quy).
+Fallas de encendido	Lỗi đánh lửa
+Sistema de combustible	Hệ thống nhiên liệu
+Componentes	Thành phần
+Catalizador	Bộ chuyển đổi xúc tác
+Catalizador calefaccionado	Bộ xúc tác gia nhiệt
+Vapores de combustible (EVAP)	Hơi nhiên liệu (EVAP)
+Aire secundario	Khí phụ
+Sensores de oxígeno	Cảm biến oxy
+Calefactor de sensores de oxígeno	Bộ gia nhiệt cảm biến oxy
+Recirculación de gases (EGR)	Tái tuần hoàn khí (EGR)
+Preguntar a la IA	Hỏi AI
+Ajustar esta alerta	Chỉnh cảnh báo này
+Alertas a vigilar	Cảnh báo cần theo dõi
+Subida rápida del refrigerante	Nước làm mát tăng nhanh
+Códigos de falla nuevos (aviso por voz)	Mã lỗi mới (cảnh báo bằng giọng nói)
+aviso	cảnh báo
+alerta	cảnh báo
+bajo	thấp
+Vigilar	Theo dõi
+Valores de fábrica	Giá trị mặc định
+Escribe un número	Nhập một số
+Datos del motor cuando se registró la falla	Dữ liệu động cơ lúc ghi nhận lỗi
+Buscar escáneres Bluetooth cercanos	Tìm máy Bluetooth gần đây
+Emparejado	Đã ghép đôi
+emparejado	đã ghép đôi
+No se pudo emparejar. Prueba con la clave 1234 o 0000.	Không ghép đôi được. Thử mã 1234 hoặc 0000.
+Sin el permiso de ubicación Android no deja buscar equipos Bluetooth	Không có quyền vị trí nên Android không cho tìm thiết bị Bluetooth
+No se encontraron equipos. ¿Está el escáner enchufado y el contacto puesto?	Không tìm thấy thiết bị. Máy đã cắm và đã bật máy chưa?
+Buscando… (enchufa el escáner y pon el contacto)	Đang tìm… (cắm máy chẩn đoán rồi bật máy)
+Emparejando… si pide clave, escribe 1234 o 0000	Đang ghép đôi… nếu hỏi mã, nhập 1234 hoặc 0000
+Emparéjalo en los ajustes de Bluetooth del equipo	Ghép đôi trong cài đặt Bluetooth của thiết bị
+Los escáneres suelen llamarse OBDII, OBD2, V-LINK o Vgate.	Máy chẩn đoán thường có tên OBDII, OBD2, V-LINK hoặc Vgate.
+Buscar de nuevo	Tìm lại
+Gráficos en vivo	Đồ thị trực tiếp
+Desliza el dedo sobre un gráfico para ver el valor de cada momento. Toca los datos de arriba para comparar hasta 3.	Trượt ngón tay trên đồ thị để xem giá trị từng thời điểm. Nhấn dữ liệu ở trên để so sánh tối đa 3.
+mín	thấp nhất
+máx	cao nhất
+prom	tb
+ahora	bây giờ
+hace	trước đây
+Esperando datos…	Đang chờ dữ liệu…
+Monitor apagado · toca para conectar	Giám sát đã tắt · nhấn để kết nối
+monitor apagado	giám sát đã tắt
+VEHÍCULO	XE
+Qué muestra cada tarjeta	Mỗi thẻ hiển thị gì
+Música, el monitor del vehículo (temperatura, voltaje, RPM y alertas) o un gráfico en vivo	Nhạc, giám sát xe (nhiệt độ, điện áp, RPM và cảnh báo) hoặc đồ thị trực tiếp
+Gráfico en vivo	Đồ thị trực tiếp
+Gráfico del reproductor	Đồ thị trình phát
+Dato del escáner que se grafica (últimos 5 minutos)	Dữ liệu từ máy chẩn đoán được vẽ đồ thị (5 phút gần nhất)
+Tarjeta del centro	Thẻ trung tâm
+El mapa, el monitor del vehículo o un gráfico en vivo. Sin el mapa, Android Auto y CarPlay se abren desde la barra de botones	Bản đồ, giám sát xe hoặc đồ thị trực tiếp. Không có bản đồ thì Android Auto và CarPlay mở từ thanh nút
+Gráfico del centro	Đồ thị trung tâm
+Velocidad (GPS)	Tốc độ (GPS)
+Recuadro de la velocidad	Ô tốc độ
+La velocidad del GPS o, en grande, otro dato del escáner (por ejemplo la temperatura del refrigerante)	Tốc độ GPS hoặc, để to hơn, một dữ liệu khác từ máy chẩn đoán (ví dụ nhiệt độ nước làm mát)
+Esta tarjeta	Thẻ này
+Cambiar esta tarjeta…	Đổi thẻ này…
+¿Qué dato graficar?	Dữ liệu nào để vẽ đồ thị?
+Monitor apagado	Giám sát đã tắt
+Cambiar qué muestra…	Đổi nội dung hiển thị…
+◀  Mover a la izquierda	◀  Chuyển sang trái
+Mover a la derecha  ▶	Chuyển sang phải  ▶
+Ancho de la tarjeta…	Độ rộng thẻ…
+Ancho de la tarjeta	Độ rộng thẻ
+Volver al orden y tamaño de siempre	Về thứ tự và kích thước mặc định
+Ya está a la izquierda	Đã ở bên trái rồi
+Ya está a la derecha	Đã ở bên phải rồi
+Ancha	Rộng
+Muy ancha	Rất rộng
+✋  Ajustar con el dedo (mover y cambiar tamaño)	✋  Chỉnh bằng ngón tay (di chuyển và đổi kích thước)
+Arrastra la manija entre dos tarjetas para cambiar el ancho · arrastra una tarjeta para moverla	Kéo tay cầm giữa hai thẻ để đổi độ rộng · kéo một thẻ để di chuyển
+Listo	Xong
+límite	giới hạn
+se ajusta solo	tự điều chỉnh
+ancho	độ rộng
+VIAJE	CHUYẾN ĐI
+ALTITUD	ĐỘ CAO
+APPS	ỨNG DỤNG
+pendiente —	đang chờ —
+normal	bình thường
+Mantén presionado para reiniciar el viaje o cambiar los widgets	Nhấn giữ để bắt đầu lại chuyến đi hoặc đổi widget
+Quitar este acceso	Xóa lối tắt này
+Acceso directo {}	Lối tắt {}
+Altitud, pendiente y rumbo	Độ cao, độ dốc và hướng
+Viaje (km, tiempo, consumo)	Chuyến đi (km, thời gian, tiêu thụ)
+Dato del vehículo…	Dữ liệu xe…
+Accesos directos (3 apps)	Lối tắt (3 ứng dụng)
+Dato del vehículo	Dữ liệu xe
+Widget	Widget
+Reiniciar el viaje	Bắt đầu lại chuyến đi
+Quitar la franja	Xóa dải
+Franja de widgets	Dải widget
+¿Qué dato mostrar?	Hiển thị dữ liệu nào?
+Viaje reiniciado	Đã bắt đầu lại chuyến đi
+Quitar la franja de widgets de abajo	Xóa dải widget ở dưới
+Franja de widgets debajo (altitud, viaje, apps…)	Dải widget ở dưới (độ cao, chuyến đi, ứng dụng…)
+Arrastra las manijas para cambiar tamaños · arrastra una tarjeta para moverla · toca un widget para cambiarlo	Kéo tay cầm để đổi kích thước · kéo thẻ để di chuyển · nhấn widget để đổi
+Agregar franja de widgets	Thêm dải widget
+Agregar un widget	Thêm widget
+Ajustar tamaños con el dedo	Chỉnh kích thước bằng ngón tay
+Quitar este widget	Xóa widget này
+Accesos directos (apps)	Lối tắt (ứng dụng)
+MÚSICA	NHẠC
+Música (canción y controles)	Nhạc (bài hát và nút điều khiển)
+Arrastra las manijas para cambiar tamaños · arrastra una tarjeta para moverla · toca un widget para cambiarlo · ✕ oculta una tarjeta	Kéo tay cầm để đổi kích thước · kéo thẻ để di chuyển · nhấn widget để đổi · ✕ ẩn một thẻ
+Ocultar la tarjeta del vehículo	Ẩn thẻ xe
+Ocultar la tarjeta de música	Ẩn thẻ nhạc
+Mostrar la tarjeta del vehículo	Hiện thẻ xe
+Mostrar la tarjeta de música	Hiện thẻ nhạc
+Avance del encendido	Góc nâng pha
+Sonda O2 banco 1	Cảm biến O2 ngân hàng 1
+Sonda O2 banco 1 sensor 2	Cảm biến O2 ngân hàng 1 cảm biến 2
+Tiempo de marcha	Thời gian chạy máy
+Distancia con la luz del motor	Quãng đường khi sáng đèn động cơ
+EGR comandada	EGR được lệnh
+Arranques desde borrar códigos	Số lần khởi động từ lúc xóa mã
+Distancia desde borrar códigos	Quãng đường từ lúc xóa mã
+Presión barométrica	Áp suất khí quyển
+Catalizador banco 1	Bộ xúc tác ngân hàng 1
+Catalizador banco 1 sensor 2	Bộ xúc tác ngân hàng 1 cảm biến 2
+Carga absoluta	Tải tuyệt đối
+Mezcla comandada	Hòa khí được lệnh
+Acelerador relativo	Bàn đạp ga tương đối
+Acelerador B	Bàn đạp ga B
+Pedal D	Bàn đạp D
+Pedal E	Bàn đạp E
+Acelerador comandado	Bàn đạp ga được lệnh
+Tiempo con la luz del motor	Thời gian sáng đèn động cơ
+Tiempo desde borrar códigos	Thời gian từ lúc xóa mã
+Mezcla O2 banco 1	Hòa khí O2 ngân hàng 1
+Mezcla O2 banco 1 sensor 2	Hòa khí O2 ngân hàng 1 cảm biến 2
+API key	Khóa API
+Enviar el VIN a la IA	Gửi VIN cho AI
+La IA recibe solo el código, el vehículo que escribiste y los datos del motor; nunca tu ubicación. El VIN solo se envía si lo activas aquí. Cada consulta la cobra tu proveedor con tu API key.	AI chỉ nhận mã lỗi, thông tin xe bạn nhập và dữ liệu động cơ; không bao giờ nhận vị trí của bạn. VIN chỉ được gửi nếu bạn bật ở đây. Mỗi lần hỏi đều được nhà cung cấp tính phí bằng API key của bạn.
+RPM	RPM
+Escáner OBD-II	Máy chẩn đoán OBD-II
+Enciende el monitor del motor en «Escáner OBD-II»	Bật giám sát động cơ trong «Máy chẩn đoán OBD-II»
+Conectando…	Đang kết nối…
+Monitor del motor	Giám sát động cơ
+Está apagado: enciéndelo para conectar el escáner	Đang tắt: hãy bật để kết nối máy chẩn đoán
+Estado	Trạng thái
+Abrir el panel del vehículo	Mở bảng xe
+Medidores, alertas y códigos encima del tema que tengas	Đồng hồ, cảnh báo và mã lỗi hiện lên trên chủ đề bạn đang dùng
+Diagnóstico	Chẩn đoán
+Qué vigila TN Launcher y cuándo avisa por voz	TN Launcher theo dõi gì và khi nào cảnh báo bằng giọng nói
+Todo normal	Mọi thứ bình thường
+Qué significan y qué hacer; borrarlos con el motor apagado	Ý nghĩa và cách xử lý; xóa khi đã tắt máy
+Cada dato que entrega tu auto, con gráficos	Mọi dữ liệu xe cung cấp, kèm đồ thị
+Más	Khác
+Opcional: explica los códigos para tu auto en particular	Không bắt buộc: giải thích mã lỗi cho riêng xe bạn
+Motor, protocolo, panel y escaneo completo	Động cơ, giao thức, bảng và quét toàn bộ
+Bluetooth emparejado, Wi-Fi (IP y puerto) o un auto simulado para probar	Bluetooth đã ghép đôi, Wi-Fi (IP và cổng) hoặc xe giả lập để thử
+Empareja el escáner sin salir de TN Launcher (clave 1234 o 0000)	Ghép đôi máy chẩn đoán ngay trong TN Launcher (mã 1234 hoặc 0000)
+Reconectar	Kết nối lại
+Conectar al iniciar TN Launcher	Kết nối khi khởi động TN Launcher
+Las alertas funcionan aunque estés en otra app (con una notificación fija)	Cảnh báo vẫn hoạt động dù bạn ở ứng dụng khác (với thông báo cố định)
+Cómo conectar el escáner	Cách kết nối máy chẩn đoán
+1. Enchufa el escáner ELM327 en el conector OBD (bajo el volante) y pon el contacto.\n2. Bluetooth: emparéjalo con la clave 1234 o 0000. Wi-Fi: conecta la pantalla a la red del escáner y escribe su IP y puerto (casi siempre 192.168.0.10:35000).\n3. Elígelo arriba en «Escáner».	1. Cắm máy ELM327 vào cổng OBD rồi bật máy.\\n2. Bluetooth: ghép đôi với mã 1234 hoặc 0000. Wi-Fi: kết nối màn hình vào mạng của máy rồi nhập IP và cổng (thường là 192.168.0.10:35000).\\n3. Chọn máy ở mục «Máy chẩn đoán» phía trên.
+Lo que respondió el escáner (para reportar un problema)	Phản hồi của máy chẩn đoán (để báo lỗi)
+Todo normal por ahora	Mọi thứ bình thường hiện tại
+Alerta	Cảnh báo
+Aviso	Thông báo
+Avisos	Các thông báo
+Habla aunque estés en Waze o con música	Vẫn nói dù bạn đang dùng Waze hoặc nghe nhạc
+Abrir el panel con una alerta grave	Mở bảng khi có cảnh báo nghiêm trọng
+Por ejemplo, el motor muy caliente o la batería que no carga	Ví dụ động cơ quá nóng hoặc ắc quy không sạc
+Más de 4 °C por minuto con el motor caliente	Hơn 4 °C/phút khi động cơ đã nóng
+Cuándo avisa cada dato	Khi nào cảnh báo từng dữ liệu
+Códigos guardados en el auto	Mã lỗi lưu trên xe
+El auto no tiene códigos guardados	Xe không lưu mã lỗi nào
+Se revisan al conectar y cada 30 segundos	Được kiểm tra lúc kết nối
+Luz del motor encendida	Sáng đèn báo động cơ
+El computador del motor confirmó una falla	Máy tính động cơ đã xác nhận lỗi
+Con el motor apagado y el contacto puesto. Anota los códigos antes: no se puede deshacer	Khi đã tắt động cơ và bật máy. Ghi lại mã trước: không thể hoàn tác
+Conecta el escáner para ver los datos	Kết nối máy chẩn đoán để xem dữ liệu
+Gráficos	Đồ thị
+Hasta 3 datos a la vez, de 1 a 30 minutos	Tối đa 3 dữ liệu cùng lúc, từ 1 đến 30 phút
+La tuya: cada consulta la cobra tu proveedor	Của bạn: mỗi lần hỏi do nhà cung cấp tính phí
+Privacidad	Quyền riêng tư
+Qué se envía	Những gì được gửi đi
+Solo el código, el vehículo que escribas y los datos del motor de ese momento; nunca tu ubicación. Las respuestas se guardan en la pantalla	Chỉ mã lỗi, xe bạn nhập và dữ liệu động cơ tại thời điểm đó; không bao giờ là vị trí của bạn. Câu trả lời được lưu trên màn hình
+Tu vehículo (para la IA)	Xe của bạn (cho AI)
+Marca, modelo, año, motor y caja	Hãng, model, năm, động cơ và hộp số
+Identifica tu auto de forma única. Apagado por defecto	Định danh duy nhất cho xe của bạn. Tắt theo mặc định
+Probar	Thử
+Pregunta por un código de ejemplo	Hỏi về một mã mẫu
+Motor	Động cơ
+Para calcular el consumo en motores sin sensor MAF	Để tính tiêu thụ trên động cơ không có cảm biến MAF
+Automático casi siempre; fuerza uno si el escáner no lo detecta	Hầu như luôn tự động; chọn bắt buộc nếu máy không nhận diện được
+Panel del vehículo	Bảng xe
+Lado del panel	Vị trí bảng
+Pestaña en el borde	Thẻ ở cạnh màn hình
+Toca o desliza la pestaña para abrir el panel. Sin ella, ábrelo con un botón de la barra	Nhấn hoặc trượt thẻ để mở bảng. Nếu không có thẻ, mở bằng một nút trên thanh
+Informe de cada dato estándar y los propios de la marca. Solo lee	Báo cáo từng dữ liệu chuẩn và dữ liệu riêng của hãng. Chỉ đọc
+Ver el último informe	Xem báo cáo cuối
+Con un escáner ELM327 por Wi-Fi o Bluetooth: temperatura, batería, alertas por voz y códigos de falla	Với máy ELM327 qua Wi-Fi hoặc Bluetooth: nhiệt độ, ắc quy, cảnh báo giọng nói và mã lỗi
+También con la pestaña del borde o con un botón de la barra	Cũng mở được bằng thẻ ở cạnh hoặc nút trên thanh
+Vehículo (OBD-II)	Xe (OBD-II)
+Sin elegir	Chưa chọn
+Apagada	Đã tắt
+Alerta sobre	Cảnh báo trên
+Alerta bajo	Cảnh báo dưới
+Alerta sobre ±	Cảnh báo trên ±
+No	Không
+Para que una IA explique los códigos, pon tu API key (Claude, Groq, Gemini u otra) en Ajustes → Tu vehículo → Escáner OBD-II → Inteligencia artificial. Las explicaciones se guardan en el equipo y después funcionan sin internet.	Để AI giải thích mã lỗi, hãy nhập API key (Claude, Groq, Gemini hoặc khác) trong Cài đặt → Xe của tôi → Máy chẩn đoán OBD-II → Trí tuệ nhân tạo. Các giải thích được lưu trên thiết bị và sau đó hoạt động cả khi không có internet.
+Se apaga la luz del motor y se borran los datos que usa el taller para diagnosticar; también se reinician los monitores de emisiones. No se puede deshacer y, si la falla sigue, el código volverá a aparecer. Anota los códigos antes.	Đèn báo động cơ sẽ tắt và dữ liệu dùng để chẩn đoán tại gara bị xóa; các giám sát khí thải cũng đặt lại. Không thể hoàn tác và nếu lỗi còn thì mã sẽ xuất hiện lại. Hãy ghi lại mã trước.
+Ej.: Kia Picanto 2019 1.2 gasolina mecánico	Vd: Kia Picanto 2019 1.2 xăng số tay
+Sin poner	Không gửi
+Escaneando… el avance se ve en el estado del escáner	Đang quét… tiến độ xem trong trạng thái máy chẩn đoán
+Todavía no hay un informe	Chưa có báo cáo
+Sin monitor activo	Không có giám sát nào chạy
+Sin códigos guardados	Không lưu mã lỗi nào
+Se revisan al conectar	Được kiểm tra lúc kết nối
+Ver todo	Xem tất cả
+1 activa	1 đang bật
+{} activas	{} đang bật
+Parada intermedia	Điểm dừng giữa đường
+Árbol de levas de admisión adelantado más de lo esperado (variador CVVT).	Trục cam nạp dẫn trước hơn dự kiến (biến thiên CVVT).
+Revisa nivel y estado del aceite: el variador funciona con presión de aceite. Si el aceite está bien, revisar la válvula solenoide OCV.	Kiểm tra mức và tình trạng dầu: bộ biến thiên chạy bằng áp suất dầu. Nếu dầu ổn, kiểm tra van điện từ OCV.
+Árbol de levas de admisión atrasado más de lo esperado (variador CVVT).	Trục cam nạp dẫn sau hơn dự kiến (biến thiên CVVT).
+Revisa nivel y estado del aceite. Si sigue, revisar la válvula OCV y la cadena de distribución.	Kiểm tra mức và tình trạng dầu. Nếu vẫn lỗi, kiểm tra van OCV và xích cam.
+Árbol de levas de escape adelantado más de lo esperado.	Trục cam xả dẫn trước hơn dự kiến.
+Revisa nivel y estado del aceite. Si sigue, revisar la válvula OCV de escape.	Kiểm tra mức và tình trạng dầu. Nếu vẫn lỗi, kiểm tra van OCV xả.
+La posición del cigüeñal y del árbol de levas no coinciden.	Vị trí trục khuỷu và trục cam không khớp nhau.
+Puede ser la cadena de distribución estirada o saltada. Evita exigir el motor y llévalo al taller pronto.	Có thể xích cam bị giãn hoặc nhảy răng. Tránh ép động cơ và đưa đi gara sớm.
+El sensor de flujo de aire (MAF) marca fuera de lo esperado.	Cảm biến lưu lượng khí (MAF) đọc ngoài phạm vi dự kiến.
+Revisa el filtro de aire y que no haya mangueras sueltas después del sensor. Limpiar el MAF con limpiador especial.	Kiểm tra lọc gió và các ống sau cảm biến không bị lỏng. Vệ sinh MAF bằng dung dịch chuyên dụng.
+Señal baja del sensor de flujo de aire (MAF).	Tín hiệu thấp từ cảm biến lưu lượng khí (MAF).
+Revisa el conector y el cableado del MAF.	Kiểm tra giắc cắm và dây dẫn của MAF.
+Señal alta del sensor de flujo de aire (MAF).	Tín hiệu cao từ cảm biến lưu lượng khí (MAF).
+El sensor de presión del múltiple (MAP) marca fuera de lo esperado.	Cảm biến áp suất cổng nạp (MAP) đọc ngoài phạm vi dự kiến.
+Revisa mangueras de vacío y el conector del sensor MAP.	Kiểm tra ống chân không và giắc cắm của cảm biến MAP.
+El sensor de temperatura del aire de admisión marca fuera de lo esperado.	Cảm biến nhiệt độ khí nạp đọc ngoài phạm vi dự kiến.
+Revisa el conector del sensor. No suele dejarte botado.	Kiểm tra giắc cắm cảm biến. Thường không làm xe chết máy.
+Señal baja del sensor de temperatura del aire de admisión.	Tín hiệu thấp từ cảm biến nhiệt độ khí nạp.
+Revisa el conector y el cableado del sensor.	Kiểm tra giắc cắm và dây dẫn của cảm biến.
+Señal alta del sensor de temperatura del aire de admisión.	Tín hiệu cao từ cảm biến nhiệt độ khí nạp.
+El sensor de temperatura del refrigerante marca fuera de lo esperado.	Cảm biến nhiệt độ nước làm mát đọc ngoài phạm vi dự kiến.
+No confíes en el indicador de temperatura hasta revisarlo. Vigila que el electroventilador encienda.	Đừng tin vào kim báo nhiệt độ trước khi kiểm tra. Theo dõi quạt két nước có bật không.
+Señal baja del sensor de temperatura del refrigerante.	Tín hiệu thấp từ cảm biến nhiệt độ nước làm mát.
+Sin este dato el motor puede sobrecalentarse sin avisar. Revisa nivel de refrigerante y el conector del sensor.	Không có dữ liệu này động cơ có thể quá nóng mà không báo. Kiểm tra mức nước làm mát và giắc cắm cảm biến.
+Señal alta del sensor de temperatura del refrigerante.	Tín hiệu cao từ cảm biến nhiệt độ nước làm mát.
+El sensor de posición del acelerador marca fuera de lo esperado.	Cảm biến vị trí bàn đạp ga đọc ngoài phạm vi dự kiến.
+El motor puede entrar en modo de emergencia (poca potencia). Revisa el cuerpo de aceleración y su conector.	Động cơ có thể vào chế độ khẩn cấp (yếu máy). Kiểm tra cụm bướm ga và giắc cắm.
+Señal baja del sensor de posición del acelerador.	Tín hiệu thấp từ cảm biến vị trí bàn đạp ga.
+Puede entrar en modo de emergencia. Revisa el conector del cuerpo de aceleración.	Có thể vào chế độ khẩn cấp. Kiểm tra giắc cắm cụm bướm ga.
+Señal alta del sensor de posición del acelerador.	Tín hiệu cao từ cảm biến vị trí bàn đạp ga.
+El motor tarda mucho en llegar a temperatura para el control de mezcla.	Động cơ mất quá lâu mới đạt nhiệt độ để điều khiển hòa khí.
+Suele ser el termostato abierto o el sensor de temperatura. Revisa en el taller.	Thường do cảm biến nhiệt độ hỏng hoặc ống hằng nhiệt mở. Kiểm tra tại gara.
+El refrigerante no llega a la temperatura del termostato.	Nước làm mát không đạt nhiệt độ của ống hằng nhiệt.
+Casi siempre es el termostato pegado abierto. Gasta más combustible y calienta poco la cabina; cámbialo cuando puedas.	Gần như luôn là ống hằng nhiệt bị kẹt mở. Tốn nhiên liệu hơn và sưởi kém; hãy thay khi có thể.
+Falla en el circuito del sensor de oxígeno delantero (banco 1).	Lỗi mạch cảm biến oxy trước (ngân hàng 1).
+Revisa el conector del sensor. Gastarás algo más de combustible.	Kiểm tra giắc cắm cảm biến. Sẽ tốn thêm chút nhiên liệu.
+El sensor de oxígeno delantero responde lento.	Cảm biến oxy trước phản hồi chậm.
+El sensor está viejo. Cámbialo cuando puedas.	Cảm biến đã cũ. Hãy thay khi có thể.
+Falla en el calentador del sensor de oxígeno delantero.	Lỗi bộ gia nhiệt cảm biến oxy trước.
+Revisa el fusible y el conector del sensor. Se puede seguir.	Kiểm tra cầu chì và giắc cắm cảm biến. Vẫn đi được.
+Falla en el calentador del sensor de oxígeno trasero.	Lỗi bộ gia nhiệt cảm biến oxy sau.
+Mezcla pobre: entra más aire o llega menos combustible de lo que debería.	Hòa khí nghèo: vào nhiều không khí hoặc ít nhiên liệu hơn mức cần.
+Busca fugas de vacío (mangueras, junta de admisión), revisa el MAF, la presión de combustible y el filtro. En subidas largas puede perder fuerza.	Tìm rò rỉ chân không (ống, gioăng cổng nạp), kiểm tra MAF, áp suất nhiên liệu và lọc. Trên dốc dài có thể yếu máy.
+Mezcla rica: llega más combustible del que debería.	Hòa khí giàu: vào nhiều nhiên liệu hơn mức cần.
+Revisa el filtro de aire, el MAF, inyectores que goteen y el regulador de presión.	Kiểm tra lọc gió, MAF, kim phun rỉ và bộ điều áp.
+Temperatura del motor excesiva.	Nhiệt độ động cơ quá cao.
+Detente en un lugar seguro y apaga el motor. No abras la tapa del radiador en caliente. Revisa refrigerante, ventilador y correa.	Dừng xe nơi an toàn và tắt máy. Không mở nắp két nước khi còn nóng. Kiểm tra nước làm mát, quạt và dây curoa.
+Falla en el circuito del relé de la bomba de combustible.	Lỗi mạch rơ le bơm nhiên liệu.
+El motor puede apagarse sin aviso. Revisa relé y fusible de la bomba.	Động cơ có thể tắt đột ngột. Kiểm tra rơ le và cầu chì bơm.
+Falla en el inyector del cilindro {}.	Lỗi kim phun xi lanh {}.
+Puede fallar el cilindro {}. Revisa el conector del inyector.	Xi lanh {} có thể không cháy. Kiểm tra giắc cắm kim phun.
+Fallas de encendido en varios cilindros.	Lỗi đánh lửa ở nhiều xi lanh.
+Si la luz del motor parpadea, baja la velocidad y no exijas el motor: el catalizador se puede dañar. Revisa bujías, bobinas, combustible y fugas de vacío.	Nếu đèn động cơ nhấp nháy, giảm tốc và đừng ép máy: bộ xúc tác có thể hỏng. Kiểm tra bugi, bobin, nhiên liệu và rò rỉ chân không.
+Falla de encendido en el cilindro {}.	Lỗi đánh lửa tại xi lanh {}.
+Si la luz parpadea, no exijas el motor. Intercambia la bobina del cilindro {} con otra para ver si la falla se mueve; revisa la bujía.	Nếu đèn nhấp nháy, đừng ép động cơ. Đổi bobin xi lanh {} với xi lanh khác để xem lỗi có chuyển theo không; kiểm tra bugi.
+Falla en el circuito del sensor de detonación.	Lỗi mạch cảm biến gõ máy (detonation).
+El motor se protege atrasando el encendido: tendrá menos fuerza. Usa el combustible recomendado y revisa el conector del sensor.	Động cơ tự bảo vệ bằng cách trễ đánh lửa nên sẽ yếu hơn. Dùng nhiên liệu đúng khuyến nghị và kiểm tra giắc cắm cảm biến.
+Falla en el sensor de posición del cigüeñal.	Lỗi cảm biến vị trí trục khuỷu.
+El motor puede apagarse o no volver a arrancar. Evita lugares aislados y revisa el sensor y su conector.	Động cơ có thể chết máy hoặc không nổ lại. Tránh đi nơi hẻo lánh và kiểm tra cảm biến cùng giắc cắm.
+El sensor de posición del cigüeñal marca fuera de lo esperado.	Cảm biến vị trí trục khuỷu đọc ngoài phạm vi dự kiến.
+El motor puede apagarse o no volver a arrancar. Revisa el sensor y su conector.	Động cơ có thể chết máy hoặc không nổ lại. Kiểm tra cảm biến và giắc cắm.
+Falla en el sensor de posición del árbol de levas.	Lỗi cảm biến vị trí trục cam.
+Puede costar arrancar o apagarse. Revisa el sensor y su conector.	Có thể khó nổ máy hoặc chết máy. Kiểm tra cảm biến và giắc cắm.
+El sensor del árbol de levas marca fuera de lo esperado.	Cảm biến trục cam đọc ngoài phạm vi dự kiến.
+Revisa el sensor, su conector y la distribución.	Kiểm tra cảm biến, giắc cắm và canh chỉnh phân phối.
+Falla en el circuito de la bobina del cilindro {}.	Lỗi mạch bobin xi lanh {}.
+Puede fallar el cilindro {}. Revisa la bobina y su conector.	Xi lanh {} có thể không cháy. Kiểm tra bobin và giắc cắm.
+El catalizador (banco 1) ya no limpia los gases como debería.	Bộ xúc tác (ngân hàng 1) không còn lọc khí thải đúng chuẩn.
+Se puede seguir manejando. Antes de cambiarlo, descarta fallas de encendido, fugas de escape y sensores de oxígeno.	Vẫn đi được. Trước khi thay, loại trừ lỗi đánh lửa, rò ống xả và cảm biến oxy.
+Flujo incorrecto en el sistema de vapores de combustible (EVAP).	Lưu lượng sai trong hệ thống hơi nhiên liệu (EVAP).
+No afecta cómo maneja. Revisa la válvula de purga.	Không ảnh hưởng cách lái. Kiểm tra van xả.
+Pequeña fuga en el sistema de vapores de combustible (EVAP).	Rò rỉ nhẹ trong hệ thống hơi nhiên liệu (EVAP).
+Revisa que la tapa del estanque cierre bien. No afecta cómo maneja.	Kiểm tra nắp bình xăng đóng kín chưa. Không ảnh hưởng cách lái.
+Fuga grande en el sistema de vapores de combustible (EVAP).	Rò rỉ lớn trong hệ thống hơi nhiên liệu (EVAP).
+Revisa que la tapa del estanque esté puesta y bien cerrada.	Kiểm tra nắp bình xăng có lắp và đóng kín không.
+Fuga muy pequeña en el sistema de vapores de combustible (EVAP).	Rò rỉ rất nhẹ trong hệ thống hơi nhiên liệu (EVAP).
+Revisa la tapa del estanque. No afecta cómo maneja.	Kiểm tra nắp bình xăng. Không ảnh hưởng cách lái.
+Falla en el sensor de velocidad del vehículo.	Lỗi cảm biến tốc độ xe.
+La caja automática puede cambiar mal y el velocímetro fallar. Revisa el sensor y su conector.	Hộp tự động có thể chuyển số sai và đồng hồ tốc độ hỏng. Kiểm tra cảm biến và giắc cắm.
+Falla en el control de ralentí.	Lỗi điều khiển chạy không tải.
+El motor puede quedar acelerado o apagarse en ralentí. Limpia el cuerpo de aceleración.	Động cơ có thể ga cao hoặc chết máy lúc không tải. Vệ sinh cụm bướm ga.
+Ralentí más bajo de lo esperado.	Chạy không tải thấp hơn dự kiến.
+Limpia el cuerpo de aceleración y revisa fugas de vacío.	Vệ sinh cụm bướm ga và kiểm tra rò rỉ chân không.
+Ralentí más alto de lo esperado.	Chạy không tải cao hơn dự kiến.
+Suele ser una fuga de vacío o el cuerpo de aceleración sucio.	Thường do rò rỉ chân không hoặc cụm bướm ga bẩn.
+Voltaje del sistema bajo.	Điện áp hệ thống thấp.
+El alternador puede no estar cargando. Revisa la correa, los bornes de la batería y el alternador antes de un viaje largo.	Máy phát có thể không sạc. Kiểm tra dây curoa, cọc ắc quy và máy phát trước chuyến đi dài.
+Voltaje del sistema alto.	Điện áp hệ thống cao.
+El regulador del alternador puede estar fallando y dañar la batería. Revísalo pronto.	Bộ điều chỉnh máy phát có thể hỏng và làm hỏng ắc quy. Kiểm tra sớm.
+Falla de comunicación interna del computador del motor.	Lỗi giao tiếp nội bộ của máy tính động cơ.
+Revisa masas (tierras) y conectores del computador.	Kiểm tra tiếp địa (mass) và giắc cắm của máy tính.
+Falla de memoria del computador del motor.	Lỗi bộ nhớ của máy tính động cơ.
+Llévalo al taller.	Đưa đi gara.
+La caja automática registró una falla (pide leer el computador de la caja).	Hộp tự động ghi nhận lỗi (cần đọc máy tính hộp số).
+Hay otro código guardado en el computador de la caja. Si la caja queda en un solo cambio (modo de emergencia), maneja suave hasta el taller.	Có mã khác được lưu trong máy tính hộp số. Nếu hộp chỉ ở một số (chế độ khẩn cấp), lái nhẹ nhàng đến gara.
+Falla en el sensor de posición de la palanca de cambios.	Lỗi cảm biến vị trí cần số.
+Puede no arrancar en P o N o mostrar mal el cambio. Revisa el interruptor de rango.	Có thể không nổ máy ở P hoặc N hoặc hiện sai số. Kiểm tra công tắc dải số.
+Falla en el circuito del sensor de temperatura del aceite de la caja automática.	Lỗi mạch cảm biến nhiệt độ dầu hộp tự động.
+La caja puede cambiar brusco. Revisa el nivel y el color del aceite de la caja y el conector del sensor. Evita remolcar o subir pendientes largas exigiendo la caja.	Hộp có thể chuyển số giật. Kiểm tra mức và màu dầu hộp cùng giắc cắm cảm biến. Tránh kéo móc hoặc leo dốc dài ép hộp.
+El sensor de temperatura del aceite de la caja automática marca fuera de lo esperado.	Cảm biến nhiệt độ dầu hộp tự động đọc ngoài phạm vi dự kiến.
+La caja puede cambiar brusco o quedar en modo de emergencia. Revisa nivel y color del aceite de la caja (oscuro u olor a quemado es mala señal) y el conector del sensor. En subidas largas usa una marcha baja y descansa la caja.	Hộp có thể chuyển giật hoặc vào chế độ khẩn cấp. Kiểm tra mức và màu dầu hộp (sẫm hoặc mùi cháy là dấu hiệu xấu) và giắc cắm. Trên dốc dài dùng số thấp và cho hộp nghỉ.
+Señal baja del sensor de temperatura del aceite de la caja automática.	Tín hiệu thấp từ cảm biến nhiệt độ dầu hộp tự động.
+Revisa el conector y el cableado del sensor. La caja puede cambiar brusco.	Kiểm tra giắc cắm và dây dẫn cảm biến. Hộp có thể chuyển giật.
+Señal alta del sensor de temperatura del aceite de la caja automática.	Tín hiệu cao từ cảm biến nhiệt độ dầu hộp tự động.
+Falla en el sensor de velocidad de entrada de la caja.	Lỗi cảm biến tốc độ đầu vào hộp số.
+La caja puede cambiar brusco o quedar en modo de emergencia. Revisa el sensor y su conector.	Hộp có thể chuyển giật hoặc vào chế độ khẩn cấp. Kiểm tra cảm biến và giắc cắm.
+Falla en el sensor de velocidad de salida de la caja.	Lỗi cảm biến tốc độ đầu ra hộp số.
+La caja puede cambiar brusco y el velocímetro fallar. Revisa el sensor y su conector.	Hộp có thể chuyển giật và đồng hồ tốc độ hỏng. Kiểm tra cảm biến và giắc cắm.
+La relación de cambios no es la correcta (la caja patina).	Tỷ số số không đúng (hộp bị trượt số).
+Revisa el nivel del aceite de la caja de inmediato. Maneja suave: seguir exigiéndola puede dañarla.	Kiểm tra mức dầu hộp ngay. Lái nhẹ: tiếp tục ép có thể hỏng hộp.
+Relación incorrecta en 1ª: la caja patina en primera.	Tỷ số sai ở số 1: hộp trượt ở số nhất.
+Revisa el nivel del aceite de la caja. Maneja suave hasta el taller.	Kiểm tra mức dầu hộp. Lái nhẹ đến gara.
+Relación incorrecta en 2ª: la caja patina en segunda.	Tỷ số sai ở số 2: hộp trượt ở số nhì.
+Relación incorrecta en 3ª: la caja patina en tercera.	Tỷ số sai ở số 3: hộp trượt ở số ba.
+Relación incorrecta en 4ª: la caja patina en cuarta.	Tỷ số sai ở số 4: hộp trượt ở số tư.
+Falla en el circuito del embrague del convertidor de torque.	Lỗi mạch ly hợp bộ biến mô.
+Gastará más combustible y la caja se calentará más. Revisa el aceite de la caja.	Sẽ tốn nhiên liệu hơn và hộp nóng hơn. Kiểm tra dầu hộp.
+El embrague del convertidor de torque no acopla o patina.	Ly hợp bộ biến mô không khớp hoặc bị trượt.
+La caja se calienta más: evita subidas largas exigentes y revisa el aceite de la caja.	Hộp nóng hơn: tránh leo dốc dài ép máy và kiểm tra dầu hộp.
+Falla eléctrica en el embrague del convertidor de torque.	Lỗi điện ở ly hợp bộ biến mô.
+Revisa el conector de la caja. Gastará más combustible.	Kiểm tra giắc cắm hộp số. Sẽ tốn nhiên liệu hơn.
+Falla en el solenoide de cambio {}.	Lỗi van điện từ chuyển số {}.
+La caja puede quedar en un solo cambio. Maneja suave hasta el taller.	Hộp có thể chỉ ở một số. Lái nhẹ đến gara.
+El sensor de oxígeno trasero ve mezcla pobre después del catalizador.	Cảm biến oxy sau thấy hòa khí nghèo sau bộ xúc tác.
+Revisa fugas de escape antes del sensor.	Kiểm tra rò ống xả trước cảm biến.
+El sensor de oxígeno trasero ve mezcla rica después del catalizador.	Cảm biến oxy sau thấy hòa khí giàu sau bộ xúc tác.
+Revisa sensores de oxígeno y el catalizador.	Kiểm tra cảm biến oxy và bộ xúc tác.
+Mezcla pobre en ralentí.	Hòa khí nghèo lúc không tải.
+Suele ser una fuga de vacío. Revisa mangueras y la válvula PCV.	Thường do rò rỉ chân không. Kiểm tra ống và van PCV.
+Mezcla rica en ralentí.	Hòa khí giàu lúc không tải.
+Revisa inyectores y la válvula de purga del EVAP.	Kiểm tra kim phun và van xả EVAP.
+Escaneando: {}	Đang quét: {}
+Datos estándar (modo 01)…	Dữ liệu chuẩn (chế độ 01)…
+Información del vehículo (modo 09)…	Thông tin xe (chế độ 09)…
+Modo 01 · PID {}	Chế độ 01 · PID {}
+Sin conexión	Không có kết nối
+Interrumpido	Đã ngắt
+Dirección no válida: {}	Địa chỉ không hợp lệ: {}
+Apps	Ứng dụng
+Guía del escáner	Hướng dẫn máy chẩn đoán
+Guía	Hướng dẫn
+Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	Nên mua gì, cách kết nối và ý nghĩa từng thứ · không cần internet
+Desbloquear	Mở khóa
+Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Mở khóa bằng quyên góp. Mọi tính năng của TN Launcher vẫn miễn phí.
+Desbloqueado en esta pantalla. ¡Gracias por tu donación!	Đã mở khóa trên màn hình này. Cảm ơn bạn đã quyên góp!
+Prueba: volver a aplicar sin código	Thử nghiệm: áp dụng lại không cần mã
+Prueba: desbloquear como en la versión normal	Thử nghiệm: mở khóa như bản chính thức
+1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. Quyên góp 5 USD trên Ko-fi: quét mã bằng điện thoại hoặc vào {}.
+2. En el mensaje de la donación escribe el ID de esta pantalla:	2. Trong lời nhắn quyên góp, ghi ID của màn hình này:
+3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. Chúng tôi gửi mã TNL-XXXX-XXXX, thường trong ngày. Nhập mã vào «Tôi có mã».
+El tema queda en esta pantalla. Si cambias de radio o la restableces, escríbenos con el ID nuevo y te enviamos otro código sin costo.	Chủ đề gắn với màn hình này. Nếu đổi đầu máy hoặc đặt lại, hãy nhắn cho chúng tôi ID mới để nhận mã khác miễn phí.
+Desbloquear {}	Mở khóa {}
+Tengo un código	Tôi có mã
+Archivo por USB	Tệp qua USB
+ID de esta pantalla: {}. Necesitas internet solo esta vez.	ID màn hình này: {}. Chỉ cần internet đúng lần này.
+Escribe tu código	Nhập mã của bạn
+El código tiene 8 letras o números después de TNL, por ejemplo TNL-7KQ2-M9XA.	Mã gồm 8 chữ cái hoặc số sau TNL, ví dụ TNL-7KQ2-M9XA.
+Comprobando el código…	Đang kiểm tra mã…
+No hay internet. Conéctate un momento (por ejemplo, con el celular como módem) y vuelve a intentarlo, o pide el archivo de licencia y pásalo por USB.	Không có internet. Hãy kết nối trong chốc lát (ví dụ dùng điện thoại làm modem) rồi thử lại, hoặc xin tệp giấy phép rồi chép qua USB.
+No encontramos ese código para esta pantalla. Revisa que esté bien escrito y que el ID que enviaste sea {}.	Không tìm thấy mã này cho màn hình. Kiểm tra mã nhập đúng chưa và ID đã gửi có phải {} không.
+No se pudo desbloquear	Không thể mở khóa
+Intentar de nuevo	Thử lại
+Buscando la licencia en la pantalla y en las USB…	Đang tìm giấy phép trên màn hình và USB…
+No encontramos la licencia	Không tìm thấy giấy phép
+Copia el archivo que te enviamos (tnlauncher-licencia.txt) en la raíz de una USB, conéctala y vuelve a intentarlo. Tiene que ser para el ID {}.	Chép tệp chúng tôi gửi (tnlauncher-licencia.txt) vào gốc USB, cắm vào rồi thử lại. Tệp phải đúng cho ID {}.
+¡Listo!	Xong rồi!
+{} quedó desbloqueado en esta pantalla. Gracias por apoyar TN Launcher.	{} đã được mở khóa trên màn hình này. Cảm ơn bạn ủng hộ TN Launcher.
+Aplicar ahora	Áp dụng ngay
+1. Dona en Ko-fi 5 USD por un tema o 8 USD por dos: escanea el código con tu celular o entra a {}.	1. Quyên góp trên Ko-fi 5 USD cho một chủ đề hoặc 8 USD cho hai: quét mã bằng điện thoại hoặc vào {}.
+2. En el mensaje de la donación escribe el ID de esta pantalla y qué temas quieres:	2. Trong lời nhắn quyên góp, ghi ID màn hình này và chủ đề bạn muốn:
+Se desbloquea con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de TN Launcher siguen siendo gratis.	Mở khóa bằng quyên góp 5 USD, hoặc 8 USD cho hai chủ đề. Mọi tính năng của TN Launcher vẫn miễn phí.
+Usar la velocidad del escáner	Dùng tốc độ từ máy chẩn đoán
+Con el escáner conectado, el inicio muestra la velocidad del carro en vez de la del GPS: más exacta y sin retraso	Khi máy chẩn đoán kết nối, màn hình chính hiện tốc độ của xe thay vì GPS: chính xác hơn và không bị trễ
+1. Enchufa el escáner ELM327 en el conector OBD (bajo el volante) y pon el contacto.\n2. Bluetooth: emparéjalo con la clave 1234 o 0000. Wi-Fi: conecta la pantalla a la red del escáner y escribe su IP y puerto (casi siempre 192.168.0.10:35000). Cable USB: conéctalo a la pantalla y acepta el permiso que pide Android.\n3. Elígelo arriba en «Escáner».	1. Cắm máy ELM327 vào cổng OBD (dưới vô lăng) rồi bật máy.\\n2. Bluetooth: ghép đôi với mã 1234 hoặc 0000. Wi-Fi: kết nối màn hình vào mạng của máy rồi nhập IP và cổng (thường là 192.168.0.10:35000). Cáp USB: cắm vào màn hình và chấp nhận quyền Android yêu cầu.\\n3. Chọn máy ở mục «Máy chẩn đoán» phía trên.
+Escáner por cable USB	Máy chẩn đoán qua cáp USB
+Cable ELM327 USB (chips CH340, FTDI, PL2303 o CP2102)	Cáp ELM327 USB (chip CH340, FTDI, PL2303 hoặc CP2102)
+Bluetooth emparejado, Wi-Fi (IP y puerto), cable USB o un auto simulado para probar	Bluetooth đã ghép đôi, Wi-Fi (IP và cổng), cáp USB hoặc xe giả lập để thử
+No veo ningún escáner USB conectado. Conecta el cable ELM327 USB a la pantalla (si hace falta, con un adaptador OTG), enchúfalo en el conector OBD con el contacto puesto y vuelve a intentar. Sirven los cables con chip CH340, FTDI, PL2303 o CP2102.	Không thấy máy USB nào được cắm. Hãy cắm cáp ELM327 USB vào màn hình (nếu cần dùng thêm adaptor OTG), cắm vào cổng OBD khi đã bật máy rồi thử lại. Dùng được cáp chip CH340, FTDI, PL2303 hoặc CP2102.
+No veo el cable USB del escáner: revisa que esté conectado	Không thấy cáp USB của máy chẩn đoán: kiểm tra đã cắm chưa
+Falta el permiso para usar el cable USB: acéptalo en la pantalla	Thiếu quyền dùng cáp USB: hãy chấp nhận trên màn hình
+El cable USB no responde como un escáner ELM327	Cáp USB không phản hồi như máy ELM327
+Este cable USB no parece un escáner	Cáp USB này không có vẻ là máy chẩn đoán
+Android no dejó abrir el cable USB	Android không cho mở cáp USB
+Este equipo no tiene USB para accesorios	Thiết bị này không có cổng USB accessory
+No se pudo preparar el cable USB	Không thể chuẩn bị cáp USB
+El cable USB no tiene canal de datos	Cáp USB không có kênh dữ liệu
+Otra app está usando el cable USB	Ứng dụng khác đang dùng cáp USB
+El cable USB no aceptó la velocidad	Cáp USB không chấp nhận tốc độ
+Se desconectó el cable USB	Cáp USB đã bị ngắt kết nối
+Apps de Android Auto / CarPlay con notificación: {} · multimedia: {}	Ứng dụng Android Auto / CarPlay có thông báo: {} · đa phương tiện: {}
+▶ sin nada sonando abre tu app de música: {}	▶ khi không có nhạc, mở ứng dụng nhạc của bạn: {}
+no (Android Auto / CarPlay conectado)	không (Android Auto / CarPlay đang kết nối)
+Música de cualquier app (Android 5+): {}	Nhạc từ mọi ứng dụng (Android 5+): {}
+no aplica en este Android	không áp dụng trên Android này
+acceso a notificaciones {} · lector conectado {}	quyền thông báo {} · trình đọc đã kết nối {}
+SÍ	CÓ
+NO	KHÔNG
+Sonido de música en el sistema: {}	Âm thanh nhạc trong hệ thống: {}
+Sesiones multimedia: {}	Phiên đa phương tiện: {}
+ninguna (ninguna app publica lo que suena)	không có (chưa ứng dụng nào phát nội dung)
+el lector no arrancó	trình đọc không khởi động được
+sin acceso ({})	không có quyền ({})
+Pantalla HCN (servicio sourceinfo): {}	Màn hình HCN (dịch vụ sourceinfo): {}
+no aplica (esta pantalla no es HCN)	không áp dụng (màn hình này không phải HCN)
+no se probó	chưa thử
+conectado, se consulta cada 2 s (sin avisos)	đã kết nối, hỏi mỗi 2 giây (không có thông báo)
+conectado, con avisos del servicio	đã kết nối, có thông báo từ dịch vụ
+Bluetooth del sistema (AVRCP): {}	Bluetooth hệ thống (AVRCP): {}
+ningún aviso	không có thông báo
+{} avisos, el último hace {} s: {}	{} thông báo, lần cuối {} giây trước: {}
+Tráfico en vivo: {}	Giao thông trực tiếp: {}
+activo	đang hoạt động
+inactivo	không hoạt động
+fuente del equipo: {}	nguồn của đầu máy: {}
+última lectura: {}	lần đọc cuối: {}
+avisos recibidos: {}	thông báo đã nhận: {}
+etiquetas del archivo: {}	nhãn của tệp: {}
+{} s, hace {} s	{} giây, {} giây trước
+simulado (gancho de prueba)	giả lập (móc thử nghiệm)
+leída: «{}» — {} · {}/{} s · {}	đã đọc: «{}» — {} · {}/{} giây · {}
+«{}» — {} · {} · {} s	«{}» — {} · {} · {} giây
+sonando	đang phát
+en pausa	đang tạm dừng
+estado ?	trạng thái ?
+Gris magnético	Xám từ tính
+Blanco perla	Trắng ngọc trai
+Negro profundo	Đen sâu
+Gris platino	Xám bạch kim
+Grafito	Grafite
+Rojo carrera	Đỏ thể thao
+Azul ártico	Xanh Bắc Cực
+Beige moderno	Be hiện đại
+Próximo mantenimiento	Bảo dưỡng tiếp theo
+El carro del tema Carbono, visto desde arriba. También se cambia con una presión larga sobre el carro.	Xe trong chủ đề Carbon, nhìn từ trên xuống. Cũng đổi được bằng nhấn giữ lên xe.
+Tarjetas limpias sobre un fondo carbón con textura y una luz suave desde abajo (o gris perla en claro). Tu vehículo en grande con el velocímetro y los dos mantenimientos más cercanos, el mapa con el reproductor y el clima flotando encima, y una barra de apps tipo píldora.	Thẻ gọn trong ba cột trên nền than đá có vân và ánh sáng dịu từ dưới (hoặc xám ngọc trai khi sáng). Xe bạn to kèm đồng hồ tốc độ và hai hạng mục bảo dưỡng gần nhất, bản đồ với trình phát và thời tiết nổi trên, cùng thanh ứng dụng dạng viên thuốc.
+Revoluciones junto al velocímetro	Vòng tua cạnh đồng hồ tốc độ
+Un cuentarrevoluciones chico al lado, con las RPM del escáner OBD (solo mientras está conectado)	Một đồng hồ vòng tua nhỏ bên cạnh, lấy RPM từ máy OBD (chỉ khi đang kết nối)
+Odómetro	Odometer
+Kilometraje del auto (escáner OBD)	Số km của xe (máy chẩn đoán OBD)
+El kilometraje del auto es {} y ya toca el cambio de aceite (cada {}).	Số km của xe là {} và đã đến lúc thay dầu (mỗi {}).
+En la tarjeta del centro	Trong thẻ trung tâm
+Mapa y video: desliza la tarjeta para pasar del mapa a los videos de la memoria y las USB	Bản đồ và video: trượt thẻ để chuyển từ bản đồ sang video trong bộ nhớ và USB
+Mapa y video	Bản đồ và video
+Carpeta de videos	Thư mục video
+Toca para elegir. Si no eliges una, busca en toda la memoria y en las USB	Nhấn để chọn. Nếu không chọn, tìm trong toàn bộ bộ nhớ và USB
+Todas	Tất cả
+Video en movimiento	Video khi đang di chuyển
+Sobre 5 km/h. La ley prohíbe ver video mientras se conduce	Trên 5 km/h. Pháp luật cấm xem video khi đang lái
+Tapar siempre	Luôn che
+Sin permiso de almacenamiento no se pueden buscar videos	Không có quyền lưu trữ nên không thể tìm video
+Buscando videos…	Đang tìm video…
+videos	video
+No se puede reproducir aquí	Không thể phát tại đây
+ábrelo en pantalla completa	hãy mở ở chế độ toàn màn hình
+Buscando videos en la memoria y las USB…	Đang tìm video trong bộ nhớ và USB…
+No hay videos. Copia videos (MP4 o MKV) a la memoria o a una USB, o elige la carpeta en Ajustes → Mapa y clima.	Không có video. Chép video (MP4 hoặc MKV) vào bộ nhớ hoặc USB, hoặc chọn thư mục trong Cài đặt → Bản đồ và thời tiết.
+Ver en pantalla completa	Xem toàn màn hình
+No hay una app de video para la pantalla completa	Không có ứng dụng video cho chế độ toàn màn hình
+¿Quieres seguir viendo el video?	Bạn có muốn tiếp tục xem video?
+Imagen en pausa mientras manejas · el audio sigue	Hình ảnh tạm dừng khi lái · âm thanh vẫn phát
+Solo se muestra con el carro detenido	Chỉ hiện khi xe đứng yên
+Sin GPS ni escáner no se sabe si el carro va andando	Không có GPS lẫn máy chẩn đoán nên không biết xe có đang đi không
+Elegir video	Chọn video
+Cuidado al manejar	Cẩn thận khi lái
+Mantén la vista en el camino. Ver video mientras manejas es peligroso y en muchos países está prohibido. Si sigues, lo haces bajo tu responsabilidad.	Hãy để mắt nhìn đường. Xem video khi lái rất nguy hiểm và bị cấm ở nhiều quốc gia. Nếu tiếp tục, bạn tự chịu trách nhiệm.
+Seguir viendo	Tiếp tục xem
+Almacenamientos	Các ổ lưu trữ
+No hay videos en esta carpeta	Không có video trong thư mục này
+Sin videos	Không có video
+Reproduciendo	Đang phát
+Miniatura en curso: se abre igual	Ảnh thu nhỏ đang tạo: vẫn mở được
+Abrir	Mở
+reintento	thử lại
+Preparado	Sẵn sàng
+Primer cuadro	Khung hình đầu
+sin imagen	không có ảnh
+La pantalla no puede mostrar la imagen de este video	Màn hình không hiển thị được ảnh của video này
+Mantén presionado el botón de pantalla completa para abrirlo en VLC u otra app	Nhấn giữ nút toàn màn hình để mở bằng VLC hoặc ứng dụng khác
+Ningún video de la lista se pudo abrir	Không video nào trong danh sách mở được
+sin video	không có video
+Diagnóstico del video	Chẩn đoán video
+Formato de cada video y lo que decodifica la pantalla	Định dạng từng video và khả năng giải mã của màn hình
+Decodificadores de video	Bộ giải mã video
+Últimos videos	Video gần đây
+Todavía no se ha abierto ningún video	Chưa mở video nào
+Se guarda en TNL-Diag/video.txt	Lưu vào TNL-Diag/video.txt
+se leen con el video detenido	đọc khi video đang dừng
+la pantalla no tiene decodificador	màn hình không có bộ giải mã
+pide más de lo que decodifica la pantalla	vượt quá khả năng giải mã của màn hình
+No compatible con esta pantalla	Không tương thích với màn hình này
+Conviértelo a H.264 de 720p o 1080p horizontal, a 30 cuadros por segundo	Chuyển sang H.264 720p hoặc 1080p ngang, 30 khung hình/giây
+Sin miniatura	Không có ảnh thu nhỏ
+Leer varios datos por consulta	Đọc nhiều dữ liệu mỗi lần hỏi
+Tu escáner no lo entiende: TN Launcher lee de a un dato. Actívalo para volver a probar	Máy chẩn đoán của bạn không hỗ trợ: TN Launcher đọc từng dữ liệu một. Bật để thử lại
+Más rápido. Apágalo si tu escáner se desconecta a cada rato	Nhanh hơn. Tắt nếu máy thường bị ngắt kết nối
+Miniatura tomada del video	Ảnh thu nhỏ lấy từ video
+Enorme	Khổng lồ
+«Muy grande» y «Enorme» también agrandan los nombres	«Rất lớn» và «Khổng lồ» cũng phóng to cả tên
+Buscar carátulas en internet	Tìm bìa trên internet
+Si la canción llega sin carátula (p. ej. por Bluetooth), la busca en MusicBrainz y Cover Art Archive y, si no está, en iTunes o Deezer. Solo se envían el título y el artista	Nếu bài hát không có bìa (vd: qua Bluetooth), tìm trên MusicBrainz và Cover Art Archive, nếu không có thì iTunes hoặc Deezer. Chỉ gửi tên bài và nghệ sĩ
+Borrar carátulas guardadas	Xóa bìa đã lưu
+Las que se bajaron de internet y se guardaron en el equipo	Những bìa đã tải về và lưu trên thiết bị
+Carátulas borradas	Đã xóa bìa
+Probando…	Đang thử…
+Probar la búsqueda de carátulas	Thử tìm bìa
+Prueba cada servidor con la canción que suena y muestra el error exacto	Thử từng máy chủ với bài đang phát và hiện lỗi cụ thể
+Prueba de carátulas	Thử bìa
+Se guarda en TNL-Diag/caratulas.txt	Lưu vào TNL-Diag/caratulas.txt
+Navegar hasta aquí	Điều hướng đến đây
+Posición del carro	Vị trí xe
+Centro	Giữa
+Abajo	Dưới
+Bienvenida al encender	Màn hình chào khi bật nguồn
+Una luz pasa detrás del logo y del nombre, todo se ilumina y te saluda (unos 7 segundos). Tócala para saltarla	Một ánh sáng chạy sau logo và tên, mọi thứ sáng lên và chào bạn (khoảng 7 giây). Nhấn để bỏ qua
+Saludo por voz	Chào bằng giọng nói
+Con la voz de la pantalla, sin internet. Si no hay voz para tu idioma, solo sale el texto	Dùng giọng của màn hình, không cần internet. Nếu không có giọng cho ngôn ngữ của bạn thì chỉ hiện chữ
+Ver la bienvenida	Xem màn hình chào
+Para que te salude por tu nombre, escríbelo en Tu vehículo → Tu nombre	Để được chào theo tên, hãy nhập tên trong Xe của tôi → Tên của bạn
+No se encontró una voz en esta pantalla	Không tìm thấy giọng nói trên màn hình này
+No hay voz para este idioma en esta pantalla: solo se muestra el texto	Màn hình này không có giọng cho ngôn ngữ này: chỉ hiển thị chữ
+Exportar la app de Bluetooth de fábrica	Xuất ứng dụng Bluetooth của hãng
+Si la música Bluetooth no aparece en el inicio: guarda esa app en un archivo .zip (en la pantalla o en una USB) para enviarlo y que TN Launcher aprenda a leerla. Sin ADB	Nếu nhạc Bluetooth không hiện trên màn hình chính: lưu ứng dụng đó thành tệp .zip (trên màn hình hoặc USB) để gửi đi và giúp TN Launcher học cách đọc nó. Không cần ADB
+Exportar app Bluetooth	Xuất ứng dụng Bluetooth
+No se encontraron apps de Bluetooth de fábrica	Không tìm thấy ứng dụng Bluetooth của hãng
+Todas las de Bluetooth y música de fábrica (recomendado)	Tất cả ứng dụng Bluetooth và nhạc của hãng (khuyến nghị)
+detectada	đã phát hiện
+¿Qué app exportar?	Xuất ứng dụng nào?
+¿Dónde guardar el archivo?	Lưu tệp vào đâu?
+No se pudo exportar	Không thể xuất
+No se pudo guardar el archivo	Không thể lưu tệp
+Adjunta ese archivo .zip en tu reporte de GitHub (o en el mensaje donde te lo pidieron). Si pesa más de 25 MB, súbelo a Google Drive y comparte el enlace.	Đính kèm tệp .zip này vào báo lỗi GitHub (hoặc tin nhắn nơi bạn được yêu cầu). Nếu trên 25 MB, hãy tải lên Google Drive và chia sẻ liên kết.
+Exportación lista	Xuất xong
+Tarjetas sobrias en tres columnas con tu color de acento: el reproductor alto con la carátula grande (se esconde hacia un lado y el mapa se agranda), el mapa con la ciudad, la hora en grande, el clima de los próximos días y el próximo mantenimiento con tres accesos a tus apps. La barra de apps va abajo o a un costado.	Thẻ trang nhã trong ba cột với màu nhấn của bạn: trình phát cao với bìa lớn (trượt sang một bên để phóng to bản đồ), bản đồ kèm tên thành phố, giờ lớn, thời tiết những ngày tới và bảo dưỡng kế tiếp cùng ba lối tắt tới ứng dụng. Thanh ứng dụng ở dưới hoặc một bên.
+Acceso directo	Lối tắt
+Cambiar la app	Đổi ứng dụng
+Quitar el acceso	Xóa lối tắt
+No se pudo abrir la app. Déjala presionada para elegir otra.	Không thể mở ứng dụng. Nhấn giữ để chọn ứng dụng khác.
+Está oculta en Barra de apps → Diseño de la barra. A los costados, las tarjetas llegan hasta abajo.	Đang ẩn trong Thanh ứng dụng → Thiết kế thanh. Ở hai bên, các thẻ kéo tới đáy.
+A los costados, las tarjetas llegan hasta abajo.	Ở hai bên, các thẻ kéo tới đáy.
+Un tablero en píldora con tu color de acento: el velocímetro deportivo y el mapa redondos con el logo al medio, y la hora, el clima y la fecha en su pestaña. Desliza la píldora para agrandar el mapa o ver un video. Abajo, el reproductor con la carátula redonda y tus próximos mantenimientos (cámbialos de lado). La barra de apps va a un costado o abajo.	Một bảng dạng viên thuốc với màu nhấn của bạn: đồng hồ tốc độ thể thao và bản đồ hình tròn có logo ở giữa, còn giờ, thời tiết và ngày ở thẻ riêng. Trượt viên thuốc để phóng bản đồ hoặc xem video. Bên dưới là trình phát bìa tròn và các hạng mục bảo dưỡng sắp tới (đổi bên được). Thanh ứng dụng ở một bên hoặc dưới cùng.
+Próximos mantenimientos	Bảo dưỡng sắp tới
+Los mantenimientos van del otro lado.	Các hạng mục bảo dưỡng nằm ở bên kia.
+A un costado o abajo de todo.	Ở một bên hoặc dưới cùng.
+Está oculta en Barra de apps → Diseño de la barra.	Đang ẩn trong Thanh ứng dụng → Thiết kế thanh.
+Editar ícono	Sửa biểu tượng
+El mismo en los dos temas	Giống nhau ở cả hai chủ đề
+Uno para cada tema	Mỗi chủ đề một biểu tượng
+Toca un ícono para cambiarlo. Mejor una imagen PNG cuadrada con fondo transparente	Nhấn một biểu tượng để đổi. Nên dùng ảnh PNG vuông có nền trong suốt
+Ícono para los dos temas	Biểu tượng cho cả hai chủ đề
+Ícono para el tema claro	Biểu tượng cho chủ đề sáng
+Ícono para el tema oscuro	Biểu tượng cho chủ đề tối
+Ícono original	Biểu tượng gốc
+Elige la imagen	Chọn hình ảnh
+Buscando imágenes…	Đang tìm hình ảnh…
+Abriendo la imagen…	Đang mở hình ảnh…
+No encontré imágenes (.png/.jpg). Cópialas a la memoria USB o a Download.	Không tìm thấy hình ảnh (.png/.jpg). Hãy chép vào USB hoặc thư mục Download.
+No se pudo guardar el ícono	Không thể lưu biểu tượng
+Modo del mapa	Chế độ bản đồ
+Aparte del tema de la interfaz. Auto: por horario. Sistema: sigue el modo oscuro de la pantalla	Tách với chủ đề giao diện. Tự động: theo giờ. Hệ thống: theo chế độ tối của màn hình
+Igual que la interfaz	Giống giao diện
+Mapa oscuro desde	Bản đồ tối từ
+Mapa claro desde	Bản đồ sáng từ
+La de tu tablero, para el aceite y los mantenimientos (p. ej. un carro importado que marca millas)	Đơn vị của đồng hồ xe, dùng cho dầu và bảo dưỡng (vd: xe nhập khẩu báo dặm)
+Como la velocidad	Giống tốc độ
+Reproducir al abrir	Phát khi mở
+Le pide a la app que empiece a sonar. Casi todas las apps de música lo aceptan; algunas radios de fábrica no	Yêu cầu ứng dụng bắt đầu phát. Hầu hết ứng dụng nhạc đều hỗ trợ; một số đài của hãng thì không
+No elegiste ninguna imagen: el ícono queda como estaba. Toca Claro u Oscuro para elegir una	Bạn chưa chọn ảnh: biểu tượng giữ nguyên. Nhấn Sáng hoặc Tối để chọn
+Cuidado con las estafas	Cẩn thận với lừa đảo
+TN Launcher es gratis y no se vende. tnfastvn.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	TN Launcher miễn phí và không bán. tnfastvn.com và các trang tương tự không phải của chúng tôi: đừng thanh toán hay tải bất cứ thứ gì từ đó. Chỉ có các nguồn chính thức sau:
+Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado TN Launcher.	Nếu sau này có trang mới, chúng tôi sẽ thông báo tại đây và ở nơi vẫn quảng bá TN Launcher trước nay.
+Descarga oficial	Tải chính thức
+TN Launcher es gratis. Descárgalo solo desde GitHub o desde nuestra página	TN Launcher miễn phí. Chỉ tải từ GitHub hoặc trang của chúng tôi
+TN Launcher es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/huuthitv95/TN-Launcher) y nuestra página:	TN Launcher miễn phí và không bán. Chỉ có GitHub (github.com/huuthitv95/TN-Launcher) và trang của chúng tôi là nguồn chính thức:
+Con {} el reproductor va sobre el mapa	Với {} trình phát nằm trên bản đồ
+Con {} las tarjetas tienen un lugar fijo	Với {} các thẻ có vị trí cố định
+{} siempre muestra tu vehículo	{} luôn hiển thị xe của bạn
+{} no tiene tarjeta del vehículo	{} không có thẻ xe
+{} tiene su propio velocímetro	{} có đồng hồ tốc độ riêng
+Con {} se navega con «Ir a…» del mapa	Với {}, điều hướng dùng «Đi tới…» của bản đồ
+La barra de {} no tiene espacio para los nombres	Thanh của {} không có chỗ cho tên
+{} tiene su propia tarjeta de mantenimientos	{} có thẻ bảo dưỡng riêng
+Tema en uso: {}	Chủ đề đang dùng: {}
+Las opciones atenuadas no cambian nada con este tema. Vuelven a funcionar si cambias de tema.	Các tùy chọn mờ không thay đổi gì với chủ đề này. Sẽ hoạt động lại khi bạn đổi chủ đề.
+Cambiar tema	Đổi chủ đề
+Con un tema premium, la barra se ve o se oculta. El lado está aquí debajo si el tema lo permite	Với chủ đề cao cấp, thanh hiện hay ẩn. Vị trí ở ngay bên dưới nếu chủ đề cho phép
+Visible	Hiển thị
+Lado de la barra	Vị trí thanh
+Del lado del conductor (volante a la derecha: Derecha)	Phía người lái (vô lăng bên phải: Phải)
+Con {}, Muy grande y Enorme se ven como Grande	Với {}, Rất lớn và Khổng lồ hiển thị như Lớn
+Botones del mapa	Nút trên bản đồ
+Ajustes de {}	Cài đặt của {}
+Pantalla	Màn hình
+Tu carro	Xe của bạn
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de TN Launcher siguen siendo gratis.	Aurora và Cobalt miễn phí. Các chủ đề khác mở bằng quyên góp 5 USD, hoặc 8 USD cho hai chủ đề. Mọi tính năng của TN Launcher vẫn miễn phí.
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Aurora và Cobalt miễn phí. Các chủ đề khác mở bằng quyên góp. Mọi tính năng của TN Launcher vẫn miễn phí.
+Quitar	Gỡ
+Ver más	Xem thêm
+Vista del mapa	Góc nhìn bản đồ
+3D: el mapa se inclina y ves más camino por delante (mejor con «Según tu dirección»). Si la pantalla va lenta, vuelve a 2D	3D: bản đồ nghiêng để thấy xa hơn phía trước (đẹp nhất với «Theo chiều đi»). Nếu màn hình chậm, chuyển về 2D
+Nombre de la calle	Tên đường
+Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map; si no, se pregunta por internet	Bên dưới xe, như Waze. Với bản đồ ngoại tuyến lấy từ tệp .map; nếu không thì hỏi qua internet
+Mapa en 3D (inclinado) y nombre de la calle	Bản đồ 3D (nghiêng) và tên đường
+nombre de la calle desde el mapa sin conexión	tên đường từ bản đồ ngoại tuyến
+nombre de la calle por internet (Photon)	tên đường qua internet (Photon)
+Pantalla del celular	Màn hình điện thoại
+Ampliar	Phóng to
+Ajustes de la pantalla del celular	Cài đặt màn hình điện thoại
+Apagada en Ajustes → Conexión	Đã tắt trong Cài đặt → Kết nối
+Buscando celulares en la red…	Đang tìm điện thoại trong mạng…
+Esta pantalla: %s	Màn hình này: %s
+Mira y usa tu celular aquí: mapas, música o la app que quieras	Xem và dùng điện thoại ngay tại đây: bản đồ, nhạc hoặc ứng dụng bạn muốn
+Sin red: conecta la pantalla al Wi-Fi	Không có mạng: hãy kết nối màn hình vào Wi-Fi
+iPhone: por ahora no. Con iPhone usa CarPlay (adaptador); con Android también puedes usar Android Auto.	iPhone: hiện chưa hỗ trợ. Với iPhone hãy dùng CarPlay (bộ chuyển tiếp); với Android cũng dùng được Android Auto.
+Instala TN Launcher Link	Cài đặt TN Launcher Link
+En tu celular Android (5 o más nuevo): escanea el código o entra a la página de TN Launcher.	Trên điện thoại Android (5 trở lên): quét mã hoặc vào trang TN Launcher.
+Conecta los dos a la misma red	Kết nối cả hai vào cùng một mạng
+Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular.	Đơn giản nhất: màn hình kết nối vào điểm phát sóng (hotspot) của điện thoại.
+Toca «Transmitir» en el celular	Nhấn «Truyền» trên điện thoại
+Android te pide permiso cada vez. El sonido sigue por el Bluetooth del carro.	Android hỏi quyền mỗi lần. Âm thanh vẫn phát qua Bluetooth của xe.
+Versión de TN Launcher Link distinta: actualiza las dos apps	Phiên bản TN Launcher Link khác nhau: hãy cập nhật cả hai ứng dụng
+Esa app no es TN Launcher Link oficial	Ứng dụng này không phải TN Launcher Link chính thức
+Mira tu celular Android aquí con la app TN Launcher Link, por Wi-Fi	Xem màn hình điện thoại Android tại đây với ứng dụng TN Launcher Link, qua Wi-Fi
+Abrir el panel del celular	Mở bảng điện thoại
+También con la pestaña del borde o un botón «Celular» en la barra	Cũng mở được bằng thẻ ở cạnh hoặc một nút «Điện thoại» trên thanh
+Del lado contrario al panel del vehículo	Phía đối diện bảng xe
+Dirección de esta pantalla	Địa chỉ của màn hình này
+Por si el celular no la encuentra solo: escríbela en TN Launcher Link	Phòng khi điện thoại không tự tìm thấy: nhập vào TN Launcher Link
+Sin red	Không có mạng
+Descargar TN Launcher Link	Tải TN Launcher Link
+La app gratis para el celular (Android 5 o más nuevo)	Ứng dụng miễn phí cho điện thoại (Android 5 trở lên)
+Instala TN Launcher Link en tu celular Android para ver su pantalla aquí.	Cài TN Launcher Link trên điện thoại Android để xem màn hình tại đây.
+Celular conectado: ábrelo con la pestaña del borde	Điện thoại đã kết nối: mở bằng thẻ ở cạnh
+Enciende «Pantalla del celular» para usar TN Launcher Link	Bật «Màn hình điện thoại» để dùng TN Launcher Link
+Tarjetas junto al celular	Thẻ cạnh điện thoại
+Clima, velocidad y accesos directos al lado del video	Thời tiết, tốc độ và lối tắt bên cạnh video
+Pasar el sonido al Bluetooth	Chuyển âm thanh sang Bluetooth
+Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	Khi kết nối điện thoại, mở nhanh «Âm thanh Bluetooth» để âm thanh phát ra từ xe
+Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	Khi lái xe, chỉ dùng màn hình điện thoại cho bản đồ, nhạc và cuộc gọi. Đừng xem video hay chơi game: nguy hiểm và bị cấm ở nhiều quốc gia.
+Atrás	Quay lại
+Inicio	Trang chủ
+Recientes	Gần đây
+Actualiza TN Launcher Link para tocar el celular desde aquí	Cập nhật TN Launcher Link để chạm vào điện thoại từ đây
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	Điện thoại cần Android 7 trở lên để chạm từ đây
+Para tocar el celular desde aquí, activa el control táctil en TN Launcher Link	Để chạm vào điện thoại từ đây, bật điều khiển cảm ứng trong TN Launcher Link
+Girar el celular	Xoay điện thoại
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en TN Launcher Link	Để xoay điện thoại từ đây, cho phép «Hiển thị trên các ứng dụng khác» trong TN Launcher Link
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	Điện thoại ngang: các ứng dụng chỉ chạy dọc có thể hiển thị lạ
+Celular como estaba	Điện thoại như cũ
+Sin celular	Không có điện thoại
+Fondo de Mirage Glass	Nền Mirage Glass
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	Nhìn xuyên qua lớp kính. Chọn một nền có sẵn hoặc ảnh của bạn.
+Líquido	Lỏng
+Boreal	Cực quang
+Océano	Đại dương
+Dunas	Đồi cát
+Neón	Neón
+Bosque	Rừng
+Tu imagen	Ảnh của bạn
+Memoria o USB	Bộ nhớ hoặc USB
+Elegir imagen…	Chọn hình ảnh…
+Vidrio	Kính
+Suave	Nhẹ
+Fuerte	Mạnh
+Oscurecer el fondo	Làm tối nền
+Un poco	Một chút
+Fondo	Nền
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	Phía sau kính. Cũng nhấn giữ vào khoảng trống trên màn hình chính
+Ventana del celular	Cửa sổ điện thoại
+Sin celular conectado muestra el mapa en vivo	Khi không có điện thoại kết nối sẽ hiện bản đồ trực tiếp
+Con {} la ventana muestra el mapa o tu celular	Với {} cửa sổ hiện bản đồ hoặc điện thoại của bạn
+Máx	Cao nhất
+Mín	Thấp nhất
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de TN Launcher Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	Thẻ kính trên hình nền bạn chọn (9 nền có sẵn hoặc ảnh của bạn). Cửa sổ điện thoại của TN Launcher Link nằm ở một bên và khi không có điện thoại sẽ hiện bản đồ trực tiếp. Giờ, thời tiết, đồng hồ tốc độ với ba kiểu và trình phát có bìa nằm sau lớp kính. Nhấn giữ khoảng trống của nền để đổi nền.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de TN Launcher siguen siendo gratis.	Aurora và Cobalt miễn phí. Các chủ đề khác mua một lần trên Google Play. Mọi tính năng của TN Launcher vẫn miễn phí.
+TN Launcher es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	TN Launcher miễn phí. Chỉ tải từ Google Play, GitHub hoặc trang của chúng tôi
+Las únicas fuentes oficiales de TN Launcher son Google Play, GitHub (github.com/huuthitv95/TN-Launcher) y nuestra página. Esta es TN Launcher en Google Play:	Các nguồn chính thức duy nhất của TN Launcher là Google Play, GitHub (github.com/huuthitv95/TN-Launcher) và trang của chúng tôi. Đây là TN Launcher trên Google Play:
+Si te gusta usar TN Launcher, dale una estrella en GitHub.	Nếu bạn thích dùng TN Launcher, hãy đánh sao trên GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Để cài đặt, mở «{}» bằng trình quản lý tệp của màn hình.
+Agregar carpeta…	Thêm thư mục…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Chọn thư mục video của bạn (trong bộ nhớ hoặc USB) trong Cài đặt → Bản đồ và thời tiết → Thư mục video.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Nhấn để chọn thư mục video (trong bộ nhớ hoặc USB)
+No se pudo abrir la carpeta	Không thể mở thư mục
+Restaurar compras de Google Play	Khôi phục các lượt mua trên Google Play
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Thanh toán của bạn đang chờ xử lý. Khi Google xác nhận, chủ đề sẽ tự mở khóa.
+Revisar ahora	Kiểm tra ngay
+Conectando con Google Play…	Đang kết nối với Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Mua {} một lần qua Google Play. Thuộc về bạn mãi mãi trên mọi màn hình và điện thoại cùng tài khoản Google.
+Todas las funciones de TN Launcher siguen siendo gratis.	Mọi tính năng của TN Launcher vẫn miễn phí.
+Comprar · {}	Mua · {}
+Comprar	Mua
+Restaurar compras	Khôi phục lượt mua
+Pago pendiente	Thanh toán đang chờ
+{} es tuyo. Gracias por apoyar TN Launcher.	{} là của bạn. Cảm ơn bạn ủng hộ TN Launcher.
+Buscando tus compras en Google Play…	Đang tìm lượt mua của bạn trên Google Play…
+No encontramos temas comprados con esta cuenta de Google.	Không tìm thấy chủ đề nào đã mua bằng tài khoản Google này.
+Listo: tienes 1 tema comprado.	Xong: bạn có 1 chủ đề đã mua.
+Listo: tienes {} temas comprados.	Xong: bạn có {} chủ đề đã mua.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Chủ đề này chưa bán trên Google Play. Thử lại sau.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	Không có kết nối với Google Play. Kiểm tra internet rồi thử lại.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play không khả dụng trên thiết bị hoặc tài khoản này. Mở Play Store, đăng nhập rồi thử lại.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	Google Play không hoàn tất được lượt mua. Thử lại; bạn không bị trừ tiền.
+Detalle	Chi tiết
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	Trên điện thoại Android (5 trở lên): quét mã hoặc tìm trên Google Play.
+Quitar una carpeta…	Xóa một thư mục…
+TN Launcher dejará de ver los videos de esta carpeta. Los videos no se borran.	TN Launcher sẽ thôi không xem video trong thư mục này. Video không bị xóa.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Màn hình này không có Android Auto tích hợp.\n\nCài ứng dụng «Open Headunit»: có trên Google Play và cũng miễn phí trên trang GitHub của ứng dụng. Sau đó kết nối điện thoại bằng cáp USB.
+Ver la página	Xem trang
+Descárgala e instálala en esta pantalla.	Tải rồi cài đặt trên màn hình này.
+Guarda información de las apps de audio en la carpeta Download	Lưu thông tin về các ứng dụng âm thanh vào thư mục Download
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Mỗi khi bạn thay đổi gì đó, bản sao được cập nhật trong thư mục Download/TN-Launcher
+Estado de la luz del motor y monitores	Trạng thái đèn báo động cơ và giám sát
+Estado del sistema de combustible	Trạng thái hệ thống nhiên liệu
+Carga del motor (%)	Tải động cơ (%)
+Temperatura del refrigerante (°C)	Nhiệt độ nước làm mát (°C)
+Corrección corta de mezcla, banco 1 (%)	Hiệu chỉnh hòa khí ngắn hạn, ngân hàng 1 (%)
+Corrección larga de mezcla, banco 1 (%)	Hiệu chỉnh hòa khí dài hạn, ngân hàng 1 (%)
+Corrección corta de mezcla, banco 2 (%)	Hiệu chỉnh hòa khí ngắn hạn, ngân hàng 2 (%)
+Corrección larga de mezcla, banco 2 (%)	Hiệu chỉnh hòa khí dài hạn, ngân hàng 2 (%)
+Presión de combustible (kPa)	Áp suất nhiên liệu (kPa)
+Presión del múltiple de admisión MAP (kPa)	Áp suất cổng nạp MAP (kPa)
+Velocidad (km/h)	Tốc độ (km/h)
+Avance del encendido (°)	Góc nâng pha (°)
+Temperatura del aire de admisión (°C)	Nhiệt độ khí nạp (°C)
+Flujo de aire MAF (g/s)	Lưu lượng khí MAF (g/s)
+Posición del acelerador (%)	Vị trí bàn đạp ga (%)
+Sensores de oxígeno presentes	Cảm biến oxy có mặt
+Sensor de oxígeno 1 (banco 1)	Cảm biến oxy 1 (ngân hàng 1)
+Sensor de oxígeno 2 (banco 1)	Cảm biến oxy 2 (ngân hàng 1)
+Sensor de oxígeno 3	Cảm biến oxy 3
+Sensor de oxígeno 4	Cảm biến oxy 4
+Norma OBD del vehículo	Chuẩn OBD của xe
+Tiempo desde el arranque (s)	Thời gian từ lúc nổ máy (s)
+Distancia con la luz del motor encendida (km)	Quãng đường sáng đèn động cơ (km)
+Presión del riel de combustible (kPa)	Áp suất đường ray nhiên liệu (kPa)
+Sensor de oxígeno de banda ancha 1	Cảm biến oxy dải rộng 1
+EGR comandada (%)	EGR được lệnh (%)
+Purga EVAP comandada (%)	Purge EVAP được lệnh (%)
+Nivel de combustible (%)	Mức nhiên liệu (%)
+Arranques desde que se borraron los códigos	Số lần khởi động từ lúc xóa mã
+Distancia desde que se borraron los códigos (km)	Quãng đường từ lúc xóa mã (km)
+Presión de vapor EVAP (Pa)	Áp suất hơi EVAP (Pa)
+Presión barométrica (kPa)	Áp suất khí quyển (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	Cảm biến oxy dải rộng 1 (dòng điện)
+Temperatura del catalizador, banco 1 (°C)	Nhiệt độ bộ xúc tác, ngân hàng 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	Nhiệt độ bộ xúc tác, ngân hàng 1 cảm biến 2 (°C)
+Estado de los monitores en este ciclo	Trạng thái giám sát trong chu kỳ này
+Voltaje del computador (V)	Điện áp máy tính (V)
+Carga absoluta (%)	Tải tuyệt đối (%)
+Relación aire/combustible comandada	Tỷ lệ không khí/nhiên liệu được lệnh
+Posición relativa del acelerador (%)	Vị trí tương đối bàn đạp ga (%)
+Temperatura exterior (°C)	Nhiệt độ ngoài trời (°C)
+Posición absoluta del acelerador B (%)	Vị trí tuyệt đối bàn đạp ga B (%)
+Posición del pedal D (%)	Vị trí bàn đạp D (%)
+Posición del pedal E (%)	Vị trí bàn đạp E (%)
+Acelerador comandado (%)	Bàn đạp ga được lệnh (%)
+Tiempo con la luz del motor encendida (min)	Thời gian sáng đèn động cơ (phút)
+Tiempo desde que se borraron los códigos (min)	Thời gian từ lúc xóa mã (phút)
+Tipo de combustible	Loại nhiên liệu
+Porcentaje de etanol (%)	Tỷ lệ phần trăm ethanol (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	Hiệu chỉnh ngắn hạn cảm biến O2 phụ, ngân hàng 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	Hiệu chỉnh dài hạn cảm biến O2 phụ, ngân hàng 1 (%)
+Posición relativa del pedal (%)	Vị trí tương đối bàn đạp (%)
+Batería híbrida (%)	Ắc quy hybrid (%)
+Temperatura del aceite del motor (°C)	Nhiệt độ dầu động cơ (°C)
+Avance de inyección (°)	Góc phun (°)
+Consumo de combustible (L/h)	Tiêu thụ nhiên liệu (L/h)
+Torque pedido (%)	Mô-men yêu cầu (%)
+Torque real (%)	Mô-men thực tế (%)
+Torque de referencia (Nm)	Mô-men tham chiếu (Nm)
+Odómetro (km)	Odometer (km)
+%d códigos	%d mã lỗi
+lazo abierto (motor frío)	vòng hở (động cơ nguội)
+lazo cerrado (normal)	vòng kín (bình thường)
+lazo abierto (carga o freno motor)	vòng hở (tải hoặc phanh động cơ)
+lazo abierto por falla	vòng hở do lỗi
+lazo cerrado con falla de sensor	vòng kín có lỗi cảm biến
+OBD y OBD-II	OBD và OBD-II
+EOBD (Europa)	EOBD (Châu Âu)
+EOBD y OBD-II	EOBD và OBD-II
+EOBD, OBD y OBD-II	EOBD, OBD và OBD-II
+JOBD (Japón)	JOBD (Nhật Bản)
+tipo	loại
+Informe OBD-II de TN Launcher	Báo cáo OBD-II của TN Launcher
+Voltaje en el conector	Điện áp tại cổng
+el auto no lo entrega	xe không cung cấp
+Datos estándar que entrega el auto (modo 01)	Dữ liệu chuẩn xe cung cấp (chế độ 01)
+sin respuesta	không phản hồi
+%d datos estándar.	%d dữ liệu chuẩn.
+Monitores de emisiones (✓ listo, ✗ incompleto)	Giám sát khí thải (✓ sẵn sàng, ✗ chưa xong)
+Información (modo 09)	Thông tin (chế độ 09)
+PIDs disponibles	PID có sẵn
+Calibración	Hiệu chuẩn
+Nombre del computador	Tên máy tính
+Datos propios de la marca (crudos)	Dữ liệu riêng của hãng (thô)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	Để tìm một dữ liệu (ví dụ nhiệt độ dầu hộp), hãy so sánh các byte này với những gì Torque hiển thị.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(Xe không dùng CAN: các lần đọc này không thử trên giao thức này.)
+motor	động cơ
+caja automática	hộp tự động
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Thiếu quyền «Hiển thị trên các ứng dụng khác»: nhấn để cấp
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Cho màn hình luôn khởi động vào menu của hãng. Trên Android 10 trở lên cần «Hiển thị trên các ứng dụng khác»
+Para pantallas que siempre arrancan en su menú de fábrica	Cho màn hình luôn khởi động vào menu của hãng
+Volver a TN Launcher al tocar Inicio	Trở về TN Launcher khi nhấn Home
+Falta activar la Accesibilidad de TN Launcher: toca para abrirla	Chưa bật Trợ năng của TN Launcher: nhấn để mở
+Para pantallas que vuelven a su menú de fábrica aunque TN Launcher sea el launcher. Usa la Accesibilidad de TN Launcher	Cho màn hình vẫn về menu của hãng dù TN Launcher đã là launcher. Dùng Trợ năng của TN Launcher
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». TN Launcher lo usa únicamente para eso.\n\nEn la ventana que se abre, busca TN Launcher y actívalo.	Từ Android 10, ứng dụng chỉ tự mở được lúc bật nguồn nếu có quyền «Hiển thị trên các ứng dụng khác». TN Launcher chỉ dùng cho việc đó.\n\nTrong cửa sổ hiện ra, hãy tìm TN Launcher rồi bật lên.
+Abrir el ajuste	Mở cài đặt
+Esta pantalla no tiene ese ajuste	Màn hình này không có cài đặt đó
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque TN Launcher sea el launcher. Con esto, TN Launcher vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de TN Launcher («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Một số màn hình mở menu của hãng lúc bật nguồn hoặc nhấn Home dù TN Launcher đã là launcher. Với tính năng này, TN Launcher tự trở lại khi menu đó xuất hiện.\n\nĐể làm vậy, Android yêu cầu bật Trợ năng của TN Launcher («Bìa album Android Auto»). Không đọc nội dung bạn gõ, không lưu hay gửi gì đi. Để vào menu của hãng: Cài đặt → Hệ thống → Mở launcher của hãng.
+Abrir Accesibilidad	Mở Trợ năng
+Pantalla TW (com.tw.bt): no aplica	Màn hình TW (com.tw.bt): không áp dụng
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	Màn hình TW (com.tw.bt): yêu cầu {} · thông báo {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	Màn hình TW (com.tw.bt): yêu cầu {} · thông báo {}, lần cuối {} giây trước: {}
+botones por el servicio del equipo: {}	nút qua dịch vụ của đầu máy: {}
+no disponible	không khả dụng
+sin permiso	không có quyền
+TW: botón {} por el servicio del equipo	TW: nút {} qua dịch vụ của đầu máy
+NWD: botón {} por el servicio del equipo	NWD: nút {} qua dịch vụ của đầu máy
+TW: la tarjeta mostraba {} / {}	TW: thẻ đang hiện {} / {}
+TW: botón {} a {} por {}	TW: nút {} tới {} qua {}
+sus controles	các nút điều khiển của chính nó
+la tecla a su sesión	phím tới phiên của nó
+la tecla del sistema	phím của hệ thống
+TW: {}, error con el camino {}: {}	TW: {}, lỗi với đường {}: {}
+TW: {} respondió (camino {})	TW: {} đã phản hồi (đường {})
+TW: {} no respondió en 2 s (camino {})	TW: {} không phản hồi trong 2 s (đường {})
+TW: {} no respondió por ningún camino	TW: {} không phản hồi qua đường nào
+TW: botón {}: ninguna app de la pantalla sonando (fuente {} / {})	TW: nút {}: không có ứng dụng nào của màn hình đang phát (nguồn {} / {})
+TW: error {}	TW: lỗi {}
+TW: botón {}: suena el Bluetooth de la TW (fuente {} / {})	TW: nút {}: đang phát Bluetooth của TW (nguồn {} / {})
+TW: botón {}: camino de antes (fuente {} / {})	TW: nút {}: đường cũ (nguồn {} / {})
+botones a una app de la pantalla: {} · {}	nút tới ứng dụng của màn hình: {} · {}
+siguiente	tiếp theo
+anterior	trước đó
+play/pausa	phát/tạm dừng
+Inicio: apareció {} y se volvió a TN Launcher	Home: xuất hiện {} và đã quay về TN Launcher
+luz encendida	đèn sáng
+luz apagada	đèn tắt
+1 código	1 mã lỗi
+Abajo: ves más camino por delante, con o sin ruta (con el mapa según tu dirección)	Dưới: thấy xa hơn phía trước, có hoặc không có đường đi (với bản đồ theo chiều đi)
+Satélites: el GPS no ha informado ninguno	Vệ tinh: GPS chưa báo số vệ tinh nào
+Satélites: {} a la vista · {} en uso	Vệ tinh: {} nhìn thấy · {} đang dùng
+Satélites: {} a la vista · {} en uso (hace {} s)	Vệ tinh: {} nhìn thấy · {} đang dùng ({} giây trước)
+Alerta de velocidad	Cảnh báo tốc độ
+Aviso rojo en la pantalla al llegar a esta velocidad, con o sin ruta	Cảnh báo đỏ trên màn hình khi đạt tốc độ này, có hoặc không có đường đi
+Sonido de la alerta	Âm thanh cảnh báo
+Un pitido al pasarla y cada 15 s mientras sigas por encima	Một tiếng bíp khi vượt và mỗi 15 giây nếu vẫn vượt
+Más de {}	Trên {}
+Límites y alertas de vía	Giới hạn và cảnh báo trên đường
+Límite de velocidad de la vía	Giới hạn tốc độ của đường
+La señal con el límite de la calle por donde vas, con o sin ruta. Los datos son de OpenStreetMap y necesitan internet la primera vez que pasas por un camino; si la vía no tiene el límite cargado, no sale	Biển báo giới hạn của đường bạn đang đi, có hoặc không có đường đi. Dữ liệu từ OpenStreetMap và cần internet lần đầu đi qua đoạn đường; nếu đoạn đó chưa có dữ liệu giới hạn thì không hiện
+Sonido al pasarte del límite	Âm thanh khi vượt giới hạn
+La señal se pone roja al pasarte	Biển báo chuyển đỏ khi bạn vượt quá
+Sin sonido	Không có tiếng
+Un pitido	Một tiếng bíp
+Un pitido y luego repetido	Một tiếng bíp rồi lặp lại
+Pitido repetido desde	Bíp lặp từ
+Cada 5 s mientras vayas así de rápido por encima del límite	Mỗi 5 giây nếu vẫn vượt giới hạn ở tốc độ này
+Alertas de vía	Cảnh báo trên đường
+Un aviso antes de llegar a radares, pasos de tren y otros puntos de la vía, con o sin ruta (OpenStreetMap, con internet)	Báo trước khi tới radar, đường sắt và các điểm trên đường, có hoặc không có đường đi (OpenStreetMap, cần internet)
+Radares de velocidad	Radar tốc độ
+Pasos a nivel (tren)	Đường ngang tàu hỏa
+Reductores de velocidad	Giảm tốc
+Peajes	Trạm thu phí
+Túneles	Đường hầm
+Solo cuando vas a más de 25 km/h	Chỉ khi đi trên 25 km/h
+Solo cuando vas a más de 15 mph	Chỉ khi đi trên 15 dặm/giờ
+Cómo avisar	Cách báo
+El aviso siempre sale en la pantalla	Cảnh báo luôn hiện trên màn hình
+Solo en la pantalla	Chỉ trên màn hình
+Con un pitido	Có tiếng bíp
+Con voz	Có giọng nói
+Cuándo avisar	Khi nào báo
+Según tu velocidad: unos segundos antes de llegar	Theo tốc độ của bạn: vài giây trước khi tới
+Antes	Trước
+Vías guardadas	Đoạn đường đã lưu
+Para usarlas sin internet. Toca para borrarlas	Để dùng khi không có internet. Nhấn để xóa
+1 zona	1 khu vực
+{} zonas	{} khu vực
+Radar de velocidad	Radar tốc độ
+Paso a nivel	Đường ngang tàu hỏa
+Reductor de velocidad	Giảm tốc
+Peaje	Trạm thu phí
+Túnel	Đường hầm
+Paso a nivel adelante	Đường ngang tàu hỏa phía trước
+Reductor de velocidad adelante	Giảm tốc phía trước
+Peaje adelante	Trạm thu phí phía trước
+Túnel adelante	Đường hầm phía trước
+Calles que cruzan	Tên đường cắt ngang
+Globos con el nombre de las calles que vas a cruzar, como en Google Maps. Salen del archivo .map o, sin él, de OpenStreetMap por internet	Bong bóng tên các đường bạn sẽ cắt qua, như Google Maps. Lấy từ tệp .map hoặc, khi không có, từ OpenStreetMap qua internet
+Usar el mapa de internet si hay conexión	Dùng bản đồ internet nếu có kết nối
+El archivo .map queda de respaldo para cuando no hay internet. Apagado: dentro del área del archivo se usa siempre el archivo	Tệp .map làm dự phòng khi không có internet. Tắt: trong vùng của tệp luôn dùng tệp
+Alejar con la velocidad	Tự thu nhỏ theo tốc độ
+Automático: en mapas pequeños o en 3D se aleja poco y solo en carretera. Siempre: como antes. Nunca: el mapa queda cerca	Tự động: trên bản đồ nhỏ hoặc 3D thu nhỏ ít và chỉ trên cao tốc. Luôn luôn: như trước. Không bao giờ: bản đồ giữ gần
+Siempre	Luôn luôn
+Nunca	Không bao giờ
+Música de la pantalla	Nhạc của màn hình
+Cómo suenan los pitidos	Cách phát tiếng bíp
+Como la navegación: baja la música o la radio un momento y luego sigue. Si no oyes el pitido o la radio se calla, prueba la otra	Như dẫn đường: tạm giảm nhạc hoặc đài rồi tiếp tục. Nếu không nghe tiếng bíp hoặc đài tắt hẳn, hãy thử cách khác
+Como la navegación	Như dẫn đường
+Como notificación (antes)	Như thông báo (cũ)
+Probar el pitido	Thử tiếng bíp
+Suena como al pasarte del límite	Nghe như khi vượt giới hạn
+Estilo del mapa de día	Kiểu bản đồ ban ngày
+Cuando el mapa está claro. Limpio: casi sin colores. Contraste: calles y nombres más marcados	Khi bản đồ sáng. Gọn: gần như không màu. Tương phản: đường và tên rõ hơn
+Estilo del mapa de noche	Kiểu bản đồ ban đêm
+Cuando el mapa está oscuro. Medianoche: casi negro, sin brillos. Contraste: calles y nombres más marcados	Khi bản đồ tối. Nửa đêm: gần như đen, không chói. Tương phản: đường và tên rõ hơn
+Limpio	Gọn
+Medianoche	Nửa đêm
+Contraste	Tương phản
+Quitar la alerta	Xóa cảnh báo
+Se quita sola (y deja de pitar) tras este tiempo por encima; vuelve si bajas y la pasas otra vez	Tự xóa (và thôi bíp) sau khoảng thời gian vượt này; hiện lại nếu bạn giảm tốc rồi vượt lại
+No, mientras sigas por encima	Không, miễn là vẫn vượt
+A los 30 s	Sau 30 giây
+Al minuto	Sau một phút
+Cobalto con tu color de acento	Cobalt với màu nhấn của bạn
+El brillo, el vidrio de las tarjetas y la barra toman este color en vez del azul	Độ sáng, kính của thẻ và thanh dùng màu này thay cho xanh dương
+Sonido del saludo	Âm thanh lời chào
+Si el saludo no suena, prueba «Como la navegación» y toca «Ver la bienvenida»	Nếu lời chào không phát, thử «Như dẫn đường» rồi nhấn «Xem màn hình chào»
+Última vez: {}	Lần cuối: {}
+empezó	bắt đầu
+terminó	kết thúc
+error del motor de voz	lỗi công cụ giọng nói
+enviada al motor de voz, sin respuesta	đã gửi tới công cụ giọng nói, không phản hồi
+Como la música	Như nhạc
+Bluetooth con la misma canción de otra fuente: {}	Bluetooth cùng bài hát từ nguồn khác: {}
+Nombres siempre al derecho	Tên luôn nằm thẳng
+Calles, barrios y lugares se leen derechos al girar o inclinar el mapa. Si la pantalla va lenta, apágalo	Tên đường, khu phố và địa điểm được đọc thẳng khi xoay hoặc nghiêng bản đồ. Nếu màn hình chậm, hãy tắt
+Nombres al derecho: {} ms por cuadro	Tên thẳng: {} ms mỗi khung
+Puedes probar un tema con el carro detenido.	Bạn có thể thử một chủ đề khi xe đang đứng yên.
+Probar {}	Thử {}
+Ya probaste {} hoy en esta pantalla. Puedes probar cada tema 1 vez al día.	Hôm nay bạn đã thử {} trên màn hình này rồi. Mỗi chủ đề thử 1 lần mỗi ngày.
+Mira un anuncio corto en tu celular y prueba {} gratis durante {1} minutos en esta pantalla. Así apoyas a TN Launcher sin pagar.	Xem một quảng cáo ngắn trên điện thoại và thử {} miễn phí {1} phút trên màn hình này. Nhờ vậy bạn ủng hộ TN Launcher mà không phải trả tiền.
+Solo hay anuncio cuando tú lo pides: TN Launcher nunca muestra anuncios en la pantalla principal.	Chỉ có quảng cáo khi bạn tự yêu cầu: TN Launcher không bao giờ hiện quảng cáo trên màn hình chính.
+El anuncio lo pone Google en tu celular. TN Launcher no recibe tus datos.	Quảng cáo do Google hiển thị trên điện thoại. TN Launcher không nhận dữ liệu của bạn.
+Puedes probar cada tema 1 vez al día. Los minutos solo cuentan con la pantalla encendida.	Mỗi chủ đề thử được 1 lần mỗi ngày. Số phút chỉ tính khi màn hình bật.
+Ver el anuncio en el celular	Xem quảng cáo trên điện thoại
+1. Escanea el código con la cámara de tu celular.	1. Quét mã bằng camera điện thoại.
+2. Mira el anuncio en la página que se abre.	2. Xem quảng cáo trên trang mở ra.
+3. {} se activa solo en esta pantalla si tiene internet. Si no tiene, toca «Escribir el código».	3. {} tự kích hoạt trên màn hình này nếu có internet. Nếu không, nhấn «Nhập mã».
+Esperando el anuncio…	Đang chờ quảng cáo…
+Escribir el código	Nhập mã
+Esta pantalla no tiene internet: cuando el celular te dé el código, toca «Escribir el código».	Màn hình này không có internet: khi điện thoại đưa mã, nhấn «Nhập mã».
+Es el código de 8 letras y números que te muestra el celular después del anuncio.	Đó là mã gồm 8 chữ cái và số hiện trên điện thoại sau quảng cáo.
+Escribe el código de la prueba	Nhập mã dùng thử
+No se pudo activar	Không thể kích hoạt
+El código venció. Vuelve a tocar «Probar» para pedir uno nuevo.	Mã đã hết hạn. Nhấn lại «Thử» để xin mã mới.
+Ese código no es el de esta prueba. Revisa que esté bien escrito y que sea el del último código QR.	Mã này không đúng với lần thử này. Kiểm tra mã nhập và mã từ mã QR mới nhất.
+Ver el código QR	Xem mã QR
+¡Listo! Prueba de {} por {1} minutos.	Xong! Dùng thử {} trong {1} phút.
+Quedan 2 minutos de la prueba de {}.	Còn 2 phút dùng thử {}.
+La prueba de {} terminó. El tema cambia cuando el carro se detenga.	Đã hết thời gian dùng thử {}. Chủ đề sẽ đổi khi xe dừng lại.
+Terminó la prueba de {}	Đã kết thúc dùng thử {}
+Gracias por probarlo. Si te gustó, puedes tenerlo para siempre en esta pantalla.	Cảm ơn bạn đã thử. Nếu thích, bạn có thể giữ lại mãi trên màn hình này.
+Prueba · {} min	Dùng thử · {} phút
+Probar {} min gratis	Thử {} phút miễn phí
+Quedan {} min de prueba · Comprar	Còn {} phút dùng thử · Mua
+Prueba: el código no coincide	Dùng thử: mã không khớp
+Ver el anuncio en esta pantalla	Xem quảng cáo trên màn hình này
+No se pudo abrir el navegador de esta pantalla.	Không thể mở trình duyệt của màn hình này.
+Consumo instantáneo	Tiêu thụ tức thời
+Consumo promedio	Tiêu thụ trung bình
+Nivel de combustible	Mức nhiên liệu
+Encendida	Đã bật
+Datos del motor en la barra	Dữ liệu động cơ trên thanh
+Datos del motor arriba	Dữ liệu động cơ ở trên
+Datos del motor ocultos	Ẩn dữ liệu động cơ
+En pantalla	Trên màn hình
+Hasta 4 datos del motor en vivo arriba, en cualquier tema	Tối đa 4 dữ liệu động cơ trực tiếp ở trên, trong mọi chủ đề
+Para los datos del escáner, los gráficos y las alertas	Cho dữ liệu máy chẩn đoán, đồ thị và cảnh báo
+Automáticas	Tự động
+Automáticas: como el resto de TN Launcher	Tự động: như phần còn lại của TN Launcher
+Métricas	Hệ mét
+EE. UU.	Hoa Kỳ
+Reino Unido	Vương quốc Anh
+Esperando datos del escáner	Đang chờ dữ liệu máy chẩn đoán
+En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	Trên thanh trên của mọi chủ đề. Nhấn để mở bảng xe
+Botón en la barra	Nút trên thanh
+Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	Cạnh Wi-Fi: nhấn để hiện/ẩn dữ liệu; nhấn giữ để về đây
+Datos (hasta 4)	Dữ liệu (tối đa 4)
+Lugar {}	Vị trí {}
+Ya hay {}: quita uno para elegir este	Đã có {}: hãy bỏ một cái để chọn cái này
+Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	Hiện theo thứ tự bạn chọn. Nếu màn hình không chứa hết cùng lúc, sẽ luân phiên mỗi vài giây
+Reiniciar el consumo promedio	Đặt lại tiêu thụ trung bình
+También vuelve a cero solo al encender el auto si estuvo apagado más de 30 minutos	Cũng tự về 0 khi bật xe nếu đã tắt hơn 30 phút
+Consumo promedio en cero	Đã đặt tiêu thụ trung bình về 0
+Reiniciar el escáner al conectar	Khởi động lại máy chẩn đoán lúc kết nối
+Tu escáner se desconectaba al reiniciarlo: TN Launcher se conecta sin reiniciarlo. Actívalo para volver a probar	Máy của bạn bị ngắt khi khởi động lại: TN Launcher kết nối mà không khởi động lại. Bật để thử lại
+Lo normal. Apágalo si tu escáner se conecta y se desconecta sin parar	Bình thường. Tắt nếu máy thường kết nối rồi ngắt liên tục
+Acercar	Phóng to
+Alejar	Thu nhỏ
+Centrar	Căn giữa
+Anterior	Trước đó
+Mostrar el panel	Hiện bảng
+Ocultar el panel	Ẩn bảng
+Pasar el panel al otro lado	Chuyển bảng sang bên kia
+También deslizándolo con el dedo hacia el otro lado	Cũng kéo bằng ngón tay sang bên kia
+Vidrio en vivo	Kính sống
+El mapa se desenfoca cuadro a cuadro detrás del vidrio. Apágalo si tu pantalla va lenta	Bản đồ mờ dần từng khung sau lớp kính. Tắt nếu màn hình chạy chậm
+Con {} el mapa llena toda la pantalla	Với {} bản đồ lấp đầy màn hình
+El mapa a pantalla completa con vidrio líquido encima. Un panel grande con cinco pestañas: el reproductor con la carátula grande y la línea de tiempo en ola, tus mantenimientos, el clima, doce accesos a tus apps y la velocidad con los datos del motor. Pásalo de lado o escóndelo con el dedo y todo se reacomoda. Abajo, un velocímetro de rayas con el límite de la vía, y a un costado la barra de apps con la hora. En Android 9 o más nuevo también puedes ver Waze, Google Maps u otra app en el lugar del mapa.	Bản đồ toàn màn hình có lớp kính lỏng phủ lên. Một bảng lớn với năm tab: trình phát có bìa lớn và đường thời gian dạng sóng, bảo dưỡng của bạn, thời tiết, mười hai lối tắt tới ứng dụng và tốc độ cùng dữ liệu động cơ. Kéo bảng sang bên hoặc ẩn bằng ngón tay và mọi thứ tự sắp xếp lại. Bên dưới là đồng hồ tốc độ dạng vạch với giới hạn đường, và một bên là thanh ứng dụng kèm giờ. Trên Android 9 trở lên cũng xem được Waze, Google Maps hoặc ứng dụng khác thay cho bản đồ.
+Mapa del inicio	Bản đồ trên màn hình chính
+Mapa de TN Launcher	Bản đồ TN Launcher
+Qué mapa se ve	Xem bản đồ nào
+El de TN Launcher o una app como Waze o Google Maps, que se abre sola al encender	Bản đồ của TN Launcher hoặc ứng dụng như Waze, Google Maps, tự mở khi bật nguồn
+Para poner otra app hace falta Android 9 o más nuevo	Để dùng ứng dụng khác cần Android 9 trở lên
+Falta encender las ventanas libres	Chưa bật cửa sổ tự do
+Toca para ver cómo	Nhấn để xem cách
+Para ver otra app en el lugar del mapa, Android tiene que permitir ventanas libres. Se enciende una sola vez:\n\n1. En los ajustes de la pantalla → Acerca de, toca 7 veces «Número de compilación».\n2. Vuelve y entra a «Opciones de desarrollador».\n3. Enciende «Habilitar ventanas de forma libre» (o «Ventanas flotantes»).\n4. Apaga y enciende la pantalla.\n\nAlgunas pantallas no traen esa opción: ahí se queda el mapa de TN Launcher.	Để xem ứng dụng khác thay cho bản đồ, Android phải cho phép cửa sổ tự do. Bật một lần:\n\n1. Trong cài đặt màn hình → Giới thiệu, nhấn 7 lần «Số bản dựng».\n2. Quay lại rồi vào «Tùy chọn nhà phát triển».\n3. Bật «Cho phép cửa sổ tự do» (hoặc «Cửa sổ nổi»).\n4. Tắt rồi bật lại màn hình.\n\nMột số màn hình không có tùy chọn này: khi đó vẫn dùng bản đồ TN Launcher.
+Opciones de desarrollador	Tùy chọn nhà phát triển
+Probar de todas formas	Vẫn thử
+Botón para cambiar de mapa	Nút đổi bản đồ
+Tócalo para cambiar entre nuestro mapa y la app, arrástralo para moverlo, déjalo presionado para elegir otra	Nhấn để đổi giữa bản đồ của chúng tôi và ứng dụng, kéo để di chuyển, nhấn giữ để chọn ứng dụng khác
+Restablecer su lugar	Đặt lại vị trí
+La app se abrió a pantalla completa. Ciérrala en Recientes y vuelve a intentarlo desde TN Launcher	Ứng dụng đã mở toàn màn hình. Đóng trong Gần đây rồi thử lại từ TN Launcher
+Para poder moverla y esconderla, cierra la app del mapa en Recientes y ábrela otra vez desde TN Launcher	Để di chuyển và ẩn được, hãy đóng ứng dụng bản đồ trong Gần đây rồi mở lại từ TN Launcher
+Columnas	Số cột
+Tamaño del cajón de apps	Cỡ ngăn kéo ứng dụng
+Textos de sus notificaciones: {}	Văn bản thông báo của họ: {}
+Avisos de Z-Link / NowaLink: {}	Thông báo Z-Link / NowaLink: {}
+Bluetooth NWD (com.bt): {}	Bluetooth NWD (com.bt): {}
+Música del celular	Nhạc từ điện thoại
+Ojo: Waze, Google Maps u otra app se abren en una ventana en el espacio libre junto al panel, no a pantalla completa debajo del vidrio como el mapa de TN Launcher. Necesita Android 9 o más nuevo con ventanas libres.	Lưu ý: Waze, Google Maps hay ứng dụng khác mở trong một cửa sổ ở khoảng trống cạnh bảng, không phải toàn màn hình dưới lớp kính như bản đồ TN Launcher. Cần Android 9 trở lên với cửa sổ tự do.
+Mantenimientos · próximos primero	Bảo dưỡng · sắp tới trước
+Vencido	Quá hạn
+Tu foto	Ảnh của bạn
+Un velocímetro grande en arco con tu color de acento: al acelerar deja una estela de luz y cada 20 km/h suelta un anillo. Deslízalo a un lado y el mapa se abre en círculo; el velocímetro queda chico encima, en la esquina que quieras y del tamaño que quieras. Debajo, tus mantenimientos (los más próximos primero, con flechas) y el reproductor con la carátula y la línea de tiempo en ola. A la derecha, Android Auto y CarPlay, el volumen y la foto de tu vehículo. Una sola barra de apps a un costado.	Một đồng hồ tốc độ vòng cung lớn với màu nhấn của bạn: khi tăng tốc để lại vệt sáng và cứ mỗi 20 km/h phát một vòng. Trượt sang một bên để bản đồ mở dạng hình tròn; đồng hồ tốc độ nhỏ lại ở trên, trong góc và cỡ bạn muốn. Bên dưới là bảo dưỡng (sắp tới trước, có mũi tên) và trình phát có bìa cùng đường thời gian dạng sóng. Bên phải là Android Auto và CarPlay, âm lượng và ảnh xe của bạn. Chỉ một thanh ứng dụng ở một bên.
+Con {} el reproductor va debajo del velocímetro	Với {} trình phát nằm dưới đồng hồ tốc độ
+El carro que se ve mientras no pongas la foto de tu vehículo (botón «Tu foto» de la tarjeta).	Xe hiện khi bạn chưa đặt ảnh xe (nút «Ảnh của bạn» trên thẻ).
+Vuelve a su tamaño y a la esquina de abajo a la izquierda. Sobre el mapa se arrastra y se agranda o achica con su agarradera	Trở về kích thước và góc dưới bên trái. Trên bản đồ có thể kéo và phóng to/thu nhỏ bằng tay cầm
++ Acceso	+ Lối tắt
++  Nuevo acceso	+  Lối tắt mới
++  Nuevo acceso (Radio, Ecualizador, MacroDroid…)	+  Lối tắt mới (Đài, Bộ chỉnh âm, MacroDroid…)
+Nuevo acceso	Lối tắt mới
+Acceso	Lối tắt
+Accesos propios	Lối tắt tự tạo
+Una pantalla suelta de una app (la radio o el ecualizador de tu pantalla) o un acceso de otra, como MacroDroid	Một màn hình rời của ứng dụng (đài hoặc bộ chỉnh âm của màn hình) hoặc lối tắt của ứng dụng khác như MacroDroid
+Ese acceso ya no existe	Lối tắt này không còn tồn tại
+Una pantalla de una app	Một màn hình của ứng dụng
+Radio, Ecualizador, Bluetooth, Ajustes del carro… sueltos, sin pasar por el menú de fábrica	Đài, Bộ chỉnh âm, Bluetooth, Cài đặt xe… mở riêng, không qua menu của hãng
+Un acceso de otra app	Lối tắt từ ứng dụng khác
+Lo crea la propia app: una macro de MacroDroid, un contacto, una ruta…	Do chính ứng dụng đó tạo: macro MacroDroid, liên hệ, tuyến đường…
+¿Qué app crea el acceso?	Ứng dụng nào tạo lối tắt này?
+Esa app solo crea accesos si TN Launcher es tu pantalla de inicio (Ajustes → Sistema)	Ứng dụng đó chỉ tạo lối tắt nếu TN Launcher là màn hình chính (Cài đặt → Hệ thống)
+La app no entregó ningún acceso	Ứng dụng không tạo lối tắt nào
+¿Agregar este acceso?	Thêm lối tắt này?
+Agregar	Thêm
+No se pudo agregar el acceso	Không thể thêm lối tắt
+Listo: está en el cajón de apps	Xong: có trong ngăn kéo ứng dụng rồi
+Guardado	Đã lưu
+Acceso creado	Đã tạo lối tắt
+«{}» ya está en el cajón de apps. ¿Quieres ponerlo también en la barra?	«{}» đã có trong ngăn kéo ứng dụng. Bạn có muốn đặt luôn lên thanh không?
+Elegir botón	Chọn nút
+No, gracias	Không, cảm ơn
+¿En qué botón?	Đặt vào nút nào?
+Buscando pantallas…	Đang tìm màn hình…
+No encontré apps con pantallas para abrir	Không tìm thấy ứng dụng có màn hình để mở
+Todas bloqueadas por el fabricante	Tất cả bị nhà sản xuất khóa
+1 pantalla	1 màn hình
+{} pantallas	{} màn hình
+¿De qué app?	Của ứng dụng nào?
+Bloqueada por el fabricante	Bị nhà sản xuất khóa
+Pantalla bloqueada	Màn hình bị khóa
+El fabricante no deja que otras apps abran esta pantalla, así que TN Launcher tampoco puede. Prueba con otra de la lista: a veces la misma función está en una pantalla abierta.	Nhà sản xuất không cho ứng dụng khác mở màn hình này nên TN Launcher cũng không mở được. Thử một màn hình khác trong danh sách: đôi khi cùng chức năng nằm ở màn hình được mở.
+Nombre	Tên
+Toca el ícono para cambiarlo. «Probar» la abre: vuelve con Atrás o Inicio	Nhấn biểu tượng để đổi. «Thử» sẽ mở màn hình: quay lại bằng Back hoặc Home
+Íconos de TN Launcher	Biểu tượng TN Launcher
+Una imagen	Một hình ảnh
+Dejar el de antes	Giữ biểu tượng cũ
+Editar acceso	Sửa lối tắt
+Editar nombre e ícono	Sửa tên và biểu tượng
+Poner en la barra	Đặt lên thanh
+Acceso quitado	Đã xóa lối tắt
+Este acceso necesita Android 8 o más nuevo	Lối tắt này cần Android 8 trở lên
+Por seguridad, TN Launcher no abre este acceso	Vì lý do bảo mật, TN Launcher không mở lối tắt này
+El fabricante no deja abrir esta pantalla desde otra app. Prueba con otra pantalla de la misma app	Nhà sản xuất không cho mở màn hình này từ ứng dụng khác. Thử một màn hình khác của cùng ứng dụng
+Ese acceso ya no existe: la app cambió o se desinstaló	Lối tắt này không còn: ứng dụng đã đổi hoặc bị gỡ cài đặt
+No se pudo abrir el acceso	Không thể mở lối tắt
+Android solo deja abrir este acceso si TN Launcher es tu pantalla de inicio (Ajustes → Sistema)	Android chỉ cho mở lối tắt này nếu TN Launcher là màn hình chính (Cài đặt → Hệ thống)
+Ese acceso ya no existe: créalo otra vez desde su app	Lối tắt này không còn: hãy tạo lại từ ứng dụng của nó
+El cable USB no responde. Si usas un hub, prueba el escáner directo o un hub con corriente propia	Cáp USB không phản hồi. Nếu dùng hub, hãy cắm trực tiếp máy chẩn đoán hoặc dùng hub có nguồn riêng
+Se cortó la conexión con el cable USB	Đã ngắt kết nối cáp USB
+El escáner no contesta: revisa que esté encendido y cerca	Máy chẩn đoán không trả lời: kiểm tra đã bật và đặt gần chưa
+No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	Không kết nối được với máy chẩn đoán: kiểm tra màn hình đã vào đúng mạng Wi-Fi chưa
+Se cortó la conexión con el escáner	Đã ngắt kết nối với máy chẩn đoán
+Waze Mod	Waze Mod
+Datos de Waze Mod	Dữ liệu Waze Mod
+Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Hiển thị trên màn hình thao tác, giới hạn tốc độ và cảnh báo từ Waze Mod v14+
+Estado de la conexión	Trạng thái kết nối
+Con Waze Mod v14+ abierto en el celular y el permiso concedido	Khi Waze Mod v14+ đang mở trên điện thoại và đã cấp quyền
+Alertas de Waze Mod	Cảnh báo Waze Mod
+Muestra arriba la alerta más cercana que publica Waze Mod	Hiển thị ở trên cảnh báo gần nhất do Waze Mod phát đi
+Ver datos de Waze Mod	Xem dữ liệu Waze Mod
+Velocidad, maniobra, llegada y alertas en vivo	Tốc độ, thao tác, giờ đến nơi và cảnh báo trực tiếp
+Dar permiso en el celular	Cấp quyền trên điện thoại
+Waze Mod pide el permiso una sola vez, desde el teléfono	Waze Mod chỉ xin quyền một lần, từ trên điện thoại
+Permiso pendiente	Chưa cấp quyền
+Waze Mod v14+ no encontrado	Không tìm thấy Waze Mod v14+
+Desconectado	Chưa kết nối
+Waze Mod pide permiso desde el celular	Waze Mod xin quyền từ trên điện thoại
+Waze Mod no encontrado	Không tìm thấy Waze Mod
+Instala Waze Mod v14 o más nuevo (Android 10 o más nuevo) en el celular y abre la navegación una vez para que ofrezca su Data API.	Cài Waze Mod v14 trở lên (Android 10 trở lên) trên điện thoại rồi mở dẫn đường một lần để ứng dụng đề nghị Data API.
+Permiso de Waze Mod	Quyền Waze Mod
+Selecciona la app de Waze Mod. En la pantalla del celular aparecerá la solicitud de acceso; acepta una sola vez. Puedes revocarla en Ajustes de Waze Mod → Connected apps.	Chọn ứng dụng Waze Mod. Trên màn hình điện thoại sẽ hiện yêu cầu truy cập; chấp nhận một lần. Bạn có thể thu hồi trong Cài đặt Waze Mod → Connected apps.
+No se pudo abrir la pantalla de permiso de Waze Mod	Không thể mở màn hình cấp quyền Waze Mod
+Waze Mod · datos en vivo	Waze Mod · dữ liệu trực tiếp
+Dar permiso	Cấp quyền
+Enciende «Datos de Waze Mod» para ver la navegación	Bật «Dữ liệu Waze Mod» để xem dẫn đường
+Límite	Giới hạn
+Maniobra	Thao tác
+Siguiente calle	Đường tiếp theo
+Llegada	Đến nơi
+Sin navegación activa	Không có dẫn đường nào đang chạy
+Sin maniobra	Không có thao tác
+Gira cerrado a la izquierda	Rẽ gắt trái
+Gira cerrado a la derecha	Rẽ gắt phải
+Rotonda	Vòng xoay
+Rotonda, izquierda	Vòng xoay, rẽ trái
+Rotonda, derecha	Vòng xoay, rẽ phải
+Mantente a la izquierda	Giữ bên trái
+Mantente a la derecha	Giữ bên phải
+Salida izquierda	Lối ra bên trái
+Salida derecha	Lối ra bên phải
+Llegaste al destino	Bạn đã đến nơi
+Ferry	Phà
+Rotonda, recto	Vòng xoay, đi thẳng
+Rotonda, giro en U	Vòng xoay, quay đầu
+Policía	Cảnh sát
+Cámara de semáforo	Camera đèn giao thông
+Peligro	Nguy hiểm
+Tráfico	Giao thông
+Cambio de límite	Đổi giới hạn tốc độ
+Radar de semáforo	Radar đèn giao thông
+Objeto en la vía	Vật cản trên đường
+Obras	Công trình
+Nieve / hielo	Tuyết / băng
+Alerta de vía	Cảnh báo trên đường
+Cámara de velocidad	Camera tốc độ
+Prohibido adelantar	Cấm vượt
+Fin de prohibición de adelantar	Hết cấm vượt
+Vehículo detenido	Xe đang dừng
+Bache	Ổ gà
+Vía peligrosa	Đường nguy hiểm
+Salida de autopista	Lối ra cao tốc
+Área de descanso en autopista	Khu nghỉ trên cao tốc
+Área de descanso	Khu nghỉ
+Fin de límite de velocidad	Hết giới hạn tốc độ
+Inicio de zona residencial	Bắt đầu khu dân cư
+Fin de zona residencial	Hết khu dân cư
+Fin de todas las prohibiciones	Hết mọi lệnh cấm
+Prohibido a automóviles	Cấm xe ô tô
+Prohibido a motocicletas	Cấm xe mô tô
+Prohibido girar a la izquierda	Cấm rẽ trái
+Prohibido girar a la derecha	Cấm rẽ phải
+Prohibido girar en U	Cấm quay đầu
+Prohibido seguir recto	Cấm đi thẳng
+Obligatorio seguir recto	Bắt buộc đi thẳng
+Obligatorio girar a la derecha	Bắt buộc rẽ phải
+Obligatorio girar a la izquierda	Bắt buộc rẽ trái
+Carril para automóviles	Làn dành cho ô tô
+Carril para motocicletas	Làn dành cho xe mô tô
+Vía de un solo sentido	Đường một chiều
+Vía prohibida	Đường cấm đi
+Prohibición de giro combinada	Cấm rẽ kết hợp
+Cámara de multas (teléfono)	Camera phạt (điện thoại)
+Cámara falsa	Camera giả
+Cámara de cinturón de seguridad	Camera dây an toàn
+Cámara de distancia de seguridad	Camera khoảng cách an toàn
+Cámara de carril bus	Camera làn xe buýt
+Cámara de ruido	Camera tiếng ồn
+Cámara de señal de stop	Camera biển báo dừng
+Animales	Động vật
+Animal muerto en la vía	Xác động vật trên đường
+Inundación	Lũ
+Granizo	Mưa đá
+Hielo	Băng
+Vía resbaladiza	Đường trơn trượt
+Zona escolar	Khu vực trường học
+Incorporación al carril	Nhập làn
+Curva peligrosa	Cua nguy hiểm
+Cruce	Ngã tư
+Semáforo averiado	Đèn giao thông hỏng
+Ciclistas	Người đi xe đạp
+Vehículo de emergencia	Xe khẩn cấp
+Seguridad personal	An toàn cá nhân
+Prohibido recto y derecha	Cấm thẳng và phải
+Prohibido izquierda y giro en U	Cấm trái và quay đầu
+Prohibido recto e izquierda	Cấm thẳng và trái
+Prohibido izquierda y derecha	Cấm trái và phải
+Automóviles: prohibido izquierda y giro en U	Ô tô: cấm trái và quay đầu
+Automóviles: prohibido derecha y giro en U	Ô tô: cấm phải và quay đầu
+Prohibido derecha y giro en U	Cấm phải và quay đầu
+Automóviles: prohibido girar a la izquierda	Ô tô: cấm rẽ trái
+Automóviles: prohibido girar a la derecha	Ô tô: cấm rẽ phải
+Automóviles: prohibido girar en U	Ô tô: cấm quay đầu
+Semáforo adelante	Đèn giao thông phía trước
+Estrechamiento por la izquierda	Thu hẹp bên trái
+Estrechamiento por la derecha	Thu hẹp bên phải
+Estrechamiento del arcén	Thu hẹp lề đường
+Puente estrecho	Cầu hẹp
+Paso de peatones elevado	Vạch người đi bộ nâng cao
+Paso de peatones en vía rápida	Vạch người đi bộ trên đường cao tốc
