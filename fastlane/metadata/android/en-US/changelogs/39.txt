@@ -1,0 +1,1 @@
+Warns if TN Launcher isn't your home screen and sets it with one tap; option to open TN Launcher at startup, turn off the live map on slow screens, and Bluetooth music help.
