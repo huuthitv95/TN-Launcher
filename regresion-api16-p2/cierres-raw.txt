@@ -1,0 +1,2539 @@
+--------- beginning of /dev/log/main
+I/DEBUG   ( 1144): debuggerd: Dec 18 2019 18:32:46
+--------- beginning of /dev/log/system
+E/BandwidthController( 1143): runIptablesCmd(): failed /system/bin/iptables -A bw_INPUT -m owner --socket-exists res=256
+E/BandwidthController( 1143): runIptablesCmd(): failed /system/bin/ip6tables -A bw_INPUT -m owner --socket-exists res=256
+E/AudioMixer( 1149): unable to find downmix effect
+E/SurfaceFlinger( 1146): ro.sf.lcd_density must be defined as a build property
+I/dalvikvm( 1147): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+I/dalvikvm( 1147): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+I/dalvikvm( 1147): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+I/dalvikvm( 1147): threadid=1: recursive native library load attempt (/system/lib/libwebcore.so)
+E/PhonePolicy( 1147): Could not preload class for phone policy: com.android.internal.policy.impl.PhoneWindow$ContextMenuCallback
+I/dalvikvm( 1147): System server process 1380 has been created
+E/BatteryService( 1380): usbOnlinePath not found
+E/BatteryService( 1380): batteryVoltagePath not found
+E/BatteryService( 1380): batteryTemperaturePath not found
+E/PowerManagerService-JNI( 1380): Couldn't load power module (No such file or directory)
+E/SQLiteLog( 1380): (1) no such table: secure
+E/libsuspend( 1380): Error opening /sys/power/autosleep: No such file or directory
+E/SoundPool( 1380): error loading /system/media/audio/ui/Lock.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/Unlock.ogg
+E/EventHub( 1380): could not get driver version for /dev/input/mouse0, Not a typewriter
+E/Trace   ( 1380): error opening trace file: Permission denied (13)
+E/CommandListener( 1143): Failed to open /proc/sys/net/ipv6/conf/wlan0/disable_ipv6: No such file or directory
+E/WifiStateMachine( 1380): Failed to disable IPv6: java.lang.IllegalStateException: command '1 interface ipv6 wlan0 disable' failed with '400 1 Failed to change IPv6 state (No such file or directory)'
+E/MobileDataStateTracker( 1380): default: Ignoring feature request because could not acquire PhoneService
+E/MobileDataStateTracker( 1380): default: Could not enable APN type "default"
+E/EventHub( 1380): could not get driver version for /dev/input/mice, Not a typewriter
+E/SQLiteLog( 1380): (1) no such table: locksettings
+E/Trace   ( 1439): error opening trace file: Permission denied (13)
+E/Trace   ( 1146): error opening trace file: Permission denied (13)
+E/Trace   ( 1452): error opening trace file: Permission denied (13)
+E/Trace   ( 1466): error opening trace file: Permission denied (13)
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/Trace   ( 1479): error opening trace file: Permission denied (13)
+E/ThrottleService( 1380): Error reading data file
+E/Trace   ( 1493): error opening trace file: Permission denied (13)
+E/Trace   ( 1514): error opening trace file: Permission denied (13)
+E/BinaryDictionaryGetter( 1493): Could not find a dictionary pack
+E/Trace   ( 1529): error opening trace file: Permission denied (13)
+E/ActivityThread( 1493): Failed to find provider info for com.android.inputmethod.latin.dictionarypack
+E/Trace   ( 1546): error opening trace file: Permission denied (13)
+E/Trace   ( 1574): error opening trace file: Permission denied (13)
+E/GoogleSettings( 1574): Can't set key use_location_for_services in content://com.google.settings/partner
+E/GoogleSettings( 1574): java.lang.IllegalArgumentException: Unknown URL content://com.google.settings/partner
+E/GoogleSettings( 1574): 	at android.content.ContentResolver.insert(ContentResolver.java:860)
+E/GoogleSettings( 1574): 	at com.google.android.gsf.GoogleSettingsContract$NameValueTable.putString(GoogleSettingsContract.java:53)
+E/GoogleSettings( 1574): 	at com.google.android.gsf.GoogleSettingsContract$Partner.putString(GoogleSettingsContract.java:124)
+E/GoogleSettings( 1574): 	at com.google.android.gsf.GoogleSettingsContract$Partner.putInt(GoogleSettingsContract.java:136)
+E/GoogleSettings( 1574): 	at com.google.android.gsf.UseLocationForServices.setUseLocationForServices(UseLocationForServices.java:115)
+E/GoogleSettings( 1574): 	at com.android.sdksetup.DefaultActivity.onCreate(DefaultActivity.java:51)
+E/GoogleSettings( 1574): 	at android.app.Activity.performCreate(Activity.java:5008)
+E/GoogleSettings( 1574): 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1079)
+E/GoogleSettings( 1574): 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:2023)
+E/GoogleSettings( 1574): 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:2084)
+E/GoogleSettings( 1574): 	at android.app.ActivityThread.access$600(ActivityThread.java:130)
+E/GoogleSettings( 1574): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1195)
+E/GoogleSettings( 1574): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/GoogleSettings( 1574): 	at android.os.Looper.loop(Looper.java:137)
+E/GoogleSettings( 1574): 	at android.app.ActivityThread.main(ActivityThread.java:4745)
+E/GoogleSettings( 1574): 	at java.lang.reflect.Method.invokeNative(Native Method)
+E/GoogleSettings( 1574): 	at java.lang.reflect.Method.invoke(Method.java:511)
+E/GoogleSettings( 1574): 	at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:786)
+E/GoogleSettings( 1574): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:553)
+E/GoogleSettings( 1574): 	at dalvik.system.NativeStart.main(Native Method)
+E/ActivityThread( 1574): Failed to find provider info for com.google.settings
+E/Trace   ( 1595): error opening trace file: Permission denied (13)
+E/Trace   ( 1615): error opening trace file: Permission denied (13)
+E/Trace   ( 1627): error opening trace file: Permission denied (13)
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/ThrottleService( 1380): Error reading data file
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+E/Trace   ( 1694): error opening trace file: Permission denied (13)
+E/Trace   ( 1713): error opening trace file: Permission denied (13)
+E/Trace   ( 1738): error opening trace file: Permission denied (13)
+E/Trace   ( 1750): error opening trace file: Permission denied (13)
+E/SoundPool( 1380): error loading /system/media/audio/ui/Effect_Tick.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/Effect_Tick.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/Effect_Tick.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/Effect_Tick.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/Effect_Tick.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/KeypressStandard.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/KeypressDelete.ogg
+E/SoundPool( 1380): error loading /system/media/audio/ui/KeypressReturn.ogg
+E/Trace   ( 1778): error opening trace file: Permission denied (13)
+E/Trace   ( 1810): error opening trace file: Permission denied (13)
+E/Trace   ( 1848): error opening trace file: Permission denied (13)
+E/SQLiteLog( 1713): (1) no such table: files
+E/WVMExtractor( 1149): Failed to open libwvm.so
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/WVMExtractor( 1149): Failed to open libwvm.so
+E/WVMExtractor( 1149): Failed to open libwvm.so
+E/MetadataRetrieverClient( 1149): failed to extract an album art
+E/MediaScannerService( 1713): Exception in handleMessage
+E/MediaScannerService( 1713): android.database.sqlite.SQLiteConstraintException: column time is not unique (code 19)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteConnection.nativeExecuteForChangedRowCount(Native Method)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteConnection.executeForChangedRowCount(SQLiteConnection.java:727)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteSession.executeForChangedRowCount(SQLiteSession.java:754)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteStatement.executeUpdateDelete(SQLiteStatement.java:64)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:1665)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:1644)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaProvider.logToDb(MediaProvider.java:1738)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaProvider.delete(MediaProvider.java:3744)
+E/MediaScannerService( 1713): 	at android.content.ContentProvider$Transport.delete(ContentProvider.java:228)
+E/MediaScannerService( 1713): 	at android.content.ContentResolver.delete(ContentResolver.java:956)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.scan(MediaScannerService.java:109)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.access$300(MediaScannerService.java:49)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService$ServiceHandler.handleMessage(MediaScannerService.java:261)
+E/MediaScannerService( 1713): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/MediaScannerService( 1713): 	at android.os.Looper.loop(Looper.java:137)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.run(MediaScannerService.java:183)
+E/MediaScannerService( 1713): 	at java.lang.Thread.run(Thread.java:856)
+E/SQLiteLog( 1713): (1) no such table: album_info
+E/MediaScannerService( 1713): Exception in handleMessage
+E/MediaScannerService( 1713): android.database.sqlite.SQLiteConstraintException: column time is not unique (code 19)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteConnection.nativeExecuteForChangedRowCount(Native Method)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteConnection.executeForChangedRowCount(SQLiteConnection.java:727)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteSession.executeForChangedRowCount(SQLiteSession.java:754)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteStatement.executeUpdateDelete(SQLiteStatement.java:64)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:1665)
+E/MediaScannerService( 1713): 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:1644)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaProvider.logToDb(MediaProvider.java:1738)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaProvider.delete(MediaProvider.java:3744)
+E/MediaScannerService( 1713): 	at android.content.ContentProvider$Transport.delete(ContentProvider.java:228)
+E/MediaScannerService( 1713): 	at android.content.ContentResolver.delete(ContentResolver.java:956)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.scan(MediaScannerService.java:109)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.access$300(MediaScannerService.java:49)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService$ServiceHandler.handleMessage(MediaScannerService.java:261)
+E/MediaScannerService( 1713): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/MediaScannerService( 1713): 	at android.os.Looper.loop(Looper.java:137)
+E/MediaScannerService( 1713): 	at com.android.providers.media.MediaScannerService.run(MediaScannerService.java:183)
+E/MediaScannerService( 1713): 	at java.lang.Thread.run(Thread.java:856)
+I/AndroidRuntime( 1863): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 1886): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 1898): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 1911): NOTE: attach of thread 'Binder_3' failed
+E/Trace   ( 1933): error opening trace file: Permission denied (13)
+I/dalvikvm( 1946): DexOpt: access denied from Lcom/tnlauncher/NotifArt; to field Landroid/app/Notification;.extras
+I/dalvikvm( 1946): DexOpt: access denied from Lcom/tnlauncher/Projection; to field Landroid/app/Notification;.extras
+E/Trace   ( 1947): error opening trace file: Permission denied (13)
+I/AndroidRuntime( 1924): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 1967): NOTE: attach of thread 'Binder_3' failed
+E/Trace   ( 1976): error opening trace file: Permission denied (13)
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): VFY: unable to find class referenced in signature (Lcom/tnlauncher/MapSeen;)
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.backupRestore
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.backupSave
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.btExport
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+I/dalvikvm( 1976): Could not find method android.widget.TextView.setLetterSpacing, referenced from method com.tnlauncher.Main.buildArcoConn
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 1255: Landroid/widget/TextView;.setLetterSpacing (F)V
+I/dalvikvm( 1976): Could not find method android.widget.TextView.setLetterSpacing, referenced from method com.tnlauncher.Main.buildArcoMaint
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 1255: Landroid/widget/TextView;.setLetterSpacing (F)V
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.chooseMapToDownload
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.gpsState
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+W/dalvikvm( 1976): Unable to resolve superclass of Lcom/tnlauncher/MediaListener; (226)
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MediaListener;' failed
+E/dalvikvm( 1976): Could not find class 'com.tnlauncher.MediaListener', referenced from method com.tnlauncher.Main.notifAccessAdb
+W/dalvikvm( 1976): VFY: unable to resolve const-class 1630 (Lcom/tnlauncher/MediaListener;) in Lcom/tnlauncher/Main;
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main.pickMapFile
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+W/dalvikvm( 1976): Unable to resolve superclass of Lcom/tnlauncher/MediaListener; (226)
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MediaListener;' failed
+W/dalvikvm( 1976): VFY: unable to resolve static field 4233 (connected) in Lcom/tnlauncher/MediaListener;
+W/dalvikvm( 1976): Unable to resolve superclass of Lcom/tnlauncher/MediaListener; (226)
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MediaListener;' failed
+W/dalvikvm( 1976): VFY: unable to resolve static field 4233 (connected) in Lcom/tnlauncher/MediaListener;
+I/dalvikvm( 1976): Could not find method android.widget.FrameLayout.setElevation, referenced from method com.tnlauncher.Main.videoMode
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 1100: Landroid/widget/FrameLayout;.setElevation (F)V
+I/dalvikvm( 1976): Could not find method android.view.ViewPropertyAnimator.setUpdateListener, referenced from method com.tnlauncher.Main.winBtnPlace
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 983: Landroid/view/ViewPropertyAnimator;.setUpdateListener (Landroid/animation/ValueAnimator$AnimatorUpdateListener;)Landroid/view/ViewPropertyAnimator;
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+E/dalvikvm( 1976): Could not find class 'com.tnlauncher.MapSeen', referenced from method com.tnlauncher.Main.winLook
+W/dalvikvm( 1976): VFY: unable to resolve new-instance 1626 (Lcom/tnlauncher/MapSeen;) in Lcom/tnlauncher/Main;
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Could not find method com.tnlauncher.MapSeen.start, referenced from method com.tnlauncher.Main.winLook
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6822: Lcom/tnlauncher/MapSeen;.start (Landroid/os/IBinder;Landroid/os/Handler;)Z
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.isInMultiWindowMode, referenced from method com.tnlauncher.Main.winReady
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6311: Lcom/tnlauncher/Main;.isInMultiWindowMode ()Z
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): VFY: unable to resolve instance field 4206
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+I/dalvikvm( 1976): Could not find method com.tnlauncher.MapSeen.stop, referenced from method com.tnlauncher.Main.onDestroy
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6823: Lcom/tnlauncher/MapSeen;.stop ()V
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): Unable to resolve superclass of Lcom/tnlauncher/MediaListener; (226)
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MediaListener;' failed
+W/dalvikvm( 1976): VFY: unable to resolve static field 4233 (connected) in Lcom/tnlauncher/MediaListener;
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): VFY: unable to find class referenced in signature (Lcom/tnlauncher/MapSeen;)
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): VFY: unable to find class referenced in signature (Lcom/tnlauncher/MapSeen;)
+I/dalvikvm( 1976): Failed resolving Lcom/tnlauncher/MapSeen; interface 2144 'Ljava/util/function/Consumer;'
+W/dalvikvm( 1976): Link of class 'Lcom/tnlauncher/MapSeen;' failed
+W/dalvikvm( 1976): VFY: unable to resolve instance field 4206
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): Could not find method android.os.StatFs.getAvailableBytes, referenced from method com.tnlauncher.MapDownload.free
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 777: Landroid/os/StatFs;.getAvailableBytes ()J
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): DexOpt: access denied from Lcom/tnlauncher/NotifArt; to field Landroid/app/Notification;.extras
+W/dalvikvm( 1976): VFY: unable to resolve instance field 12
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): Could not find method android.app.Activity.isDestroyed, referenced from method com.tnlauncher.Dlg.gone
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 24: Landroid/app/Activity;.isDestroyed ()Z
+I/dalvikvm( 1976): Could not find method android.view.View.getRootWindowInsets, referenced from method com.tnlauncher.MapWin.bars
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 913: Landroid/view/View;.getRootWindowInsets ()Landroid/view/WindowInsets;
+I/dalvikvm( 1976): Could not find method android.provider.Settings$Global.getInt, referenced from method com.tnlauncher.MapWin.global
+W/dalvikvm( 1976): VFY: unable to resolve static method 786: Landroid/provider/Settings$Global;.getInt (Landroid/content/ContentResolver;Ljava/lang/String;I)I
+I/dalvikvm( 1976): Could not find method android.app.ActivityManager.getAppTaskThumbnailSize, referenced from method com.tnlauncher.MapWin.mark
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 46: Landroid/app/ActivityManager;.getAppTaskThumbnailSize ()Landroid/util/Size;
+I/dalvikvm( 1976): Could not find method android.app.ActivityOptions.makeBasic, referenced from method com.tnlauncher.MapWin.options
+W/dalvikvm( 1976): VFY: unable to resolve static method 54: Landroid/app/ActivityOptions;.makeBasic ()Landroid/app/ActivityOptions;
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): Could not find method android.speech.tts.TextToSpeech.speak, referenced from method com.tnlauncher.Nav.doSpeak
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 804: Landroid/speech/tts/TextToSpeech;.speak (Ljava/lang/CharSequence;ILandroid/os/Bundle;Ljava/lang/String;)I
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 1976): Could not find method android.content.Context.getExternalFilesDirs, referenced from method com.tnlauncher.Backup.appDirs
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 138: Landroid/content/Context;.getExternalFilesDirs (Ljava/lang/String;)[Ljava/io/File;
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): en	mph
+W/TNL-I18n( 1976): en	Android Auto
+W/TNL-I18n( 1976): en	CarPlay
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): en	Bluetooth
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2013): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2039): NOTE: attach of thread 'Binder_3' failed
+I/dalvikvm( 1976): DexOpt: access denied from Lcom/tnlauncher/Projection; to field Landroid/app/Notification;.extras
+W/dalvikvm( 1976): VFY: unable to resolve instance field 12
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2055): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2073): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2089): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2107): NOTE: attach of thread 'Binder_2' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+I/AndroidRuntime( 2122): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2140): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2157): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2175): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2212): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2228): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2246): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2264): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2283): NOTE: attach of thread 'Binder_1' failed
+I/AndroidRuntime( 2297): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2331): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2372): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2395): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2413): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2431): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2454): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2471): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2489): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2512): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2535): NOTE: attach of thread 'Binder_1' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2556): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 2582): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2604): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2624): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2636): NOTE: attach of thread 'Binder_1' failed
+I/AndroidRuntime( 2677): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2700): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2722): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2766): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2788): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2810): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2858): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2881): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2927): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2949): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2972): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 2996): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3018): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3041): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3085): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3107): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3130): NOTE: attach of thread 'Binder_3' failed
+I/dalvikvm( 1976): Could not find method com.tnlauncher.Main.checkSelfPermission, referenced from method com.tnlauncher.Main$669.on
+W/dalvikvm( 1976): VFY: unable to resolve virtual method 6122: Lcom/tnlauncher/Main;.checkSelfPermission (Ljava/lang/String;)I
+I/AndroidRuntime( 3192): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3208): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3223): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3246): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3262): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3280): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3320): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3379): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3397): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3443): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3485): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3504): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3542): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3583): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3606): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3629): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3652): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/dalvikvm( 3691): Turning on JNI app bug workarounds for target SDK version 9...
+E/Trace   ( 3691): error opening trace file: Permission denied (13)
+F/PowerManager( 1713): WakeLock finalized while still held: MediaScannerService
+E/System  ( 1713): Uncaught exception thrown by finalizer
+E/System  ( 1713): java.lang.IllegalStateException: Binder has been finalized!
+E/System  ( 1713): 	at android.os.BinderProxy.transact(Native Method)
+E/System  ( 1713): 	at android.os.IPowerManager$Stub$Proxy.releaseWakeLock(IPowerManager.java:358)
+E/System  ( 1713): 	at android.os.PowerManager$WakeLock.finalize(PowerManager.java:402)
+E/System  ( 1713): 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:186)
+E/System  ( 1713): 	at java.lang.Daemons$FinalizerDaemon.run(Daemons.java:169)
+E/System  ( 1713): 	at java.lang.Thread.run(Thread.java:856)
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3739): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3762): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3785): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3808): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3830): NOTE: attach of thread 'Binder_2' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3845): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3879): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 3897): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3920): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 3943): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4026): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4048): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4070): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4092): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4114): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4136): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4158): NOTE: attach of thread 'Binder_1' failed
+I/AndroidRuntime( 4178): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4253): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4272): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4294): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4338): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4354): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4369): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4391): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4407): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4425): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4449): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4464): NOTE: attach of thread 'Binder_1' failed
+I/AndroidRuntime( 4484): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+I/AndroidRuntime( 4500): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4518): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4540): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4556): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4574): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4596): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4612): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4630): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4653): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4669): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4687): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4709): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4747): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4762): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4774): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4786): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4801): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4817): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4832): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4847): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4863): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4878): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4890): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4905): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4921): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 4951): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4973): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 4996): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5042): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5084): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5096): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5109): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5124): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5140): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5158): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5181): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): en	mph
+W/TNL-I18n( 1976): en	Android Auto
+W/TNL-I18n( 1976): en	CarPlay
+W/TNL-I18n( 1976): en	Bluetooth
+I/AndroidRuntime( 5204): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): en	TN Launcher
+W/TNL-I18n( 1976): en	English
+W/TNL-I18n( 1976): en	None
+I/AndroidRuntime( 5226): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5248): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): en	— / Bluetooth
+W/TNL-I18n( 1976): en	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): en	Carátula de internet: apagada
+W/TNL-I18n( 1976): en	68/215 s · canción nueva
+W/TNL-I18n( 1976): en	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): en	Cancion de prueba
+W/TNL-I18n( 1976): en	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): en	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): en	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): en	com.tnlauncher.debug
+W/TNL-I18n( 1976): en	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): en	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): en	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): en	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5264): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5282): NOTE: attach of thread 'Binder_1' failed
+W/TNL-I18n( 1976): en	Zoom: 17
+W/TNL-I18n( 1976): en	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): en	Calles que cruzan: —
+W/TNL-I18n( 1976): en	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): en	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): en	Cuadros por segundo en movimiento (2D): 33
+W/TNL-I18n( 1976): en	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): en	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): en	OpenTopoMap
+W/TNL-I18n( 1976): en	OpenStreetMap
+W/TNL-I18n( 1976): en	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): en	Location permission: yes
+W/TNL-I18n( 1976): en	Head unit GPS: on · network location: off
+W/TNL-I18n( 1976): en	Last signal: 0 s ago
+W/TNL-I18n( 1976): en	Searching for 11 min
+W/TNL-I18n( 1976): en	Satellites: the GPS hasn't reported any
+W/TNL-I18n( 1976): en	Position: 4.65330, -74.08360
+W/TNL-I18n( 1976): en	Offline map: none
+W/TNL-I18n( 1976): en	Provider: OSM France
+W/TNL-I18n( 1976): en	Live traffic: inactive
+W/TNL-I18n( 1976): en	Tiles downloaded: 16 · cached: 16
+W/TNL-I18n( 1976): en	Errors in a row: 0
+W/TNL-I18n( 1976): en	Last error: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): en	Sources tried:
+W/TNL-I18n( 1976): en	OSM Germany
+W/TNL-I18n( 1976): en	incompatible encryption
+W/TNL-I18n( 1976): en	• OSM Germany: incompatible encryption
+W/TNL-I18n( 1976): en	OSM France
+W/TNL-I18n( 1976): en	• OSM France: OK
+W/TNL-I18n( 1976): en	OSM Humanitarian
+W/TNL-I18n( 1976): en	not tried
+W/TNL-I18n( 1976): en	• OSM Humanitarian: not tried
+W/TNL-I18n( 1976): en	• OpenTopoMap: not tried
+W/TNL-I18n( 1976): en	Esri dark gray
+W/TNL-I18n( 1976): en	• Esri dark gray: not tried
+W/TNL-I18n( 1976): en	• OpenStreetMap: not tried
+W/TNL-I18n( 1976): en	TLS ready (TLSv1.2), 118 roots
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5296): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5314): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): en	2.56.0-prueba
+W/TNL-I18n( 1976): en	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5330): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5348): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pt	mph
+W/TNL-I18n( 1976): pt	Android Auto
+W/TNL-I18n( 1976): pt	CarPlay
+W/TNL-I18n( 1976): pt	Bluetooth
+I/AndroidRuntime( 5371): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pt	TN Launcher
+W/TNL-I18n( 1976): pt	Português
+W/TNL-I18n( 1976): pt	Nenhum
+I/AndroidRuntime( 5393): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5415): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pt	— / Bluetooth
+W/TNL-I18n( 1976): pt	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): pt	Carátula de internet: apagada
+W/TNL-I18n( 1976): pt	68/215 s · canción nueva
+W/TNL-I18n( 1976): pt	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): pt	Cancion de prueba
+W/TNL-I18n( 1976): pt	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): pt	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): pt	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): pt	com.tnlauncher.debug
+W/TNL-I18n( 1976): pt	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): pt	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): pt	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): pt	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5431): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5449): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pt	Zoom: 17
+W/TNL-I18n( 1976): pt	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): pt	Calles que cruzan: —
+W/TNL-I18n( 1976): pt	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): pt	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): pt	Cuadros por segundo en movimiento (2D): 32
+W/TNL-I18n( 1976): pt	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): pt	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): pt	OpenTopoMap
+W/TNL-I18n( 1976): pt	OpenStreetMap
+W/TNL-I18n( 1976): pt	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): pt	Permissão de localização: sim
+W/TNL-I18n( 1976): pt	GPS do aparelho: ligado · localização por rede: desligada
+W/TNL-I18n( 1976): pt	Último sinal: há 0 s
+W/TNL-I18n( 1976): pt	Procurando há 12 min
+W/TNL-I18n( 1976): pt	Satélites: o GPS não informou nenhum
+W/TNL-I18n( 1976): pt	Posição: 4.65330, -74.08360
+W/TNL-I18n( 1976): pt	Mapa offline: nenhum
+W/TNL-I18n( 1976): pt	Provedor: OSM França
+W/TNL-I18n( 1976): pt	Trânsito ao vivo: inativo
+W/TNL-I18n( 1976): pt	Blocos baixados: 16 · em cache: 16
+W/TNL-I18n( 1976): pt	Erros seguidos: 0
+W/TNL-I18n( 1976): pt	Último erro: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): pt	Fontes testadas:
+W/TNL-I18n( 1976): pt	OSM Alemanha
+W/TNL-I18n( 1976): pt	criptografia incompatível
+W/TNL-I18n( 1976): pt	• OSM Alemanha: criptografia incompatível
+W/TNL-I18n( 1976): pt	OSM França
+W/TNL-I18n( 1976): pt	• OSM França: OK
+W/TNL-I18n( 1976): pt	OSM Humanitário
+W/TNL-I18n( 1976): pt	não testada
+W/TNL-I18n( 1976): pt	• OSM Humanitário: não testada
+W/TNL-I18n( 1976): pt	• OpenTopoMap: não testada
+W/TNL-I18n( 1976): pt	Esri cinza escuro
+W/TNL-I18n( 1976): pt	• Esri cinza escuro: não testada
+W/TNL-I18n( 1976): pt	• OpenStreetMap: não testada
+W/TNL-I18n( 1976): pt	TLS pronto (TLSv1.2), 118 raízes
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5465): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): pt	2.56.0-prueba
+W/TNL-I18n( 1976): pt	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5499): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5517): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): it	mph
+W/TNL-I18n( 1976): it	Android Auto
+W/TNL-I18n( 1976): it	CarPlay
+W/TNL-I18n( 1976): it	Bluetooth
+I/AndroidRuntime( 5540): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): it	TN Launcher
+W/TNL-I18n( 1976): it	Italiano
+W/TNL-I18n( 1976): it	Nessuna
+W/TNL-I18n( 1976): it	Reale
+I/AndroidRuntime( 5562): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5584): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): it	— / Bluetooth
+W/TNL-I18n( 1976): it	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): it	Carátula de internet: apagada
+W/TNL-I18n( 1976): it	68/215 s · canción nueva
+W/TNL-I18n( 1976): it	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): it	Cancion de prueba
+W/TNL-I18n( 1976): it	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): it	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): it	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): it	com.tnlauncher.debug
+W/TNL-I18n( 1976): it	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): it	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): it	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): it	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5600): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5618): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): it	Zoom: 17
+W/TNL-I18n( 1976): it	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): it	Calles que cruzan: —
+W/TNL-I18n( 1976): it	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): it	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): it	Cuadros por segundo en movimiento (2D): 28
+W/TNL-I18n( 1976): it	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): it	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): it	• OSM Francia: OK
+W/TNL-I18n( 1976): it	OpenTopoMap
+W/TNL-I18n( 1976): it	OpenStreetMap
+W/TNL-I18n( 1976): it	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): it	Permesso di posizione: sì
+W/TNL-I18n( 1976): it	GPS del dispositivo: acceso · posizione da rete: spenta
+W/TNL-I18n( 1976): it	Ultimo segnale: 0 s fa
+W/TNL-I18n( 1976): it	In ricerca da 13 min
+W/TNL-I18n( 1976): it	Satelliti: il GPS non ne ha segnalato nessuno
+W/TNL-I18n( 1976): it	Posizione: 4.65330, -74.08360
+W/TNL-I18n( 1976): it	Mappa offline: nessuno
+W/TNL-I18n( 1976): it	Fornitore: OSM Francia
+W/TNL-I18n( 1976): it	Traffico in tempo reale: inattivo
+W/TNL-I18n( 1976): it	Tessere scaricate: 16 · in cache: 16
+W/TNL-I18n( 1976): it	Errori consecutivi: 0
+W/TNL-I18n( 1976): it	Ultimo errore: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): it	Fonti provate:
+W/TNL-I18n( 1976): it	OSM Germania
+W/TNL-I18n( 1976): it	crittografia non compatibile
+W/TNL-I18n( 1976): it	• OSM Germania: crittografia non compatibile
+W/TNL-I18n( 1976): it	OSM Umanitario
+W/TNL-I18n( 1976): it	non provata
+W/TNL-I18n( 1976): it	• OSM Umanitario: non provata
+W/TNL-I18n( 1976): it	• OpenTopoMap: non provata
+W/TNL-I18n( 1976): it	Esri grigio scuro
+W/TNL-I18n( 1976): it	• Esri grigio scuro: non provata
+W/TNL-I18n( 1976): it	• OpenStreetMap: non provata
+W/TNL-I18n( 1976): it	TLS pronto (TLSv1.2), 118 radici
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): it	2.56.0-prueba
+W/TNL-I18n( 1976): it	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5668): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5686): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): de	mph
+W/TNL-I18n( 1976): de	Android Auto
+W/TNL-I18n( 1976): de	CarPlay
+W/TNL-I18n( 1976): de	Bluetooth
+I/AndroidRuntime( 5709): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): de	TN Launcher
+W/TNL-I18n( 1976): de	Deutsch
+W/TNL-I18n( 1976): de	Keine
+W/TNL-I18n( 1976): de	Tatsächlich
+I/AndroidRuntime( 5753): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): de	— / Bluetooth
+W/TNL-I18n( 1976): de	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): de	Carátula de internet: apagada
+W/TNL-I18n( 1976): de	68/215 s · canción nueva
+W/TNL-I18n( 1976): de	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): de	Cancion de prueba
+W/TNL-I18n( 1976): de	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): de	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): de	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): de	com.tnlauncher.debug
+W/TNL-I18n( 1976): de	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): de	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): de	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): de	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5769): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5787): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): de	Zoom: 17
+W/TNL-I18n( 1976): de	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): de	Calles que cruzan: —
+W/TNL-I18n( 1976): de	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): de	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): de	Cuadros por segundo en movimiento (2D): 29
+W/TNL-I18n( 1976): de	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): de	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): de	OpenTopoMap
+W/TNL-I18n( 1976): de	OpenStreetMap
+W/TNL-I18n( 1976): de	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): de	Standortberechtigung: ja
+W/TNL-I18n( 1976): de	GPS des Geräts: an · Netzwerkortung: aus
+W/TNL-I18n( 1976): de	Letztes Signal: vor 0 s
+W/TNL-I18n( 1976): de	Suche seit 13 min
+W/TNL-I18n( 1976): de	Satelliten: das GPS hat noch keine gemeldet
+W/TNL-I18n( 1976): de	Position: 4.65330, -74.08360
+W/TNL-I18n( 1976): de	Offline-Karte: keine
+W/TNL-I18n( 1976): de	Anbieter: OSM Frankreich
+W/TNL-I18n( 1976): de	Live-Verkehr: inaktiv
+W/TNL-I18n( 1976): de	Heruntergeladene Kacheln: 16 · im Cache: 16
+W/TNL-I18n( 1976): de	Fehler in Folge: 0
+W/TNL-I18n( 1976): de	Letzter Fehler: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): de	Getestete Quellen:
+W/TNL-I18n( 1976): de	OSM Deutschland
+W/TNL-I18n( 1976): de	inkompatible Verschlüsselung
+W/TNL-I18n( 1976): de	• OSM Deutschland: inkompatible Verschlüsselung
+W/TNL-I18n( 1976): de	OSM Frankreich
+W/TNL-I18n( 1976): de	• OSM Frankreich: OK
+W/TNL-I18n( 1976): de	OSM Humanitär
+W/TNL-I18n( 1976): de	nicht getestet
+W/TNL-I18n( 1976): de	• OSM Humanitär: nicht getestet
+W/TNL-I18n( 1976): de	• OpenTopoMap: nicht getestet
+W/TNL-I18n( 1976): de	Esri dunkelgrau
+W/TNL-I18n( 1976): de	• Esri dunkelgrau: nicht getestet
+W/TNL-I18n( 1976): de	• OpenStreetMap: nicht getestet
+W/TNL-I18n( 1976): de	TLS bereit (TLSv1.2), 118 Wurzeln
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5803): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5821): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): de	2.56.0-prueba
+W/TNL-I18n( 1976): de	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5837): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5855): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ms	mph
+W/TNL-I18n( 1976): ms	Android Auto
+W/TNL-I18n( 1976): ms	CarPlay
+W/TNL-I18n( 1976): ms	Bluetooth
+W/TNL-I18n( 1976): ms	TN Launcher
+W/TNL-I18n( 1976): ms	Melayu
+W/TNL-I18n( 1976): ms	Tiada
+W/TNL-I18n( 1976): ms	Sebenar
+I/AndroidRuntime( 5900): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 5922): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ms	— / Bluetooth
+W/TNL-I18n( 1976): ms	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): ms	Carátula de internet: apagada
+W/TNL-I18n( 1976): ms	68/215 s · canción nueva
+W/TNL-I18n( 1976): ms	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): ms	Cancion de prueba
+W/TNL-I18n( 1976): ms	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ms	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ms	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): ms	com.tnlauncher.debug
+W/TNL-I18n( 1976): ms	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): ms	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): ms	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): ms	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5938): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): ms	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): ms	Calles que cruzan: —
+W/TNL-I18n( 1976): ms	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): ms	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): ms	Cuadros por segundo en movimiento (2D): 29
+W/TNL-I18n( 1976): ms	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ms	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): ms	OpenTopoMap
+W/TNL-I18n( 1976): ms	OpenStreetMap
+W/TNL-I18n( 1976): ms	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): ms	Kebenaran lokasi: ya
+W/TNL-I18n( 1976): ms	GPS unit: hidup · lokasi rangkaian: mati
+W/TNL-I18n( 1976): ms	Isyarat terakhir: 0 s lalu
+W/TNL-I18n( 1976): ms	Mencari sejak 14 min
+W/TNL-I18n( 1976): ms	Satelit: GPS belum melaporkan sebarang satelit
+W/TNL-I18n( 1976): ms	Kedudukan: 4.65330, -74.08360
+W/TNL-I18n( 1976): ms	Peta luar talian: tiada
+W/TNL-I18n( 1976): ms	Pembekal: OSM Perancis
+W/TNL-I18n( 1976): ms	Trafik langsung: tidak aktif
+W/TNL-I18n( 1976): ms	Jubin dimuat turun: 16 · dalam cache: 16
+W/TNL-I18n( 1976): ms	Ralat berturut-turut: 0
+W/TNL-I18n( 1976): ms	Ralat terakhir: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ms	Sumber dicuba:
+W/TNL-I18n( 1976): ms	OSM Jerman
+W/TNL-I18n( 1976): ms	enkripsi tidak serasi
+W/TNL-I18n( 1976): ms	• OSM Jerman: enkripsi tidak serasi
+W/TNL-I18n( 1976): ms	OSM Perancis
+W/TNL-I18n( 1976): ms	• OSM Perancis: OK
+W/TNL-I18n( 1976): ms	OSM Kemanusiaan
+W/TNL-I18n( 1976): ms	belum dicuba
+W/TNL-I18n( 1976): ms	• OSM Kemanusiaan: belum dicuba
+W/TNL-I18n( 1976): ms	• OpenTopoMap: belum dicuba
+W/TNL-I18n( 1976): ms	Esri kelabu gelap
+W/TNL-I18n( 1976): ms	• Esri kelabu gelap: belum dicuba
+W/TNL-I18n( 1976): ms	• OpenStreetMap: belum dicuba
+W/TNL-I18n( 1976): ms	TLS sedia (TLSv1.2), 118 akar
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5971): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 5989): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ms	2.56.0-prueba
+W/TNL-I18n( 1976): ms	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6005): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6022): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ar	mph
+W/TNL-I18n( 1976): ar	Android Auto
+W/TNL-I18n( 1976): ar	CarPlay
+W/TNL-I18n( 1976): ar	Bluetooth
+I/AndroidRuntime( 6046): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ar	TN Launcher
+I/AndroidRuntime( 6068): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 6090): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ar	— / Bluetooth
+W/TNL-I18n( 1976): ar	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): ar	Carátula de internet: apagada
+W/TNL-I18n( 1976): ar	68/215 s · canción nueva
+W/TNL-I18n( 1976): ar	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): ar	Cancion de prueba
+W/TNL-I18n( 1976): ar	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ar	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ar	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): ar	com.tnlauncher.debug
+W/TNL-I18n( 1976): ar	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): ar	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): ar	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): ar	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6106): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6124): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ar	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): ar	Calles que cruzan: —
+W/TNL-I18n( 1976): ar	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): ar	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): ar	Cuadros por segundo en movimiento (2D): 27
+W/TNL-I18n( 1976): ar	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ar	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): ar	OpenTopoMap
+W/TNL-I18n( 1976): ar	OpenStreetMap
+W/TNL-I18n( 1976): ar	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): ar	آخر خطأ: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ar	• OpenTopoMap: لم يُجرَّب
+W/TNL-I18n( 1976): ar	Esri رمادي داكن
+W/TNL-I18n( 1976): ar	• Esri رمادي داكن: لم يُجرَّب
+W/TNL-I18n( 1976): ar	• OpenStreetMap: لم يُجرَّب
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6140): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): ar	2.56.0-prueba
+W/TNL-I18n( 1976): ar	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6174): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6192): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): tr	mph
+W/TNL-I18n( 1976): tr	Android Auto
+W/TNL-I18n( 1976): tr	CarPlay
+W/TNL-I18n( 1976): tr	Bluetooth
+I/AndroidRuntime( 6215): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): tr	TN Launcher
+W/TNL-I18n( 1976): tr	Hiçbiri
+I/AndroidRuntime( 6237): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 6259): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): tr	— / Bluetooth
+W/TNL-I18n( 1976): tr	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): tr	Carátula de internet: apagada
+W/TNL-I18n( 1976): tr	68/215 s · canción nueva
+W/TNL-I18n( 1976): tr	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): tr	Cancion de prueba
+W/TNL-I18n( 1976): tr	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): tr	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): tr	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): tr	com.tnlauncher.debug
+W/TNL-I18n( 1976): tr	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): tr	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): tr	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): tr	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6275): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6293): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): tr	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): tr	Calles que cruzan: —
+W/TNL-I18n( 1976): tr	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): tr	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): tr	Cuadros por segundo en movimiento (2D): 31
+W/TNL-I18n( 1976): tr	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): tr	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): tr	OpenTopoMap
+W/TNL-I18n( 1976): tr	OpenStreetMap
+W/TNL-I18n( 1976): tr	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): tr	Konum izni: evet
+W/TNL-I18n( 1976): tr	Cihaz GPS'i: açık · ağ konumu: kapalı
+W/TNL-I18n( 1976): tr	Son sinyal: 0 sn önce
+W/TNL-I18n( 1976): tr	15 dk'dır arıyor
+W/TNL-I18n( 1976): tr	Uydular: GPS henüz hiçbirini bildirmedi
+W/TNL-I18n( 1976): tr	Konum: 4.65330, -74.08360
+W/TNL-I18n( 1976): tr	Yakınlaştırma: 17
+W/TNL-I18n( 1976): tr	Çevrimdışı harita: hiçbiri
+W/TNL-I18n( 1976): tr	Sağlayıcı: OSM Fransa
+W/TNL-I18n( 1976): tr	Canlı trafik: etkin değil
+W/TNL-I18n( 1976): tr	İndirilen döşemeler: 16 · önbellekte: 16
+W/TNL-I18n( 1976): tr	Üst üste hatalar: 0
+W/TNL-I18n( 1976): tr	Son hata: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): tr	Denenen kaynaklar:
+W/TNL-I18n( 1976): tr	OSM Almanya
+W/TNL-I18n( 1976): tr	şifreleme desteklenmiyor
+W/TNL-I18n( 1976): tr	• OSM Almanya: şifreleme desteklenmiyor
+W/TNL-I18n( 1976): tr	OSM Fransa
+W/TNL-I18n( 1976): tr	• OSM Fransa: OK
+W/TNL-I18n( 1976): tr	OSM İnsani
+W/TNL-I18n( 1976): tr	denenmedi
+W/TNL-I18n( 1976): tr	• OSM İnsani: denenmedi
+W/TNL-I18n( 1976): tr	• OpenTopoMap: denenmedi
+W/TNL-I18n( 1976): tr	Esri koyu gri
+W/TNL-I18n( 1976): tr	• Esri koyu gri: denenmedi
+W/TNL-I18n( 1976): tr	• OpenStreetMap: denenmedi
+W/TNL-I18n( 1976): tr	TLS hazır (TLSv1.2), 118 kök
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6309): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+W/TNL-I18n( 1976): tr	2.56.0-prueba
+W/TNL-I18n( 1976): tr	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6361): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): fr	mph
+W/TNL-I18n( 1976): fr	Android Auto
+W/TNL-I18n( 1976): fr	CarPlay
+W/TNL-I18n( 1976): fr	Bluetooth
+I/AndroidRuntime( 6384): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): fr	TN Launcher
+W/TNL-I18n( 1976): fr	Français
+W/TNL-I18n( 1976): fr	Aucune
+W/TNL-I18n( 1976): fr	Réel
+I/AndroidRuntime( 6406): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 6428): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): fr	— / Bluetooth
+W/TNL-I18n( 1976): fr	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): fr	Carátula de internet: apagada
+W/TNL-I18n( 1976): fr	68/215 s · canción nueva
+W/TNL-I18n( 1976): fr	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): fr	Cancion de prueba
+W/TNL-I18n( 1976): fr	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): fr	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): fr	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): fr	com.tnlauncher.debug
+W/TNL-I18n( 1976): fr	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): fr	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): fr	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): fr	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6444): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6462): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): fr	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): fr	Calles que cruzan: —
+W/TNL-I18n( 1976): fr	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): fr	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): fr	Cuadros por segundo en movimiento (2D): 31
+W/TNL-I18n( 1976): fr	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): fr	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): fr	OpenTopoMap
+W/TNL-I18n( 1976): fr	OpenStreetMap
+W/TNL-I18n( 1976): fr	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): fr	Autorisation de position : oui
+W/TNL-I18n( 1976): fr	GPS de l'appareil : activé · position par le réseau : désactivée
+W/TNL-I18n( 1976): fr	Dernier signal : il y a 0 s
+W/TNL-I18n( 1976): fr	Recherche depuis 16 min
+W/TNL-I18n( 1976): fr	Satellites : le GPS n'en a signalé aucun
+W/TNL-I18n( 1976): fr	Position : 4.65330, -74.08360
+W/TNL-I18n( 1976): fr	Zoom : 17
+W/TNL-I18n( 1976): fr	Carte hors ligne : aucune
+W/TNL-I18n( 1976): fr	Fournisseur : OSM France
+W/TNL-I18n( 1976): fr	Trafic en direct : inactif
+W/TNL-I18n( 1976): fr	Tuiles téléchargées : 16 · en cache : 16
+W/TNL-I18n( 1976): fr	Erreurs consécutives : 0
+W/TNL-I18n( 1976): fr	Dernière erreur : [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): fr	Sources testées :
+W/TNL-I18n( 1976): fr	OSM Allemagne
+W/TNL-I18n( 1976): fr	OSM Allemagne 
+W/TNL-I18n( 1976): fr	chiffrement non compatible
+W/TNL-I18n( 1976): fr	OSM France
+W/TNL-I18n( 1976): fr	OSM France 
+W/TNL-I18n( 1976): fr	OSM Humanitaire
+W/TNL-I18n( 1976): fr	OSM Humanitaire 
+W/TNL-I18n( 1976): fr	non testée
+W/TNL-I18n( 1976): fr	OpenTopoMap 
+W/TNL-I18n( 1976): fr	Esri gris foncé
+W/TNL-I18n( 1976): fr	Esri gris foncé 
+W/TNL-I18n( 1976): fr	OpenStreetMap 
+W/TNL-I18n( 1976): fr	TLS prêt (TLSv1.2), 118 racines
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6478): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6496): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): fr	2.56.0-prueba
+W/TNL-I18n( 1976): fr	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6530): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): zh	mph
+W/TNL-I18n( 1976): zh	Android Auto
+W/TNL-I18n( 1976): zh	CarPlay
+W/TNL-I18n( 1976): zh	Bluetooth
+I/AndroidRuntime( 6553): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): zh	TN Launcher
+I/AndroidRuntime( 6597): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): zh	— / Bluetooth
+W/TNL-I18n( 1976): zh	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): zh	Carátula de internet: apagada
+W/TNL-I18n( 1976): zh	68/215 s · canción nueva
+W/TNL-I18n( 1976): zh	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): zh	Cancion de prueba
+W/TNL-I18n( 1976): zh	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): zh	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): zh	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): zh	com.tnlauncher.debug
+W/TNL-I18n( 1976): zh	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): zh	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): zh	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): zh	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6614): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6632): NOTE: attach of thread 'Binder_1' failed
+W/TNL-I18n( 1976): zh	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): zh	Calles que cruzan: —
+W/TNL-I18n( 1976): zh	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): zh	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): zh	Cuadros por segundo en movimiento (2D): 36
+W/TNL-I18n( 1976): zh	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): zh	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): zh	OpenTopoMap
+W/TNL-I18n( 1976): zh	OpenStreetMap
+W/TNL-I18n( 1976): zh	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): zh	上次错误：[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): zh	• OpenTopoMap：未尝试
+W/TNL-I18n( 1976): zh	• Esri 深灰：未尝试
+W/TNL-I18n( 1976): zh	• OpenStreetMap：未尝试
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6646): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6664): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): zh	2.56.0-prueba
+W/TNL-I18n( 1976): zh	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6680): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6698): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): hu	mph
+W/TNL-I18n( 1976): hu	Android Auto
+W/TNL-I18n( 1976): hu	CarPlay
+W/TNL-I18n( 1976): hu	Bluetooth
+I/AndroidRuntime( 6721): NOTE: attach of thread 'Binder_1' failed
+W/TNL-I18n( 1976): hu	TN Launcher
+W/TNL-I18n( 1976): hu	Magyar
+W/TNL-I18n( 1976): hu	Nincs
+W/TNL-I18n( 1976): hu	Valós
+I/AndroidRuntime( 6741): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 6763): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): hu	— / Bluetooth
+W/TNL-I18n( 1976): hu	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): hu	Carátula de internet: apagada
+W/TNL-I18n( 1976): hu	68/215 s · canción nueva
+W/TNL-I18n( 1976): hu	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): hu	Cancion de prueba
+W/TNL-I18n( 1976): hu	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): hu	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): hu	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): hu	com.tnlauncher.debug
+W/TNL-I18n( 1976): hu	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): hu	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): hu	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): hu	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6779): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6797): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): hu	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): hu	Calles que cruzan: —
+W/TNL-I18n( 1976): hu	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): hu	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): hu	Cuadros por segundo en movimiento (2D): 31
+W/TNL-I18n( 1976): hu	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): hu	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): hu	OpenTopoMap
+W/TNL-I18n( 1976): hu	OpenStreetMap
+W/TNL-I18n( 1976): hu	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): hu	Helymeghatározási engedély: igen
+W/TNL-I18n( 1976): hu	Fejegység GPS: be · hálózati hely: ki
+W/TNL-I18n( 1976): hu	Utolsó jel: 1 mp-e
+W/TNL-I18n( 1976): hu	17 perce keres
+W/TNL-I18n( 1976): hu	Műholdak: a GPS még egyet sem jelzett
+W/TNL-I18n( 1976): hu	Pozíció: 4.65330, -74.08360
+W/TNL-I18n( 1976): hu	Nagyítás: 17
+W/TNL-I18n( 1976): hu	Offline térkép: nincs
+W/TNL-I18n( 1976): hu	Szolgáltató: OSM Franciaország
+W/TNL-I18n( 1976): hu	Élő forgalom: inaktív
+W/TNL-I18n( 1976): hu	Letöltött csempék: 16 · gyorsítótárban: 16
+W/TNL-I18n( 1976): hu	Egymás utáni hibák: 0
+W/TNL-I18n( 1976): hu	Utolsó hiba: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): hu	Kipróbált források:
+W/TNL-I18n( 1976): hu	OSM Németország
+W/TNL-I18n( 1976): hu	nem kompatibilis titkosítás
+W/TNL-I18n( 1976): hu	• OSM Németország: nem kompatibilis titkosítás
+W/TNL-I18n( 1976): hu	OSM Franciaország
+W/TNL-I18n( 1976): hu	• OSM Franciaország: OK
+W/TNL-I18n( 1976): hu	OSM Humanitárius
+W/TNL-I18n( 1976): hu	nem kipróbált
+W/TNL-I18n( 1976): hu	• OSM Humanitárius: nem kipróbált
+W/TNL-I18n( 1976): hu	• OpenTopoMap: nem kipróbált
+W/TNL-I18n( 1976): hu	Esri sötétszürke
+W/TNL-I18n( 1976): hu	• Esri sötétszürke: nem kipróbált
+W/TNL-I18n( 1976): hu	• OpenStreetMap: nem kipróbált
+W/TNL-I18n( 1976): hu	TLS kész (TLSv1.2), 118 gyökér
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6813): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6831): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): hu	2.56.0-prueba
+W/TNL-I18n( 1976): hu	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6847): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6865): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pl	mph
+W/TNL-I18n( 1976): pl	Android Auto
+W/TNL-I18n( 1976): pl	CarPlay
+W/TNL-I18n( 1976): pl	Bluetooth
+I/AndroidRuntime( 6888): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pl	TN Launcher
+W/TNL-I18n( 1976): pl	Polski
+W/TNL-I18n( 1976): pl	Brak
+W/TNL-I18n( 1976): pl	Rzeczywisty
+E/ThrottleService( 1380): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+I/AndroidRuntime( 6910): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pl	— / Bluetooth
+W/TNL-I18n( 1976): pl	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): pl	Carátula de internet: apagada
+W/TNL-I18n( 1976): pl	68/215 s · canción nueva
+W/TNL-I18n( 1976): pl	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): pl	Cancion de prueba
+W/TNL-I18n( 1976): pl	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): pl	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): pl	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): pl	com.tnlauncher.debug
+W/TNL-I18n( 1976): pl	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): pl	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): pl	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): pl	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6948): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6966): NOTE: attach of thread 'Binder_2' failed
+W/TNL-I18n( 1976): pl	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): pl	Calles que cruzan: —
+W/TNL-I18n( 1976): pl	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): pl	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): pl	Cuadros por segundo en movimiento (2D): 28
+W/TNL-I18n( 1976): pl	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): pl	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): pl	OpenTopoMap
+W/TNL-I18n( 1976): pl	OpenStreetMap
+W/TNL-I18n( 1976): pl	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): pl	Uprawnienie do lokalizacji: tak
+W/TNL-I18n( 1976): pl	GPS jednostki głównej: włączone · lokalizacja na podstawie sieci: wyłączone
+W/TNL-I18n( 1976): pl	Ostatni sygnał: 1 s temu
+W/TNL-I18n( 1976): pl	Wyszukiwanie trwa 18 min
+W/TNL-I18n( 1976): pl	Satelity: GPS nie zgłosił jeszcze żadnego
+W/TNL-I18n( 1976): pl	Pozycja: 4.65330, -74.08360
+W/TNL-I18n( 1976): pl	Powiększenie: 17
+W/TNL-I18n( 1976): pl	Mapa offline: brak
+W/TNL-I18n( 1976): pl	Dostawca: OSM Francja
+W/TNL-I18n( 1976): pl	Ruch na żywo: nieaktywny
+W/TNL-I18n( 1976): pl	Pobrane kafelki: 16 · w pamięci podręcznej: 16
+W/TNL-I18n( 1976): pl	Kolejne błędy: 0
+W/TNL-I18n( 1976): pl	Ostatni błąd: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): pl	Sprawdzone źródła:
+W/TNL-I18n( 1976): pl	OSM Niemcy
+W/TNL-I18n( 1976): pl	incompatible encryption
+W/TNL-I18n( 1976): pl	• OSM Niemcy: incompatible encryption
+W/TNL-I18n( 1976): pl	OSM Francja
+W/TNL-I18n( 1976): pl	• OSM Francja: OK
+W/TNL-I18n( 1976): pl	OSM Humanitarian
+W/TNL-I18n( 1976): pl	nie sprawdzono
+W/TNL-I18n( 1976): pl	• OSM Humanitarian: nie sprawdzono
+W/TNL-I18n( 1976): pl	• OpenTopoMap: nie sprawdzono
+W/TNL-I18n( 1976): pl	Esri ciemnoszary
+W/TNL-I18n( 1976): pl	• Esri ciemnoszary: nie sprawdzono
+W/TNL-I18n( 1976): pl	• OpenStreetMap: nie sprawdzono
+W/TNL-I18n( 1976): pl	TLS gotowe (TLSv1.2), 118 certyfikatów głównych
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6981): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 6999): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): pl	2.56.0-prueba
+W/TNL-I18n( 1976): pl	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7015): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7033): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ru	mph
+W/TNL-I18n( 1976): ru	Android Auto
+W/TNL-I18n( 1976): ru	CarPlay
+W/TNL-I18n( 1976): ru	Bluetooth
+I/AndroidRuntime( 7056): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ru	TN Launcher
+I/AndroidRuntime( 7078): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7100): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ru	— / Bluetooth
+W/TNL-I18n( 1976): ru	Canción de prueba — TN Launcher
+W/TNL-I18n( 1976): ru	Carátula de internet: apagada
+W/TNL-I18n( 1976): ru	68/215 s · canción nueva
+W/TNL-I18n( 1976): ru	[Cancion de prueba, TN-Launcher, 00:30 / 03:20]
+W/TNL-I18n( 1976): ru	Cancion de prueba
+W/TNL-I18n( 1976): ru	com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ru	  com.zjinnova.zlink: 10:27:01 · status=CONNECTED
+W/TNL-I18n( 1976): ru	Pantalla FYT (com.syu.bt): no aplica
+W/TNL-I18n( 1976): ru	com.tnlauncher.debug
+W/TNL-I18n( 1976): ru	Al encender: ▶ a com.android.settings
+W/TNL-I18n( 1976): ru	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+W/TNL-I18n( 1976): ru	Al encender: vuelta al inicio
+W/TNL-I18n( 1976): ru	Android Auto: Cancion de prueba
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7116): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7134): NOTE: attach of thread 'Binder_1' failed
+W/TNL-I18n( 1976): ru	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+W/TNL-I18n( 1976): ru	Calles que cruzan: —
+W/TNL-I18n( 1976): ru	Vista: 2D · teselas en el último cuadro: 16
+W/TNL-I18n( 1976): ru	Memoria del mapa: 11 de 40 MB · repetidas: 0
+W/TNL-I18n( 1976): ru	Cuadros por segundo en movimiento (2D): 29
+W/TNL-I18n( 1976): ru	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ru	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x8822d925:0x00000000)
+W/TNL-I18n( 1976): ru	OpenTopoMap
+W/TNL-I18n( 1976): ru	OpenStreetMap
+W/TNL-I18n( 1976): ru	Android 4.1.2 (API 16)
+W/TNL-I18n( 1976): ru	Последняя ошибка: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb92525d0: Failure in SSL library, usually a protocol error
+W/TNL-I18n( 1976): ru	• OpenTopoMap: не проверялось
+W/TNL-I18n( 1976): ru	Esri тёмно-серая
+W/TNL-I18n( 1976): ru	• Esri тёмно-серая: не проверялось
+W/TNL-I18n( 1976): ru	• OpenStreetMap: не проверялось
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7148): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7166): NOTE: attach of thread 'Binder_3' failed
+W/TNL-I18n( 1976): ru	2.56.0-prueba
+W/TNL-I18n( 1976): ru	github.com/huuthitv95/TN-Launcher\nhuuthitv95.github.io/TN-Launcher
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7182): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7200): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7223): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7245): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7267): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7283): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7317): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+I/AndroidRuntime( 7335): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7357): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7380): NOTE: attach of thread 'Binder_3' failed
+I/AndroidRuntime( 7402): NOTE: attach of thread 'Binder_3' failed
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
+E/SurfaceFlinger( 1146): GL error 0x0502
