@@ -40,7 +40,7 @@
 <tr><td width="30%">🌗 <b>Light or dark</b></td><td>Manual, scheduled, by sunrise and sunset, or following the system.</td></tr>
 <tr><td width="30%">📐 <b>Landscape and portrait</b></td><td>Normal, compact or side bar, with the player on the left or right.</td></tr>
 <tr><td width="30%">💾 <b>Backup</b></td><td>Your settings in a file, on the screen or a USB drive. No cloud.</td></tr>
-<tr><td width="30%">🌍 <b>13 languages</b></td><td>Spanish, English, Portuguese, French, Italian, German, Malay, Arabic, Turkish, Chinese, Hungarian, Polish and Russian.</td></tr>
+<tr><td width="30%">🌍 <b>14 languages</b></td><td>Vietnamese (primary), Spanish, English, Portuguese, French, Italian, German, Malay, Arabic, Turkish, Chinese, Hungarian, Polish and Russian.</td></tr>
 </table>
 
 👉 See what's new in each version in [Releases](https://github.com/huuthitv95/TN-Launcher/releases).

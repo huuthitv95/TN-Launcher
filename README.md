@@ -40,7 +40,7 @@
 <tr><td width="30%">🌗 <b>Claro u oscuro</b></td><td>A mano, por horario, con el amanecer y el atardecer o según el sistema.</td></tr>
 <tr><td width="30%">📐 <b>Horizontal y vertical</b></td><td>Barra normal, compacta o lateral, y reproductor a la izquierda o a la derecha.</td></tr>
 <tr><td width="30%">💾 <b>Copia de seguridad</b></td><td>Tu configuración en un archivo, en la pantalla o en una USB. Sin nube.</td></tr>
-<tr><td width="30%">🌍 <b>13 idiomas</b></td><td>Español, inglés, portugués, francés, italiano, alemán, malayo, árabe, turco, chino, húngaro, polaco y ruso.</td></tr>
+<tr><td width="30%">🌍 <b>14 idiomas</b></td><td>Vietnamita (principal), español, inglés, portugués, francés, italiano, alemán, malayo, árabe, turco, chino, húngaro, polaco y ruso.</td></tr>
 </table>
 
 👉 Las novedades de cada versión están en [Releases](https://github.com/huuthitv95/TN-Launcher/releases).

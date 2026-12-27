@@ -873,6 +873,7 @@ public class Nav {
         if ("hu".equals(lang)) return "hu-HU";
         if ("pl".equals(lang)) return "pl-PL";
         if ("ru".equals(lang)) return "ru-RU";
+        if ("vi".equals(lang)) return "vi-VN";
         return "en-US";
     }
 
