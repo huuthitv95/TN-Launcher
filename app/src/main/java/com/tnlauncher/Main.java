@@ -4332,7 +4332,7 @@ public class Main extends Activity {
             + "\nÚltima señal: " + (ago < 0 ? "ninguna desde que abrió TN Launcher" : ago < 120 ? "hace " + ago + " s" : "hace " + (ago / 60) + " min")
             + (gpsStartAt > 0 ? "\nBuscando desde hace " + ((SystemClock.elapsedRealtime() - gpsStartAt) / 60000) + " min" : "")
             + (hasGps ? "\n" + Sats.line() : "");
-        return I18n.lines(head + "\n\n" + (liveMap != null ? liveMap.diag() : "Mapa en vivo apagado"));
+        return head + "\n\n" + (liveMap != null ? liveMap.diag() : "Mapa en vivo apagado");
     }
 
     private void showMapDiag() {
@@ -18286,7 +18286,7 @@ public class Main extends Activity {
         row(off, "¿Dónde consigo el mapa?", "Mapas gratis de OpenStreetMap por país", null, new Runnable() { public void run() { mapHowTo(); } });
         m = section(body, "Avanzado");
         row(m, "Diagnóstico del mapa", "Fuentes probadas y errores", null, new Runnable() { public void run() {
-            new TB(Main.this, dlg()).setTitle("Diagnóstico del mapa")
+            new TB(Main.this, dlg()).diag().setTitle("Diagnóstico del mapa")
                 .setMessage(mapDiag()).setPositiveButton("OK", null).show();
         }});
         row(m, "Fuente del mapa (avanzado)", "URL propia con {z}/{x}/{y}", prefs.getString("map_url", "").length() > 0 ? "Personalizada" : "Automática",
@@ -19456,9 +19456,9 @@ public class Main extends Activity {
         ((LinearLayout.LayoutParams) r.getChildAt(1).getLayoutParams()).leftMargin = (int) (14 * s);
         // 2.41: descarga oficial (por la página falsa tnfastvn.com)
         if (Canal.PLAY) row(c, "Descarga oficial", "TN Launcher es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página", null,
-            new Runnable() { public void run() { linkDialog("Descarga oficial", "Las únicas fuentes oficiales de TN Launcher son Google Play, GitHub (" + Updates.REPO_URL + ") y nuestra página. Esta es TN Launcher en Google Play:", Updates.PLAY_URL); } });
+            new Runnable() { public void run() { linkDialog("Descarga oficial", "Las únicas fuentes oficiales de TN Launcher son Google Play, GitHub (" + Updates.REPO_URL.replace("https://", "") + ") y nuestra página. Esta es TN Launcher en Google Play:", Updates.PLAY_URL); } });
         else row(c, "Descarga oficial", "TN Launcher es gratis. Descárgalo solo desde GitHub o desde nuestra página", null,
-            new Runnable() { public void run() { linkDialog("Descarga oficial", "TN Launcher es gratis y no se vende. Las únicas fuentes oficiales son GitHub (" + Updates.REPO_URL + ") y nuestra página:", Updates.SITE_URL); } });
+            new Runnable() { public void run() { linkDialog("Descarga oficial", "TN Launcher es gratis y no se vende. Las únicas fuentes oficiales son GitHub (" + Updates.REPO_URL.replace("https://", "") + ") y nuestra página:", Updates.SITE_URL); } });
         row(c, "Versión", null, Updates.currentVersion(this), null);
         row(c, "Android de la pantalla", "Real: " + androidName(SDK) + " · ver qué funciona aquí", android.os.Build.VERSION.RELEASE + " (API " + SDK + ")", new Runnable() { public void run() { showCompat(); } });
         row(c, "Registro de fallos", "Cierres inesperados o bloqueos de TN Launcher en esta pantalla", Guard.read(this) == null ? "Sin fallos" : "Ver",

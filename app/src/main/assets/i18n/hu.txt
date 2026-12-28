@@ -2621,3 +2621,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Utcanév: {}
+Calles que cruzan: {}	Keresztutcák: {}
+Vista: {} · teselas en el último cuadro: {}	Nézet: {} · csempék az utolsó képkockán: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Térképmemória: {} / {} MB · újra kért: {}
+Cuadros por segundo en movimiento ({}): {}	Mozgás közbeni képkocka/másodperc ({}): {}
+{} · consultas: {} · se ve: {}	{} · lekérdezések: {} · látható: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	fájl · {} ms · {}
+Photon · error: {}	Photon · hiba: {}
+archivo · error: {}	fájl · hiba: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} szakasz · {} kereszteződés · {} ms
+{} · reintentando ({})	{} · újrapróbálkozás ({})
+{} · abierto en el intento {}	{} · a(z) {}. próbálkozásra nyílt meg
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Internetes térkép használata, ha van kapcsolat: igen (most internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Internetes térkép használata, ha van kapcsolat: igen (most fájl)
+sin consultar todavía	még nem lekérdezve
+nada	semmi
+sin vía con nombre a menos de 30 m	30 m-en belül nincs elnevezett út
+archivo	fájl
+internet	internet
+cabecera inválida	érvénytelen fejléc
+versión de mapa no compatible: {}	nem kompatibilis térképverzió: {}
+proyección no compatible: {}	nem kompatibilis vetület: {}
+mapa sin datos	adat nélküli térkép
+subarchivo inválido	érvénytelen rész fájl
+archivo dañado ({})	sérült fájl ({})
+fin de archivo inesperado	váratlan fájlvég
+error {}	hiba {}
+[{}] {}	[{}] {}
+[archivo] {}	[fájl] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: váratlan fájlvég
+java.io.IOException: cabecera inválida	java.io.IOException: érvénytelen fejléc
+java.io.IOException: mapa sin datos	java.io.IOException: adat nélküli térkép
+java.io.IOException: subarchivo inválido	java.io.IOException: érvénytelen rész fájl
+java.io.IOException: no se encuentra el archivo	java.io.IOException: a fájl nem található
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: nincs engedély a fájl olvasásához
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: ez nem mapsforge-térkép (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: a fájl hiányos (teljesen lemásolták?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: nem kompatibilis térképverzió: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: nem kompatibilis vetület: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: sérült fájl ({})
+java.io.IOException: {}	java.io.IOException: {}

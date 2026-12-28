@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Straßenname: {}
+Calles que cruzan: {}	Querstraßen: {}
+Vista: {} · teselas en el último cuadro: {}	Ansicht: {} · Kacheln im letzten Bild: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Kartenspeicher: {} von {} MB · erneut angefordert: {}
+Cuadros por segundo en movimiento ({}): {}	Bewegte Bilder pro Sekunde ({}): {}
+{} · consultas: {} · se ve: {}	{} · Abfragen: {} · angezeigt: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	Datei · {} ms · {}
+Photon · error: {}	Photon · Fehler: {}
+archivo · error: {}	Datei · Fehler: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} Abschnitte · {} Kreuzungen · {} ms
+{} · reintentando ({})	{} · erneuter Versuch ({})
+{} · abierto en el intento {}	{} · bei Versuch {} geöffnet
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Internetkarte verwenden, wenn verbunden: ja (jetzt Internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Internetkarte verwenden, wenn verbunden: ja (jetzt Datei)
+sin consultar todavía	noch nicht abgefragt
+nada	nichts
+sin vía con nombre a menos de 30 m	keine benannte Straße innerhalb von 30 m
+archivo	Datei
+internet	Internet
+cabecera inválida	ungültiger Header
+versión de mapa no compatible: {}	nicht kompatible Kartenversion: {}
+proyección no compatible: {}	nicht kompatible Projektion: {}
+mapa sin datos	Karte ohne Daten
+subarchivo inválido	ungültige Unterdatei
+archivo dañado ({})	beschädigte Datei ({})
+fin de archivo inesperado	unerwartetes Dateiende
+error {}	Fehler {}
+[{}] {}	[{}] {}
+[archivo] {}	[Datei] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: unerwartetes Dateiende
+java.io.IOException: cabecera inválida	java.io.IOException: ungültiger Header
+java.io.IOException: mapa sin datos	java.io.IOException: Karte ohne Daten
+java.io.IOException: subarchivo inválido	java.io.IOException: ungültige Unterdatei
+java.io.IOException: no se encuentra el archivo	java.io.IOException: Datei nicht gefunden
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: keine Berechtigung zum Lesen der Datei
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: keine mapsforge-Karte (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: die Datei ist unvollständig (wurde sie vollständig kopiert?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: nicht kompatible Kartenversion: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: nicht kompatible Projektion: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: beschädigte Datei ({})
+java.io.IOException: {}	java.io.IOException: {}

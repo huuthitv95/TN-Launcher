@@ -2638,3 +2638,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Sokak adı: {}
+Calles que cruzan: {}	Kesişen sokaklar: {}
+Vista: {} · teselas en el último cuadro: {}	Görünüm: {} · son karodaki döşemeler: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Harita belleği: {} / {} MB · yeniden istenen: {}
+Cuadros por segundo en movimiento ({}): {}	Hareket halindeki saniye başına kare ({}): {}
+{} · consultas: {} · se ve: {}	{} · sorgu: {} · gösterilen: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	dosya · {} ms · {}
+Photon · error: {}	Photon · hata: {}
+archivo · error: {}	dosya · hata: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} bölüm · {} kavşak · {} ms
+{} · reintentando ({})	{} · yeniden deneniyor ({})
+{} · abierto en el intento {}	{} · {} denemesinde açıldı
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Bağlantı varsa internet haritasını kullan: evet (şimdi internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Bağlantı varsa internet haritasını kullan: evet (şimdi dosya)
+sin consultar todavía	henüz sorgulanmadı
+nada	yok
+sin vía con nombre a menos de 30 m	30 m içinde adsız yol yok
+archivo	dosya
+internet	internet
+cabecera inválida	geçersiz üstbilgi
+versión de mapa no compatible: {}	uyumsuz harita sürümü: {}
+proyección no compatible: {}	uyumsuz projeksiyon: {}
+mapa sin datos	verisiz harita
+subarchivo inválido	geçersiz alt dosya
+archivo dañado ({})	bozuk dosya ({})
+fin de archivo inesperado	beklenmeyen dosya sonu
+error {}	hata {}
+[{}] {}	[{}] {}
+[archivo] {}	[dosya] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: beklenmeyen dosya sonu
+java.io.IOException: cabecera inválida	java.io.IOException: geçersiz üstbilgi
+java.io.IOException: mapa sin datos	java.io.IOException: verisiz harita
+java.io.IOException: subarchivo inválido	java.io.IOException: geçersiz alt dosya
+java.io.IOException: no se encuentra el archivo	java.io.IOException: dosya bulunamadı
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: dosyayı okuma izni yok
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: mapsforge haritası değil (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: dosya eksik (tamamı kopyalandı mı?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: uyumsuz harita sürümü: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: uyumsuz projeksiyon: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: bozuk dosya ({})
+java.io.IOException: {}	java.io.IOException: {}

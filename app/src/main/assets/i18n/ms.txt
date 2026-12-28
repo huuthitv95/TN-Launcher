@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Nama jalan: {}
+Calles que cruzan: {}	Jalan bersilang: {}
+Vista: {} · teselas en el último cuadro: {}	Paparan: {} · jubin dalam bingkai terakhir: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Memori peta: {} daripada {} MB · diminta semula: {}
+Cuadros por segundo en movimiento ({}): {}	Bingkai sesaat semasa bergerak ({}): {}
+{} · consultas: {} · se ve: {}	{} · pertanyaan: {} · dipaparkan: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	fail · {} ms · {}
+Photon · error: {}	Photon · ralat: {}
+archivo · error: {}	fail · ralat: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} segmen · {} persilangan · {} ms
+{} · reintentando ({})	{} · mencuba semula ({})
+{} · abierto en el intento {}	{} · dibuka pada percubaan {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Guna peta internet jika bersambung: ya (internet sekarang)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Guna peta internet jika bersambung: ya (fail sekarang)
+sin consultar todavía	belum ditanya
+nada	tiada
+sin vía con nombre a menos de 30 m	tiada jalan bernama dalam 30 m
+archivo	fail
+internet	internet
+cabecera inválida	pengepala tidak sah
+versión de mapa no compatible: {}	versi peta tidak serasi: {}
+proyección no compatible: {}	unjuran tidak serasi: {}
+mapa sin datos	peta tiada data
+subarchivo inválido	subfail tidak sah
+archivo dañado ({})	fail rosak ({})
+fin de archivo inesperado	hujung fail tidak dijangka
+error {}	ralat {}
+[{}] {}	[{}] {}
+[archivo] {}	[fail] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: hujung fail tidak dijangka
+java.io.IOException: cabecera inválida	java.io.IOException: pengepala tidak sah
+java.io.IOException: mapa sin datos	java.io.IOException: peta tiada data
+java.io.IOException: subarchivo inválido	java.io.IOException: subfail tidak sah
+java.io.IOException: no se encuentra el archivo	java.io.IOException: fail tidak ditemui
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: tiada kebenaran untuk membaca fail
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: bukan peta mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: fail tidak lengkap (adakah ia disalin sepenuhnya?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: versi peta tidak serasi: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: unjuran tidak serasi: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: fail rosak ({})
+java.io.IOException: {}	java.io.IOException: {}

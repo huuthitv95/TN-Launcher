@@ -2596,3 +2596,46 @@ Estrechamiento del arcén	Thu hẹp lề đường
 Puente estrecho	Cầu hẹp
 Paso de peatones elevado	Vạch người đi bộ nâng cao
 Paso de peatones en vía rápida	Vạch người đi bộ trên đường cao tốc
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Tên đường: {}
+Calles que cruzan: {}	Đường cắt ngang: {}
+Vista: {} · teselas en el último cuadro: {}	Chế độ xem: {} · ô bản đồ trong khung cuối: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Bộ nhớ bản đồ: {} trên {} MB · tải lại: {}
+Cuadros por segundo en movimiento ({}): {}	Khung hình/giây khi di chuyển ({}): {}
+{} · consultas: {} · se ve: {}	{} · lượt truy vấn: {} · đang hiện: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	tệp · {} ms · {}
+Photon · error: {}	Photon · lỗi: {}
+archivo · error: {}	tệp · lỗi: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} đoạn đường · {} ngã giao · {} ms
+{} · reintentando ({})	{} · đang thử lại ({})
+{} · abierto en el intento {}	{} · đã mở ở lần thử {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Dùng bản đồ internet nếu có kết nối: có (đang dùng internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Dùng bản đồ internet nếu có kết nối: có (đang dùng tệp)
+sin consultar todavía	chưa truy vấn
+nada	không có
+sin vía con nombre a menos de 30 m	không có đường có tên trong bán kính 30 m
+archivo	tệp
+internet	internet
+cabecera inválida	tiêu đề tệp không hợp lệ
+versión de mapa no compatible: {}	phiên bản bản đồ không tương thích: {}
+proyección no compatible: {}	phép chiếu không tương thích: {}
+mapa sin datos	bản đồ không có dữ liệu
+subarchivo inválido	tệp con không hợp lệ
+archivo dañado ({})	tệp bị hỏng ({})
+fin de archivo inesperado	kết thúc tệp bất ngờ
+error {}	lỗi {}
+[{}] {}	[{}] {}
+[archivo] {}	[tệp] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: kết thúc tệp bất ngờ
+java.io.IOException: cabecera inválida	java.io.IOException: tiêu đề tệp không hợp lệ
+java.io.IOException: mapa sin datos	java.io.IOException: bản đồ không có dữ liệu
+java.io.IOException: subarchivo inválido	java.io.IOException: tệp con không hợp lệ
+java.io.IOException: no se encuentra el archivo	java.io.IOException: không tìm thấy tệp
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: không có quyền đọc tệp
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: không phải bản đồ mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: tệp không đầy đủ (đã sao chép toàn bộ chưa?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: phiên bản bản đồ không tương thích: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: phép chiếu không tương thích: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: tệp bị hỏng ({})
+java.io.IOException: {}	java.io.IOException: {}

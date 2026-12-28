@@ -2637,3 +2637,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Название улицы: {}
+Calles que cruzan: {}	Пересекаемые улицы: {}
+Vista: {} · teselas en el último cuadro: {}	Вид: {} · плитки в последнем кадре: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Память карты: {} из {} МБ · запрошено повторно: {}
+Cuadros por segundo en movimiento ({}): {}	Кадров в секунду при движении ({}): {}
+{} · consultas: {} · se ve: {}	{} · запросов: {} · показано: {}
+Photon · {} ms · {}	Photon · {} мс · {}
+archivo · {} ms · {}	файл · {} мс · {}
+Photon · error: {}	Photon · ошибка: {}
+archivo · error: {}	файл · ошибка: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} участков · {} пересечений · {} мс
+{} · reintentando ({})	{} · повторная попытка ({})
+{} · abierto en el intento {}	{} · открыто с попытки {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Использовать интернет-карту при подключении: да (сейчас интернет)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Использовать интернет-карту при подключении: да (сейчас файл)
+sin consultar todavía	ещё не запрошено
+nada	ничего
+sin vía con nombre a menos de 30 m	нет названной дороги в пределах 30 м
+archivo	файл
+internet	интернет
+cabecera inválida	недопустимый заголовок
+versión de mapa no compatible: {}	несовместимая версия карты: {}
+proyección no compatible: {}	несовместимая проекция: {}
+mapa sin datos	карта без данных
+subarchivo inválido	недопустимый подраздел
+archivo dañado ({})	повреждённый файл ({})
+fin de archivo inesperado	неожиданный конец файла
+error {}	ошибка {}
+[{}] {}	[{}] {}
+[archivo] {}	[файл] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: неожиданный конец файла
+java.io.IOException: cabecera inválida	java.io.IOException: недопустимый заголовок
+java.io.IOException: mapa sin datos	java.io.IOException: карта без данных
+java.io.IOException: subarchivo inválido	java.io.IOException: недопустимый подраздел
+java.io.IOException: no se encuentra el archivo	java.io.IOException: файл не найден
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: нет разрешения на чтение файла
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: это не карта mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: файл неполный (был ли он скопирован полностью?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: несовместимая версия карты: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: несовместимая проекция: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: повреждённый файл ({})
+java.io.IOException: {}	java.io.IOException: {}

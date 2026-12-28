@@ -329,8 +329,8 @@ No se pudo comprobar	Nie udało się sprawdzić
 Esta pantalla no logró conectarse con GitHub ({}). Puedes revisar las versiones desde tu celular:	Ten ekran nie nawiązał połączenia z GitHubem ({}). Możesz sprawdzić wersje na swoim telefonie:
 Tienes la última versión ({})	Masz najnowszą wersję ({})
 Fuentes consultadas:\n{}	Sprawdzone źródła:\n{}
-cifrado no compatible	incompatible encryption
-sin internet	no internet
+cifrado no compatible	niezgodne szyfrowanie
+sin internet	brak internetu
 sin internet / DNS	Brak internetu / DNS
 tiempo agotado	Przekroczono limit czasu
 error de red	Błąd sieci
@@ -2615,3 +2615,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Nazwa ulicy: {}
+Calles que cruzan: {}	Przecznice: {}
+Vista: {} · teselas en el último cuadro: {}	Widok: {} · kafelki w ostatniej klatce: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Pamięć mapy: {} z {} MB · ponownie żądane: {}
+Cuadros por segundo en movimiento ({}): {}	Klatki na sekundę podczas ruchu ({}): {}
+{} · consultas: {} · se ve: {}	{} · zapytania: {} · wyświetlane: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	plik · {} ms · {}
+Photon · error: {}	Photon · błąd: {}
+archivo · error: {}	plik · błąd: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} odcinków · {} skrzyżowań · {} ms
+{} · reintentando ({})	{} · ponawianie ({})
+{} · abierto en el intento {}	{} · otwarto przy próbie {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Używaj mapy z internetu, gdy jest połączenie: tak (teraz internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Używaj mapy z internetu, gdy jest połączenie: tak (teraz plik)
+sin consultar todavía	nie odpytano jeszcze
+nada	nic
+sin vía con nombre a menos de 30 m	brak nazwanej drogi w promieniu 30 m
+archivo	plik
+internet	internet
+cabecera inválida	nieprawidłowy nagłówek
+versión de mapa no compatible: {}	niezgodna wersja mapy: {}
+proyección no compatible: {}	niezgodne odwzorowanie: {}
+mapa sin datos	mapa bez danych
+subarchivo inválido	nieprawidłowy podplik
+archivo dañado ({})	uszkodzony plik ({})
+fin de archivo inesperado	nieoczekiwany koniec pliku
+error {}	błąd {}
+[{}] {}	[{}] {}
+[archivo] {}	[plik] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: nieoczekiwany koniec pliku
+java.io.IOException: cabecera inválida	java.io.IOException: nieprawidłowy nagłówek
+java.io.IOException: mapa sin datos	java.io.IOException: mapa bez danych
+java.io.IOException: subarchivo inválido	java.io.IOException: nieprawidłowy podplik
+java.io.IOException: no se encuentra el archivo	java.io.IOException: nie znaleziono pliku
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: brak uprawnień do odczytu pliku
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: to nie jest mapa mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: plik jest niekompletny (czy skopiowano go w całości?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: niezgodna wersja mapy: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: niezgodne odwzorowanie: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: uszkodzony plik ({})
+java.io.IOException: {}	java.io.IOException: {}

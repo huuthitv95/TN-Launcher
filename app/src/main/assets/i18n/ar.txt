@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	اسم الشارع: {}
+Calles que cruzan: {}	الشوارع المتقاطعة: {}
+Vista: {} · teselas en el último cuadro: {}	العرض: {} · البلاطات في الإطار الأخير: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	ذاكرة الخريطة: {} من {} م.ب · طُلبت مرة أخرى: {}
+Cuadros por segundo en movimiento ({}): {}	الإطارات في الثانية أثناء الحركة ({}): {}
+{} · consultas: {} · se ve: {}	{} · الاستعلامات: {} · المعروض: {}
+Photon · {} ms · {}	Photon · {} مللي ث · {}
+archivo · {} ms · {}	الملف · {} مللي ث · {}
+Photon · error: {}	Photon · خطأ: {}
+archivo · error: {}	الملف · خطأ: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} مقاطع · {} تقاطعات · {} مللي ث
+{} · reintentando ({})	{} · إعادة المحاولة ({})
+{} · abierto en el intento {}	{} · فُتح في المحاولة {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	استخدام خريطة الإنترنت عند الاتصال: نعم (الإنترنت الآن)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	استخدام خريطة الإنترنت عند الاتصال: نعم (الملف الآن)
+sin consultar todavía	لم يُستعلم بعد
+nada	لا شيء
+sin vía con nombre a menos de 30 m	لا يوجد طريق مسمّى ضمن 30 م
+archivo	الملف
+internet	الإنترنت
+cabecera inválida	رأس غير صالح
+versión de mapa no compatible: {}	إصدار خريطة غير متوافق: {}
+proyección no compatible: {}	إسقاط غير متوافق: {}
+mapa sin datos	خريطة بلا بيانات
+subarchivo inválido	ملف فرعي غير صالح
+archivo dañado ({})	ملف تالف ({})
+fin de archivo inesperado	نهاية ملف غير متوقعة
+error {}	خطأ {}
+[{}] {}	[{}] {}
+[archivo] {}	[الملف] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: نهاية ملف غير متوقعة
+java.io.IOException: cabecera inválida	java.io.IOException: رأس غير صالح
+java.io.IOException: mapa sin datos	java.io.IOException: خريطة بلا بيانات
+java.io.IOException: subarchivo inválido	java.io.IOException: ملف فرعي غير صالح
+java.io.IOException: no se encuentra el archivo	java.io.IOException: الملف غير موجود
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: لا يوجد إذن لقراءة الملف
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: ليس خريطة mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: الملف غير مكتمل (هل نُسخ بالكامل؟)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: إصدار خريطة غير متوافق: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: إسقاط غير متوافق: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: ملف تالف ({})
+java.io.IOException: {}	java.io.IOException: {}

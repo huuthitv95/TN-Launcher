@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Nome della strada: {}
+Calles que cruzan: {}	Strade trasversali: {}
+Vista: {} · teselas en el último cuadro: {}	Vista: {} · tessere nell’ultimo fotogramma: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Memoria della mappa: {} di {} MB · richieste di nuovo: {}
+Cuadros por segundo en movimiento ({}): {}	Fotogrammi al secondo in movimento ({}): {}
+{} · consultas: {} · se ve: {}	{} · query: {} · visualizzato: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	file · {} ms · {}
+Photon · error: {}	Photon · errore: {}
+archivo · error: {}	file · errore: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} tratti · {} incroci · {} ms
+{} · reintentando ({})	{} · nuovo tentativo ({})
+{} · abierto en el intento {}	{} · aperto al tentativo {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Usa la mappa internet se connesso: sì (ora internet)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Usa la mappa internet se connesso: sì (ora il file)
+sin consultar todavía	non ancora interrogato
+nada	niente
+sin vía con nombre a menos de 30 m	nessuna strada con nome entro 30 m
+archivo	file
+internet	internet
+cabecera inválida	intestazione non valida
+versión de mapa no compatible: {}	versione della mappa non compatibile: {}
+proyección no compatible: {}	proiezione non compatibile: {}
+mapa sin datos	mappa senza dati
+subarchivo inválido	sottofile non valido
+archivo dañado ({})	file danneggiato ({})
+fin de archivo inesperado	fine del file imprevista
+error {}	errore {}
+[{}] {}	[{}] {}
+[archivo] {}	[file] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: fine del file imprevista
+java.io.IOException: cabecera inválida	java.io.IOException: intestazione non valida
+java.io.IOException: mapa sin datos	java.io.IOException: mappa senza dati
+java.io.IOException: subarchivo inválido	java.io.IOException: sottofile non valido
+java.io.IOException: no se encuentra el archivo	java.io.IOException: file non trovato
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: nessun permesso di lettura del file
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: non è una mappa mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: il file è incompleto (è stato copiato completamente?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: versione della mappa non compatibile: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: proiezione non compatibile: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: file danneggiato ({})
+java.io.IOException: {}	java.io.IOException: {}

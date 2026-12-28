@@ -2639,3 +2639,46 @@ Estrechamiento del arcén	Shoulder narrows
 Puente estrecho	Narrow bridge
 Paso de peatones elevado	Raised crosswalk
 Paso de peatones en vía rápida	High-speed pedestrian crossing
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Street name: {}
+Calles que cruzan: {}	Cross streets: {}
+Vista: {} · teselas en el último cuadro: {}	View: {} · tiles in the last frame: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Map memory: {} of {} MB · requested again: {}
+Cuadros por segundo en movimiento ({}): {}	Moving frames per second ({}): {}
+{} · consultas: {} · se ve: {}	{} · queries: {} · shown: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	file · {} ms · {}
+Photon · error: {}	Photon · error: {}
+archivo · error: {}	file · error: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} segments · {} crossings · {} ms
+{} · reintentando ({})	{} · retrying ({})
+{} · abierto en el intento {}	{} · opened on attempt {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Use the internet map when connected: yes (internet now)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Use the internet map when connected: yes (file now)
+sin consultar todavía	not queried yet
+nada	nothing
+sin vía con nombre a menos de 30 m	no named road within 30 m
+archivo	file
+internet	internet
+cabecera inválida	invalid header
+versión de mapa no compatible: {}	incompatible map version: {}
+proyección no compatible: {}	incompatible projection: {}
+mapa sin datos	map has no data
+subarchivo inválido	invalid subfile
+archivo dañado ({})	damaged file ({})
+fin de archivo inesperado	unexpected end of file
+error {}	error {}
+[{}] {}	[{}] {}
+[archivo] {}	[file] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: unexpected end of file
+java.io.IOException: cabecera inválida	java.io.IOException: invalid header
+java.io.IOException: mapa sin datos	java.io.IOException: map has no data
+java.io.IOException: subarchivo inválido	java.io.IOException: invalid subfile
+java.io.IOException: no se encuentra el archivo	java.io.IOException: file not found
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: no permission to read the file
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: not a mapsforge map (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: the file is incomplete (was it copied completely?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: incompatible map version: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: incompatible projection: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: damaged file ({})
+java.io.IOException: {}	java.io.IOException: {}

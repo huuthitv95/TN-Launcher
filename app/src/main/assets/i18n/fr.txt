@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Nom de la rue : {}
+Calles que cruzan: {}	Rues transversales : {}
+Vista: {} · teselas en el último cuadro: {}	Vue : {} · tuiles dans la dernière image : {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Mémoire de la carte : {} sur {} Mo · redemandées : {}
+Cuadros por segundo en movimiento ({}): {}	Images par seconde en mouvement ({}) : {}
+{} · consultas: {} · se ve: {}	{} · requêtes : {} · affiché : {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	fichier · {} ms · {}
+Photon · error: {}	Photon · erreur : {}
+archivo · error: {}	fichier · erreur : {}
+{} · {} tramos · {} cruces · {} ms	{} · {} tronçons · {} croisements · {} ms
+{} · reintentando ({})	{} · nouvelle tentative ({})
+{} · abierto en el intento {}	{} · ouvert à la tentative {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Utiliser la carte internet si connecté : oui (internet maintenant)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Utiliser la carte internet si connecté : oui (fichier maintenant)
+sin consultar todavía	pas encore interrogé
+nada	rien
+sin vía con nombre a menos de 30 m	aucune rue nommée à moins de 30 m
+archivo	fichier
+internet	internet
+cabecera inválida	en-tête non valide
+versión de mapa no compatible: {}	version de carte non compatible : {}
+proyección no compatible: {}	projection non compatible : {}
+mapa sin datos	carte sans données
+subarchivo inválido	sous-fichier non valide
+archivo dañado ({})	fichier endommagé ({})
+fin de archivo inesperado	fin de fichier inattendue
+error {}	erreur {}
+[{}] {}	[{}] {}
+[archivo] {}	[fichier] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: fin de fichier inattendue
+java.io.IOException: cabecera inválida	java.io.IOException: en-tête non valide
+java.io.IOException: mapa sin datos	java.io.IOException: carte sans données
+java.io.IOException: subarchivo inválido	java.io.IOException: sous-fichier non valide
+java.io.IOException: no se encuentra el archivo	java.io.IOException: fichier introuvable
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: autorisation de lire le fichier absente
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: ce n’est pas une carte mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: le fichier est incomplet (a-t-il été copié en entier ?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: version de carte non compatible : {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: projection non compatible : {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: fichier endommagé ({})
+java.io.IOException: {}	java.io.IOException: {}

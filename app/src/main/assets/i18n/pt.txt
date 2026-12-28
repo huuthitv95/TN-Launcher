@@ -2638,3 +2638,46 @@ Estrechamiento del arcén	Estreitamento do acostamento
 Puente estrecho	Ponte estreita
 Paso de peatones elevado	Faixa de pedestres elevada
 Paso de peatones en vía rápida	Faixa de pedestres em via rápida
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	Nome da rua: {}
+Calles que cruzan: {}	Ruas transversais: {}
+Vista: {} · teselas en el último cuadro: {}	Visualização: {} · blocos no último quadro: {}
+Memoria del mapa: {} de {} MB · repetidas: {}	Memória do mapa: {} de {} MB · solicitados novamente: {}
+Cuadros por segundo en movimiento ({}): {}	Quadros por segundo em movimento ({}): {}
+{} · consultas: {} · se ve: {}	{} · consultas: {} · exibido: {}
+Photon · {} ms · {}	Photon · {} ms · {}
+archivo · {} ms · {}	arquivo · {} ms · {}
+Photon · error: {}	Photon · erro: {}
+archivo · error: {}	arquivo · erro: {}
+{} · {} tramos · {} cruces · {} ms	{} · {} trechos · {} cruzamentos · {} ms
+{} · reintentando ({})	{} · tentando novamente ({})
+{} · abierto en el intento {}	{} · aberto na tentativa {}
+Usar el mapa de internet si hay conexión: sí (ahora internet)	Usar o mapa da internet se houver conexão: sim (internet agora)
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	Usar o mapa da internet se houver conexão: sim (arquivo agora)
+sin consultar todavía	ainda não consultado
+nada	nada
+sin vía con nombre a menos de 30 m	nenhuma via com nome a menos de 30 m
+archivo	arquivo
+internet	internet
+cabecera inválida	cabeçalho inválido
+versión de mapa no compatible: {}	versão do mapa incompatível: {}
+proyección no compatible: {}	projeção incompatível: {}
+mapa sin datos	mapa sem dados
+subarchivo inválido	subarquivo inválido
+archivo dañado ({})	arquivo danificado ({})
+fin de archivo inesperado	fim inesperado do arquivo
+error {}	erro {}
+[{}] {}	[{}] {}
+[archivo] {}	[arquivo] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: fim inesperado do arquivo
+java.io.IOException: cabecera inválida	java.io.IOException: cabeçalho inválido
+java.io.IOException: mapa sin datos	java.io.IOException: mapa sem dados
+java.io.IOException: subarchivo inválido	java.io.IOException: subarquivo inválido
+java.io.IOException: no se encuentra el archivo	java.io.IOException: arquivo não encontrado
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: sem permissão para ler o arquivo
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: não é um mapa mapsforge (.map)
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: o arquivo está incompleto (foi copiado por completo?)
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: versão do mapa incompatível: {}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: projeção incompatível: {}
+java.io.IOException: archivo dañado ({})	java.io.IOException: arquivo danificado ({})
+java.io.IOException: {}	java.io.IOException: {}

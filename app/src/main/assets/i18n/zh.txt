@@ -2636,3 +2636,46 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
+# Diagnóstico del mapa: formas dinámicas
+Nombre de la calle: {}	街道名称：{}
+Calles que cruzan: {}	交叉街道：{}
+Vista: {} · teselas en el último cuadro: {}	视图：{} · 上一帧中的图块：{}
+Memoria del mapa: {} de {} MB · repetidas: {}	地图内存：{} / {} MB · 重新请求：{}
+Cuadros por segundo en movimiento ({}): {}	移动时每秒帧数（{}）：{}
+{} · consultas: {} · se ve: {}	{} · 查询：{} · 显示：{}
+Photon · {} ms · {}	Photon · {} 毫秒 · {}
+archivo · {} ms · {}	文件 · {} 毫秒 · {}
+Photon · error: {}	Photon · 错误：{}
+archivo · error: {}	文件 · 错误：{}
+{} · {} tramos · {} cruces · {} ms	{} · {} 个路段 · {} 个交叉口 · {} 毫秒
+{} · reintentando ({})	{} · 正在重试（{}）
+{} · abierto en el intento {}	{} · 第 {} 次尝试时打开
+Usar el mapa de internet si hay conexión: sí (ahora internet)	有网络时使用在线地图：是（现在使用网络）
+Usar el mapa de internet si hay conexión: sí (ahora el archivo)	有网络时使用在线地图：是（现在使用文件）
+sin consultar todavía	尚未查询
+nada	无
+sin vía con nombre a menos de 30 m	30 米内没有命名道路
+archivo	文件
+internet	网络
+cabecera inválida	标头无效
+versión de mapa no compatible: {}	地图版本不兼容：{}
+proyección no compatible: {}	投影不兼容：{}
+mapa sin datos	地图无数据
+subarchivo inválido	子文件无效
+archivo dañado ({})	文件损坏（{}）
+fin de archivo inesperado	文件意外结束
+error {}	错误 {}
+[{}] {}	[{}] {}
+[archivo] {}	[文件] {}
+java.io.IOException: fin de archivo inesperado	java.io.IOException: 文件意外结束
+java.io.IOException: cabecera inválida	java.io.IOException: 标头无效
+java.io.IOException: mapa sin datos	java.io.IOException: 地图无数据
+java.io.IOException: subarchivo inválido	java.io.IOException: 子文件无效
+java.io.IOException: no se encuentra el archivo	java.io.IOException: 找不到文件
+java.io.IOException: sin permiso para leer el archivo	java.io.IOException: 没有读取文件的权限
+java.io.IOException: no es un mapa de mapsforge (.map)	java.io.IOException: 不是 mapsforge 地图（.map）
+java.io.IOException: el archivo está incompleto (¿se copió entero?)	java.io.IOException: 文件不完整（是否已完整复制？）
+java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: 地图版本不兼容：{}
+java.io.IOException: proyección no compatible: {}	java.io.IOException: 投影不兼容：{}
+java.io.IOException: archivo dañado ({})	java.io.IOException: 文件损坏（{}）
+java.io.IOException: {}	java.io.IOException: {}
