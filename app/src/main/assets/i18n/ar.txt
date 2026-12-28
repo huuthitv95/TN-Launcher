@@ -2681,3 +2681,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: إ�
 java.io.IOException: proyección no compatible: {}	java.io.IOException: إسقاط غير متوافق: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: ملف تالف ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS غير متاح: java.lang.IllegalStateException: لا يوجد TrustManager
+Carátula de internet: apagada	غلاف الألبوم من الإنترنت: معطّلة
+Pantalla FYT (com.syu.bt): no aplica	شاشة FYT (com.syu.bt): لا ينطبق
+Carátula de la fuente: no	غلاف الألبوم من المصدر: لا
+Última búsqueda: sin iniciar	آخر بحث: لم يبدأ
+Conexión segura: {}	الاتصال الآمن: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	تاريخ الشاشة: {} (إذا كان خاطئًا تفشل الشهادات)
+Sin canción con artista: se prueba con una de ejemplo	لا توجد أغنية بفنان: يتم الاختبار بأغنية نموذجية
+Canción: {} — {}	الأغنية: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (البحث عن الأغنية)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (تنزيل الغلاف)
+3. iTunes (buscar la canción)	3. iTunes (البحث عن الأغنية)
+4. iTunes (bajar la portada)	4. iTunes (تنزيل الغلاف)
+5. Deezer (buscar la canción)	5. Deezer (البحث عن الأغنية)
+6. Deezer (bajar la portada)	6. Deezer (تنزيل الغلاف)
+  no se probó (sin álbum de MusicBrainz)	  لم يُختبر (لا يوجد ألبوم من MusicBrainz)
+  no se probó (sin resultado de iTunes)	  لم يُختبر (لا توجد نتيجة من iTunes)
+  no se probó (sin resultado de Deezer)	  لم يُختبر (لا توجد نتيجة من Deezer)
+  {} resultados	  {} نتائج
+  ERROR: {}	  خطأ: {}
+  imagen: {} KB, se ve bien	  الصورة: {} كيلوبايت، تظهر جيدًا
+  imagen: {} KB, NO se pudo leer	  الصورة: {} كيلوبايت، تعذّر قراءتها
+  encontrada	  تم العثور عليها
+  sin resultado	  لا توجد نتيجة
+  → sin cifrar	  → بدون تشفير
+Última búsqueda: —	آخر بحث: —
+  ERROR: Exception: HTTP 503	  خطأ: Exception: HTTP 503
+  no está (404)	  غير موجود (404)
+  demasiadas redirecciones	  عمليات إعادة توجيه كثيرة جدًا

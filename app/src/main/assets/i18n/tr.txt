@@ -2683,3 +2683,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: uyu
 java.io.IOException: proyección no compatible: {}	java.io.IOException: uyumsuz projeksiyon: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: bozuk dosya ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS kullanılamıyor: java.lang.IllegalStateException: TrustManager yok
+Carátula de internet: apagada	İnternet kapak resmi: kapalı
+Pantalla FYT (com.syu.bt): no aplica	FYT ekranı (com.syu.bt): geçerli değil
+Carátula de la fuente: no	Kaynak kapak resmi: hayır
+Última búsqueda: sin iniciar	Son arama: başlatılmadı
+Conexión segura: {}	Güvenli bağlantı: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Ekran tarihi: {} (yanlışsa sertifikalar başarısız olur)
+Sin canción con artista: se prueba con una de ejemplo	Sanatçılı şarkı yok: örnek bir şarkıyla deneniyor
+Canción: {} — {}	Şarkı: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (şarkıyı ara)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (kapak resmini indir)
+3. iTunes (buscar la canción)	3. iTunes (şarkıyı ara)
+4. iTunes (bajar la portada)	4. iTunes (kapak resmini indir)
+5. Deezer (buscar la canción)	5. Deezer (şarkıyı ara)
+6. Deezer (bajar la portada)	6. Deezer (kapak resmini indir)
+  no se probó (sin álbum de MusicBrainz)	  denenmedi (MusicBrainz albümü yok)
+  no se probó (sin resultado de iTunes)	  denenmedi (iTunes sonucu yok)
+  no se probó (sin resultado de Deezer)	  denenmedi (Deezer sonucu yok)
+  {} resultados	  {} sonuç
+  ERROR: {}	  HATA: {}
+  imagen: {} KB, se ve bien	  resim: {} KB, iyi görünüyor
+  imagen: {} KB, NO se pudo leer	  resim: {} KB, okunamadı
+  encontrada	  bulundu
+  sin resultado	  sonuç yok
+  → sin cifrar	  → şifresiz
+Última búsqueda: —	Son arama: —
+  ERROR: Exception: HTTP 503	  HATA: Exception: HTTP 503
+  no está (404)	  yok (404)
+  demasiadas redirecciones	  çok fazla yönlendirme

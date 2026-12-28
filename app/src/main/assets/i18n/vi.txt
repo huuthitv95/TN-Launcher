@@ -2641,3 +2641,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: phi
 java.io.IOException: proyección no compatible: {}	java.io.IOException: phép chiếu không tương thích: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: tệp bị hỏng ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS không khả dụng: java.lang.IllegalStateException: không có TrustManager
+Carátula de internet: apagada	Ảnh bìa từ internet: đã tắt
+Pantalla FYT (com.syu.bt): no aplica	Màn hình FYT (com.syu.bt): không áp dụng
+Carátula de la fuente: no	Ảnh bìa của nguồn: không
+Última búsqueda: sin iniciar	Lần tìm kiếm gần nhất: chưa khởi tạo
+Conexión segura: {}	Kết nối bảo mật: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Ngày trên màn hình: {} (nếu sai, chứng chỉ sẽ lỗi)
+Sin canción con artista: se prueba con una de ejemplo	Không có bài hát có nghệ sĩ: thử bằng bài mẫu
+Canción: {} — {}	Bài hát: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (tìm bài hát)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (tải ảnh bìa)
+3. iTunes (buscar la canción)	3. iTunes (tìm bài hát)
+4. iTunes (bajar la portada)	4. iTunes (tải ảnh bìa)
+5. Deezer (buscar la canción)	5. Deezer (tìm bài hát)
+6. Deezer (bajar la portada)	6. Deezer (tải ảnh bìa)
+  no se probó (sin álbum de MusicBrainz)	  chưa thử (không có album từ MusicBrainz)
+  no se probó (sin resultado de iTunes)	  chưa thử (không có kết quả từ iTunes)
+  no se probó (sin resultado de Deezer)	  chưa thử (không có kết quả từ Deezer)
+  {} resultados	  {} kết quả
+  ERROR: {}	  LỖI: {}
+  imagen: {} KB, se ve bien	  ảnh: {} KB, hiển thị tốt
+  imagen: {} KB, NO se pudo leer	  ảnh: {} KB, không đọc được
+  encontrada	  đã tìm thấy
+  sin resultado	  không có kết quả
+  → sin cifrar	  → không mã hóa
+Última búsqueda: —	Lần tìm kiếm gần nhất: —
+  ERROR: Exception: HTTP 503	  LỖI: Exception: HTTP 503
+  no está (404)	  không có (404)
+  demasiadas redirecciones	  quá nhiều lần chuyển hướng

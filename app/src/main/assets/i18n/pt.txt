@@ -2683,3 +2683,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: ver
 java.io.IOException: proyección no compatible: {}	java.io.IOException: projeção incompatível: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: arquivo danificado ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS indisponível: java.lang.IllegalStateException: sem TrustManager
+Carátula de internet: apagada	Capa da internet: desligada
+Pantalla FYT (com.syu.bt): no aplica	Tela FYT (com.syu.bt): não aplicável
+Carátula de la fuente: no	Capa da fonte: não
+Última búsqueda: sin iniciar	Última busca: não iniciado
+Conexión segura: {}	Conexão segura: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Data da tela: {} (se estiver errada, os certificados falham)
+Sin canción con artista: se prueba con una de ejemplo	Nenhuma música com artista: testando com uma de exemplo
+Canción: {} — {}	Música: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (buscar a música)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (baixar a capa)
+3. iTunes (buscar la canción)	3. iTunes (buscar a música)
+4. iTunes (bajar la portada)	4. iTunes (baixar a capa)
+5. Deezer (buscar la canción)	5. Deezer (buscar a música)
+6. Deezer (bajar la portada)	6. Deezer (baixar a capa)
+  no se probó (sin álbum de MusicBrainz)	  não testado (sem álbum do MusicBrainz)
+  no se probó (sin resultado de iTunes)	  não testado (sem resultado do iTunes)
+  no se probó (sin resultado de Deezer)	  não testado (sem resultado do Deezer)
+  {} resultados	  {} resultados
+  ERROR: {}	  ERRO: {}
+  imagen: {} KB, se ve bien	  imagem: {} KB, está boa
+  imagen: {} KB, NO se pudo leer	  imagem: {} KB, não foi possível ler
+  encontrada	  encontrada
+  sin resultado	  sem resultado
+  → sin cifrar	  → sem criptografia
+Última búsqueda: —	Última busca: —
+  ERROR: Exception: HTTP 503	  ERRO: Exception: HTTP 503
+  no está (404)	  não está (404)
+  demasiadas redirecciones	  muitas redireções

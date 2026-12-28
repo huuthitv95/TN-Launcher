@@ -2684,3 +2684,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: inc
 java.io.IOException: proyección no compatible: {}	java.io.IOException: incompatible projection: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: damaged file ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS not available: java.lang.IllegalStateException: no TrustManager
+Carátula de internet: apagada	Internet album art: off
+Pantalla FYT (com.syu.bt): no aplica	FYT screen (com.syu.bt): not applicable
+Carátula de la fuente: no	Source album art: no
+Última búsqueda: sin iniciar	Last search: not started
+Conexión segura: {}	Secure connection: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Screen date: {} (if wrong, certificates fail)
+Sin canción con artista: se prueba con una de ejemplo	No song with an artist: testing with a sample
+Canción: {} — {}	Song: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (search for the song)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (download the cover)
+3. iTunes (buscar la canción)	3. iTunes (search for the song)
+4. iTunes (bajar la portada)	4. iTunes (download the cover)
+5. Deezer (buscar la canción)	5. Deezer (search for the song)
+6. Deezer (bajar la portada)	6. Deezer (download the cover)
+  no se probó (sin álbum de MusicBrainz)	  not tested (no MusicBrainz album)
+  no se probó (sin resultado de iTunes)	  not tested (no iTunes result)
+  no se probó (sin resultado de Deezer)	  not tested (no Deezer result)
+  {} resultados	  {} results
+  ERROR: {}	  ERROR: {}
+  imagen: {} KB, se ve bien	  image: {} KB, looks good
+  imagen: {} KB, NO se pudo leer	  image: {} KB, could not be read
+  encontrada	  found
+  sin resultado	  no result
+  → sin cifrar	  → unencrypted
+Última búsqueda: —	Last search: —
+  ERROR: Exception: HTTP 503	  ERROR: Exception: HTTP 503
+  no está (404)	  not there (404)
+  demasiadas redirecciones	  too many redirects

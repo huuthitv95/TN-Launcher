@@ -2681,3 +2681,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: ver
 java.io.IOException: proyección no compatible: {}	java.io.IOException: unjuran tidak serasi: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: fail rosak ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS tidak tersedia: java.lang.IllegalStateException: tiada TrustManager
+Carátula de internet: apagada	Kulit album internet: mati
+Pantalla FYT (com.syu.bt): no aplica	Skrin FYT (com.syu.bt): tidak berkenaan
+Carátula de la fuente: no	Kulit album sumber: tiada
+Última búsqueda: sin iniciar	Carian terakhir: belum bermula
+Conexión segura: {}	Sambungan selamat: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Tarikh skrin: {} (jika salah, sijil gagal)
+Sin canción con artista: se prueba con una de ejemplo	Tiada lagu dengan artis: mencuba dengan lagu contoh
+Canción: {} — {}	Lagu: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (cari lagu)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (muat turun kulit album)
+3. iTunes (buscar la canción)	3. iTunes (cari lagu)
+4. iTunes (bajar la portada)	4. iTunes (muat turun kulit album)
+5. Deezer (buscar la canción)	5. Deezer (cari lagu)
+6. Deezer (bajar la portada)	6. Deezer (muat turun kulit album)
+  no se probó (sin álbum de MusicBrainz)	  belum diuji (tiada album MusicBrainz)
+  no se probó (sin resultado de iTunes)	  belum diuji (tiada hasil iTunes)
+  no se probó (sin resultado de Deezer)	  belum diuji (tiada hasil Deezer)
+  {} resultados	  {} hasil
+  ERROR: {}	  RALAT: {}
+  imagen: {} KB, se ve bien	  imej: {} KB, kelihatan baik
+  imagen: {} KB, NO se pudo leer	  imej: {} KB, tidak dapat dibaca
+  encontrada	  dijumpai
+  sin resultado	  tiada hasil
+  → sin cifrar	  → tanpa penyulitan
+Última búsqueda: —	Carian terakhir: —
+  ERROR: Exception: HTTP 503	  RALAT: Exception: HTTP 503
+  no está (404)	  tiada (404)
+  demasiadas redirecciones	  terlalu banyak pengalihan

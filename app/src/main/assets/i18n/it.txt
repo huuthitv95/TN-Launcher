@@ -2681,3 +2681,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: ver
 java.io.IOException: proyección no compatible: {}	java.io.IOException: proiezione non compatibile: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: file danneggiato ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS non disponibile: java.lang.IllegalStateException: nessun TrustManager
+Carátula de internet: apagada	Copertina da internet: spenta
+Pantalla FYT (com.syu.bt): no aplica	Schermo FYT (com.syu.bt): non applicabile
+Carátula de la fuente: no	Copertina della sorgente: no
+Última búsqueda: sin iniciar	Ultima ricerca: non avviato
+Conexión segura: {}	Connessione sicura: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Data dello schermo: {} (se è sbagliata, i certificati falliscono)
+Sin canción con artista: se prueba con una de ejemplo	Nessuna canzone con artista: prova con una di esempio
+Canción: {} — {}	Canzone: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (cerca la canzone)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (scarica la copertina)
+3. iTunes (buscar la canción)	3. iTunes (cerca la canzone)
+4. iTunes (bajar la portada)	4. iTunes (scarica la copertina)
+5. Deezer (buscar la canción)	5. Deezer (cerca la canzone)
+6. Deezer (bajar la portada)	6. Deezer (scarica la copertina)
+  no se probó (sin álbum de MusicBrainz)	  non provato (nessun album da MusicBrainz)
+  no se probó (sin resultado de iTunes)	  non provato (nessun risultato da iTunes)
+  no se probó (sin resultado de Deezer)	  non provato (nessun risultato da Deezer)
+  {} resultados	  {} risultati
+  ERROR: {}	  ERRORE: {}
+  imagen: {} KB, se ve bien	  immagine: {} KB, si vede bene
+  imagen: {} KB, NO se pudo leer	  immagine: {} KB, non si è potuta leggere
+  encontrada	  trovata
+  sin resultado	  nessun risultato
+  → sin cifrar	  → senza cifratura
+Última búsqueda: —	Ultima ricerca: —
+  ERROR: Exception: HTTP 503	  ERRORE: Exception: HTTP 503
+  no está (404)	  non c'è (404)
+  demasiadas redirecciones	  troppi reindirizzamenti

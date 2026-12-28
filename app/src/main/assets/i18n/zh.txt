@@ -2681,3 +2681,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: 地
 java.io.IOException: proyección no compatible: {}	java.io.IOException: 投影不兼容：{}
 java.io.IOException: archivo dañado ({})	java.io.IOException: 文件损坏（{}）
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS 不可用：java.lang.IllegalStateException：没有 TrustManager
+Carátula de internet: apagada	网络专辑封面：关
+Pantalla FYT (com.syu.bt): no aplica	FYT 屏幕 (com.syu.bt)：不适用
+Carátula de la fuente: no	来源专辑封面：无
+Última búsqueda: sin iniciar	上次搜索：未开始
+Conexión segura: {}	安全连接：{}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	屏幕日期：{}（若不正确，证书会失败）
+Sin canción con artista: se prueba con una de ejemplo	没有带艺术家的歌曲：用示例歌曲测试
+Canción: {} — {}	歌曲：{} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz（搜索歌曲）
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive（下载封面）
+3. iTunes (buscar la canción)	3. iTunes（搜索歌曲）
+4. iTunes (bajar la portada)	4. iTunes（下载封面）
+5. Deezer (buscar la canción)	5. Deezer（搜索歌曲）
+6. Deezer (bajar la portada)	6. Deezer（下载封面）
+  no se probó (sin álbum de MusicBrainz)	  未测试（没有 MusicBrainz 专辑）
+  no se probó (sin resultado de iTunes)	  未测试（没有 iTunes 结果）
+  no se probó (sin resultado de Deezer)	  未测试（没有 Deezer 结果）
+  {} resultados	  {} 个结果
+  ERROR: {}	  错误：{}
+  imagen: {} KB, se ve bien	  图片：{} KB，显示正常
+  imagen: {} KB, NO se pudo leer	  图片：{} KB，无法读取
+  encontrada	  已找到
+  sin resultado	  无结果
+  → sin cifrar	  → 未加密
+Última búsqueda: —	上次搜索：—
+  ERROR: Exception: HTTP 503	  错误：Exception: HTTP 503
+  no está (404)	  不存在（404）
+  demasiadas redirecciones	  重定向次数过多

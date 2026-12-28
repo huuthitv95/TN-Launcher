@@ -2666,3 +2666,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: nem
 java.io.IOException: proyección no compatible: {}	java.io.IOException: nem kompatibilis vetület: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: sérült fájl ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS nem érhető el: java.lang.IllegalStateException: nincs TrustManager
+Carátula de internet: apagada	Internetes borító: ki
+Pantalla FYT (com.syu.bt): no aplica	FYT kijelző (com.syu.bt): nem alkalmazható
+Carátula de la fuente: no	Forrás borítója: nincs
+Última búsqueda: sin iniciar	Utolsó keresés: nem indult el
+Conexión segura: {}	Biztonságos kapcsolat: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Kijelző dátuma: {} (ha hibás, a tanúsítványok sikertelenek)
+Sin canción con artista: se prueba con una de ejemplo	Nincs előadós dal: próba egy mintadallal
+Canción: {} — {}	Dal: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (dal keresése)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (borító letöltése)
+3. iTunes (buscar la canción)	3. iTunes (dal keresése)
+4. iTunes (bajar la portada)	4. iTunes (borító letöltése)
+5. Deezer (buscar la canción)	5. Deezer (dal keresése)
+6. Deezer (bajar la portada)	6. Deezer (borító letöltése)
+  no se probó (sin álbum de MusicBrainz)	  nem tesztelt (nincs MusicBrainz-album)
+  no se probó (sin resultado de iTunes)	  nem tesztelt (nincs iTunes-eredmény)
+  no se probó (sin resultado de Deezer)	  nem tesztelt (nincs Deezer-eredmény)
+  {} resultados	  {} találat
+  ERROR: {}	  HIBA: {}
+  imagen: {} KB, se ve bien	  kép: {} KB, jól látható
+  imagen: {} KB, NO se pudo leer	  kép: {} KB, nem olvasható
+  encontrada	  megtalálva
+  sin resultado	  nincs eredmény
+  → sin cifrar	  → titkosítás nélkül
+Última búsqueda: —	Utolsó keresés: —
+  ERROR: Exception: HTTP 503	  HIBA: Exception: HTTP 503
+  no está (404)	  nincs ott (404)
+  demasiadas redirecciones	  túl sok átirányítás

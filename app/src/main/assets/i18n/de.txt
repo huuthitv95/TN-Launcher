@@ -2681,3 +2681,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: nic
 java.io.IOException: proyección no compatible: {}	java.io.IOException: nicht kompatible Projektion: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: beschädigte Datei ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS nicht verfügbar: java.lang.IllegalStateException: kein TrustManager
+Carátula de internet: apagada	Internet-Cover: aus
+Pantalla FYT (com.syu.bt): no aplica	FYT-Bildschirm (com.syu.bt): nicht zutreffend
+Carátula de la fuente: no	Cover der Quelle: nein
+Última búsqueda: sin iniciar	Letzte Suche: nicht gestartet
+Conexión segura: {}	Sichere Verbindung: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Bildschirmdatum: {} (wenn falsch, schlagen Zertifikate fehl)
+Sin canción con artista: se prueba con una de ejemplo	Kein Lied mit Interpret: Test mit einem Beispiel
+Canción: {} — {}	Lied: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (Lied suchen)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (Cover herunterladen)
+3. iTunes (buscar la canción)	3. iTunes (Lied suchen)
+4. iTunes (bajar la portada)	4. iTunes (Cover herunterladen)
+5. Deezer (buscar la canción)	5. Deezer (Lied suchen)
+6. Deezer (bajar la portada)	6. Deezer (Cover herunterladen)
+  no se probó (sin álbum de MusicBrainz)	  nicht getestet (kein MusicBrainz-Album)
+  no se probó (sin resultado de iTunes)	  nicht getestet (kein iTunes-Ergebnis)
+  no se probó (sin resultado de Deezer)	  nicht getestet (kein Deezer-Ergebnis)
+  {} resultados	  {} Ergebnisse
+  ERROR: {}	  FEHLER: {}
+  imagen: {} KB, se ve bien	  Bild: {} KB, gut lesbar
+  imagen: {} KB, NO se pudo leer	  Bild: {} KB, konnte nicht gelesen werden
+  encontrada	  gefunden
+  sin resultado	  kein Ergebnis
+  → sin cifrar	  → unverschlüsselt
+Última búsqueda: —	Letzte Suche: —
+  ERROR: Exception: HTTP 503	  FEHLER: Exception: HTTP 503
+  no está (404)	  nicht vorhanden (404)
+  demasiadas redirecciones	  zu viele Weiterleitungen

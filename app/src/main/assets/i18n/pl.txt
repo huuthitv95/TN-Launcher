@@ -2660,3 +2660,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: nie
 java.io.IOException: proyección no compatible: {}	java.io.IOException: niezgodne odwzorowanie: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: uszkodzony plik ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS niedostępne: java.lang.IllegalStateException: brak TrustManager
+Carátula de internet: apagada	Okładka z internetu: wyłączone
+Pantalla FYT (com.syu.bt): no aplica	Ekran FYT (com.syu.bt): nie dotyczy
+Carátula de la fuente: no	Okładka źródła: nie
+Última búsqueda: sin iniciar	Ostatnie wyszukiwanie: nierozpoczęto
+Conexión segura: {}	Bezpieczne połączenie: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Data ekranu: {} (jeśli jest błędna, certyfikaty zawiodą)
+Sin canción con artista: se prueba con una de ejemplo	Brak utworu z wykonawcą: test na przykładowym utworze
+Canción: {} — {}	Utwór: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (szukanie utworu)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (pobieranie okładki)
+3. iTunes (buscar la canción)	3. iTunes (szukanie utworu)
+4. iTunes (bajar la portada)	4. iTunes (pobieranie okładki)
+5. Deezer (buscar la canción)	5. Deezer (szukanie utworu)
+6. Deezer (bajar la portada)	6. Deezer (pobieranie okładki)
+  no se probó (sin álbum de MusicBrainz)	  nie przetestowano (brak albumu z MusicBrainz)
+  no se probó (sin resultado de iTunes)	  nie przetestowano (brak wyniku z iTunes)
+  no se probó (sin resultado de Deezer)	  nie przetestowano (brak wyniku z Deezer)
+  {} resultados	  {} wyników
+  ERROR: {}	  BŁĄD: {}
+  imagen: {} KB, se ve bien	  obraz: {} KB, wyświetla się dobrze
+  imagen: {} KB, NO se pudo leer	  obraz: {} KB, nie można odczytać
+  encontrada	  znaleziono
+  sin resultado	  brak wyniku
+  → sin cifrar	  → bez szyfrowania
+Última búsqueda: —	Ostatnie wyszukiwanie: —
+  ERROR: Exception: HTTP 503	  BŁĄD: Exception: HTTP 503
+  no está (404)	  brak (404)
+  demasiadas redirecciones	  zbyt wiele przekierowań

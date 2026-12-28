@@ -2682,3 +2682,32 @@ java.io.IOException: versión de mapa no compatible: {}	java.io.IOException: н�
 java.io.IOException: proyección no compatible: {}	java.io.IOException: несовместимая проекция: {}
 java.io.IOException: archivo dañado ({})	java.io.IOException: повреждённый файл ({})
 java.io.IOException: {}	java.io.IOException: {}
+TLS no disponible: java.lang.IllegalStateException: sin TrustManager	TLS недоступен: java.lang.IllegalStateException: нет TrustManager
+Carátula de internet: apagada	Обложка из интернета: выключена
+Pantalla FYT (com.syu.bt): no aplica	Экран FYT (com.syu.bt): не применяется
+Carátula de la fuente: no	Обложка источника: нет
+Última búsqueda: sin iniciar	Последний поиск: не запущено
+Conexión segura: {}	Безопасное соединение: {}
+Fecha de la pantalla: {} (si está mal, los certificados fallan)	Дата на экране: {} (если неверна, сертификаты не сработают)
+Sin canción con artista: se prueba con una de ejemplo	Нет песни с исполнителем: проверка на примере
+Canción: {} — {}	Песня: {} — {}
+1. MusicBrainz (buscar la canción)	1. MusicBrainz (поиск песни)
+2. Cover Art Archive (bajar la portada)	2. Cover Art Archive (загрузка обложки)
+3. iTunes (buscar la canción)	3. iTunes (поиск песни)
+4. iTunes (bajar la portada)	4. iTunes (загрузка обложки)
+5. Deezer (buscar la canción)	5. Deezer (поиск песни)
+6. Deezer (bajar la portada)	6. Deezer (загрузка обложки)
+  no se probó (sin álbum de MusicBrainz)	  не проверено (нет альбома MusicBrainz)
+  no se probó (sin resultado de iTunes)	  не проверено (нет результата iTunes)
+  no se probó (sin resultado de Deezer)	  не проверено (нет результата Deezer)
+  {} resultados	  {} результатов
+  ERROR: {}	  ОШИБКА: {}
+  imagen: {} KB, se ve bien	  изображение: {} КБ, отображается корректно
+  imagen: {} KB, NO se pudo leer	  изображение: {} КБ, не удалось прочитать
+  encontrada	  найдено
+  sin resultado	  нет результата
+  → sin cifrar	  → без шифрования
+Última búsqueda: —	Последний поиск: —
+  ERROR: Exception: HTTP 503	  ОШИБКА: Exception: HTTP 503
+  no está (404)	  отсутствует (404)
+  demasiadas redirecciones	  слишком много перенаправлений
