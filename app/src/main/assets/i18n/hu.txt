@@ -2624,6 +2624,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Utcanév: {}
 Calles que cruzan: {}	Keresztutcák: {}
+Calles que cruzan: internet	Keresztutcák: internet
+Calles que cruzan: archivo	Keresztutcák: fájl
 Vista: {} · teselas en el último cuadro: {}	Nézet: {} · csempék az utolsó képkockán: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Térképmemória: {} / {} MB · újra kért: {}
 Cuadros por segundo en movimiento ({}): {}	Mozgás közbeni képkocka/másodperc ({}): {}

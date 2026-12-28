@@ -2641,6 +2641,8 @@ Paso de peatones en vía rápida	Faixa de pedestres em via rápida
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Nome da rua: {}
 Calles que cruzan: {}	Ruas transversais: {}
+Calles que cruzan: internet	Ruas transversais: internet
+Calles que cruzan: archivo	Ruas transversais: arquivo
 Vista: {} · teselas en el último cuadro: {}	Visualização: {} · blocos no último quadro: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Memória do mapa: {} de {} MB · solicitados novamente: {}
 Cuadros por segundo en movimiento ({}): {}	Quadros por segundo em movimento ({}): {}

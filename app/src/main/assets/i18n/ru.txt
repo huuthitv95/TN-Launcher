@@ -2640,6 +2640,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Название улицы: {}
 Calles que cruzan: {}	Пересекаемые улицы: {}
+Calles que cruzan: internet	Пересекаемые улицы: интернет
+Calles que cruzan: archivo	Пересекаемые улицы: файл
 Vista: {} · teselas en el último cuadro: {}	Вид: {} · плитки в последнем кадре: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Память карты: {} из {} МБ · запрошено повторно: {}
 Cuadros por segundo en movimiento ({}): {}	Кадров в секунду при движении ({}): {}

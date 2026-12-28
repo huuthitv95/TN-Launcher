@@ -2639,6 +2639,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Nama jalan: {}
 Calles que cruzan: {}	Jalan bersilang: {}
+Calles que cruzan: internet	Jalan bersilang: internet
+Calles que cruzan: archivo	Jalan bersilang: fail
 Vista: {} · teselas en el último cuadro: {}	Paparan: {} · jubin dalam bingkai terakhir: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Memori peta: {} daripada {} MB · diminta semula: {}
 Cuadros por segundo en movimiento ({}): {}	Bingkai sesaat semasa bergerak ({}): {}

@@ -2641,6 +2641,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Sokak adı: {}
 Calles que cruzan: {}	Kesişen sokaklar: {}
+Calles que cruzan: internet	Kesişen sokaklar: internet
+Calles que cruzan: archivo	Kesişen sokaklar: dosya
 Vista: {} · teselas en el último cuadro: {}	Görünüm: {} · son karodaki döşemeler: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Harita belleği: {} / {} MB · yeniden istenen: {}
 Cuadros por segundo en movimiento ({}): {}	Hareket halindeki saniye başına kare ({}): {}

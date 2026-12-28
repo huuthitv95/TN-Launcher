@@ -2639,6 +2639,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	街道名称：{}
 Calles que cruzan: {}	交叉街道：{}
+Calles que cruzan: internet	交叉街道：网络
+Calles que cruzan: archivo	交叉街道：文件
 Vista: {} · teselas en el último cuadro: {}	视图：{} · 上一帧中的图块：{}
 Memoria del mapa: {} de {} MB · repetidas: {}	地图内存：{} / {} MB · 重新请求：{}
 Cuadros por segundo en movimiento ({}): {}	移动时每秒帧数（{}）：{}

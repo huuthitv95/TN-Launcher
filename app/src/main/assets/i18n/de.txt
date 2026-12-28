@@ -2639,6 +2639,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Straßenname: {}
 Calles que cruzan: {}	Querstraßen: {}
+Calles que cruzan: internet	Querstraßen: Internet
+Calles que cruzan: archivo	Querstraßen: Datei
 Vista: {} · teselas en el último cuadro: {}	Ansicht: {} · Kacheln im letzten Bild: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Kartenspeicher: {} von {} MB · erneut angefordert: {}
 Cuadros por segundo en movimiento ({}): {}	Bewegte Bilder pro Sekunde ({}): {}

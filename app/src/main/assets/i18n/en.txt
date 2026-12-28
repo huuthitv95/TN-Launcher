@@ -2642,6 +2642,8 @@ Paso de peatones en vía rápida	High-speed pedestrian crossing
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Street name: {}
 Calles que cruzan: {}	Cross streets: {}
+Calles que cruzan: internet	Cross streets: internet
+Calles que cruzan: archivo	Cross streets: file
 Vista: {} · teselas en el último cuadro: {}	View: {} · tiles in the last frame: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Map memory: {} of {} MB · requested again: {}
 Cuadros por segundo en movimiento ({}): {}	Moving frames per second ({}): {}

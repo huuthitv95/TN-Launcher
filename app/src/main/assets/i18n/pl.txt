@@ -2618,6 +2618,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Nazwa ulicy: {}
 Calles que cruzan: {}	Przecznice: {}
+Calles que cruzan: internet	Przecznice: internet
+Calles que cruzan: archivo	Przecznice: plik
 Vista: {} · teselas en el último cuadro: {}	Widok: {} · kafelki w ostatniej klatce: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Pamięć mapy: {} z {} MB · ponownie żądane: {}
 Cuadros por segundo en movimiento ({}): {}	Klatki na sekundę podczas ruchu ({}): {}

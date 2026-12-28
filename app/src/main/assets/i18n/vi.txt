@@ -2599,6 +2599,8 @@ Paso de peatones en vía rápida	Vạch người đi bộ trên đường cao t�
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Tên đường: {}
 Calles que cruzan: {}	Đường cắt ngang: {}
+Calles que cruzan: internet	Đường cắt ngang: internet
+Calles que cruzan: archivo	Đường cắt ngang: tệp
 Vista: {} · teselas en el último cuadro: {}	Chế độ xem: {} · ô bản đồ trong khung cuối: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	Bộ nhớ bản đồ: {} trên {} MB · tải lại: {}
 Cuadros por segundo en movimiento ({}): {}	Khung hình/giây khi di chuyển ({}): {}

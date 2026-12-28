@@ -2639,6 +2639,8 @@ Alerta de vía	Road alert
 # Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	اسم الشارع: {}
 Calles que cruzan: {}	الشوارع المتقاطعة: {}
+Calles que cruzan: internet	الشوارع المتقاطعة: الإنترنت
+Calles que cruzan: archivo	الشوارع المتقاطعة: ملف
 Vista: {} · teselas en el último cuadro: {}	العرض: {} · البلاطات في الإطار الأخير: {}
 Memoria del mapa: {} de {} MB · repetidas: {}	ذاكرة الخريطة: {} من {} م.ب · طُلبت مرة أخرى: {}
 Cuadros por segundo en movimiento ({}): {}	الإطارات في الثانية أثناء الحركة ({}): {}
