@@ -255,7 +255,7 @@ if not re.search(r'Ver datos de Waze Mod|View Waze Mod data|Xem dữ liệu Waze
     fail.append('falta renglón «Ver datos de Waze Mod» en ajustes:6')
 if 'API:' not in st: fail.append('panel-full.xml no muestra el panel de datos de Waze Mod')
 fields=['api=1','timestamp=','navigating=','speed=','speed_limit=','speed_min=','overspeed=','turn=','then_turn=',
-        'turn_distance_m=','roundabout_exit=','lanes=','current_street=','next_street=','eta_clock=','eta_minutes=',
+        'turn_distance_m=','roundabout_exit=','lanes=','street_len=','next_len=','eta_clock_set=','eta_minutes=',
         'remaining_m=','avg_zone=','avg_remaining_m=','avg_recommended_speed=','avg_percent=','alerts=','alerts[0]=']
 # El panel UI muestra texto localizado; la fila estructural TNL-Waze está en logcat
 for f in fields:
