@@ -98,6 +98,8 @@ public class Main extends Activity {
     private final Handler h = new Handler();
     /** Cliente oficial de la Data API de Waze Mod (v14+), conectado solo si el usuario lo activa. */
     private WazeMod wazeMod;
+    /** Valor original de waze_mod_on antes de una inyección de prueba (-1 = sin inyección activa). */
+    private int wazeModHookPrevOn = -1;
     private final WazeMod.Listener wazeGlobal = new WazeMod.Listener() {
         public void onState(int st, String detail) {
             if (st == WazeMod.CONNECTED || st == WazeMod.NEEDS_PERMISSION) paintWazeRoadAlert();
@@ -105,8 +107,11 @@ public class Main extends Activity {
                 toast(I18n.t("Waze Mod pide permiso desde el celular"));
         }
         public void onSnapshot(WazeMod.Snapshot sn) {
+            if (root == null) return;
             paintLimitSign();
             paintWazeRoadAlert();
+            paintWazeSpeedWarn(Float.NaN);
+            paintWazeLanes();
             updateNavHud();
         }
     };
@@ -171,8 +176,9 @@ public class Main extends Activity {
     private Boolean playingState;
     private TextView sourceTv, timePosTv, mapTagTv, cpSubTv;
     private View mapTagBox, navSearchBtn, navHud, navLaneBox, topNavPill;
-    private Nav.ManeuverView navTurnIc, topNavIc;
-    private Nav.LaneStripView navLaneView;
+    private Nav.ManeuverView navTurnIc, topNavIc, topNavThenIc;
+    private Nav.LaneStripView navLaneView, wazeLaneView;
+    private LinearLayout wazeLaneBox;
     private TextView navDistTv, navStepTv, navEtaTv, speedSignTv, camBadgeTv, topNavDistTv;
     private final List<Nav.Place> pendingStops = new ArrayList<Nav.Place>();
     private LiveMapView liveMap;
@@ -844,7 +850,11 @@ public class Main extends Activity {
      * cajon (todas las apps), musica (lista de música preferida), asistente, demo-barra (cambia los botones 3 y 4), idioma:es|en|pt|auto,
      * ultimo-aceite / ultimo-alto / unidad-aceite (recordatorio de aceite), ocultas / ocultar-demo / ocultar-limpiar (apps ocultas),
      * salir-fabrica (abre el launcher de fábrica), desactivar (apaga TN Launcher; solo lo usa salida.yml),
-     * diseno:izq|der|sinauto|conauto|normal|compacta|lateral|plegar|base (diseño del inicio), sim:5 (1280x480).
+     * diseno:izq|der|sinauto|conauto|normal|compacta|lateral|plegar|base (diseño del inicio), sim:5 (1280x480),
+     * wazemod:full|overspeed|speed-min|avg-zone|limit-change|jam|alerts3|lanes|roundabout-then|non-navigating|off
+     * (escenarios deterministas de la Data API de Waze Mod en builds .debug; solo inyección en memoria),
+     * waze-panel (abre el panel «Waze Mod · datos en vivo» con lo inyectado, sin tocar coordenadas) y
+     * ajustes-conexion (abre Ajustes directo en la categoría Conexión).
      */
     private void testHook(Intent i) {
         if (i == null || !getPackageName().endsWith(".debug")) return;
@@ -1634,6 +1644,90 @@ public class Main extends Activity {
                     feedMap(l);
                     updateNavHud();
                 }
+                else if (v.startsWith("wazemod:")) {
+                    String sc = v.substring(8);
+                    boolean known = false;
+                    if (getPackageName().endsWith(".debug")) {
+                        try {
+                            Class<?> hook = Class.forName("com.tnlauncher.WazeModFixture");
+                            java.lang.reflect.Field f = hook.getDeclaredField("TEST_SCENARIOS");
+                            f.setAccessible(true);
+                            String[] scenarios = (String[]) f.get(null);
+                            for (int k = 0; k < scenarios.length; k++)
+                                if (scenarios[k].equals(sc)) known = true;
+                        } catch (Throwable ignored) { }
+                    }
+                    if (!"off".equals(sc) && !known) throw new IllegalArgumentException("escenario desconocido");
+                    if ("off".equals(sc)) {
+                        wazeMod.clearInjected();
+                        if (wazeModHookPrevOn >= 0) {
+                            prefs.edit().putBoolean("waze_mod_on", wazeModHookPrevOn == 1).apply();
+                            wazeModHookPrevOn = -1;
+                        }
+                        wazeMod.setEnabled(prefs.getBoolean("waze_mod_on", false));
+                    } else {
+                        if (wazeModHookPrevOn < 0)
+                            wazeModHookPrevOn = prefs.getBoolean("waze_mod_on", false) ? 1 : 0;
+                        prefs.edit().putBoolean("waze_mod_on", true).apply();
+                        wazeMod.injectFromDebugHook(sc);
+                    }
+                    showSpeed();
+                    paintLimitSign();
+                    paintWazeRoadAlert();
+                    paintWazeSpeedWarn(Float.NaN);
+                    paintWazeLanes();
+                    updateNavHud();
+                    // Prueba determinista: el registro estructural TNL-Waze solo existe en .debug y con opt-in
+                    // explícito. En un build normal no hay fixture, así que la inyección nunca produce datos.
+                    if (!"off".equals(sc) && getPackageName().endsWith(".debug")
+                            && wazeMod.isTestInjected() && prefs.getBoolean("waze_mod_panel_log", false)) {
+                        WazeMod.Snapshot dbg = wazeMod.snapshot();
+                        if (dbg == null) dbg = WazeMod.Snapshot.from(wazeMod.lastInjected());
+                        if (dbg != null) {
+                            StringBuilder st = new StringBuilder("TNL-Waze");
+                            st.append(" api=").append(dbg.api).append(" timestamp=").append(dbg.timestamp)
+                                .append(" navigating=").append(dbg.navigating).append(" speed=").append(dbg.speed)
+                                .append(" speed_limit=").append(dbg.speedLimit).append(" speed_min=").append(dbg.speedMin)
+                                .append(" overspeed=").append(dbg.overspeed).append(" turn=").append(dbg.turn)
+                                .append(" then_turn=").append(dbg.thenTurn).append(" turn_distance_m=").append(dbg.turnDistanceM)
+                                .append(" roundabout_exit=").append(dbg.roundaboutExit)
+                                .append(" lanes=").append(dbg.lanes != null ? dbg.lanes.length : 0)
+                                .append(" current_street=").append(dbg.currentStreet).append(" next_street=").append(dbg.nextStreet)
+                                .append(" eta_clock=").append(dbg.etaClock).append(" eta_minutes=").append(dbg.etaMinutes)
+                                .append(" remaining_m=").append(dbg.remainingM).append(" avg_zone=").append(dbg.avgZone)
+                                .append(" avg_remaining_m=").append(dbg.avgRemainingM)
+                                .append(" avg_recommended_speed=").append(dbg.avgRecommendedSpeed)
+                                .append(" avg_percent=").append(dbg.avgPercent)
+                                .append(" alerts=").append(dbg.alerts != null ? dbg.alerts.length : 0);
+                            if (dbg.alerts != null) for (int i = 0; i < dbg.alerts.length && i < 3; i++) {
+                                Bundle a = dbg.alerts[i];
+                                if (a == null) continue;
+                                st.append(" alerts[").append(i).append("]={type=").append(a.getInt("type", 0))
+                                    .append(",distance_m=").append(a.getInt("distance_m", -1))
+                                    .append(",value=").append(a.getInt("value", 0))
+                                    .append(",jam_severity=").append(a.getInt("jam_severity", 0))
+                                    .append(",jam_delay_min=").append(a.getInt("jam_delay_min", 0)).append('}');
+                            }
+                            android.util.Log.i("TNL-Waze", st.toString());
+                        }
+                    }
+                    Guard.log("PRUEBA wazemod:" + sc);
+                    android.util.Log.i("TNL-WazeMod", "wazemod:" + sc
+                        + " state=" + wazeMod.state() + " snapshot=" + (wazeMod.snapshot() != null));
+                }
+                // 2.56: capturas deterministas del panel de Waze Mod y de Ajustes → Conexión, sin tocar
+                // coordenadas ni depender del orden de los posDelayed. Solo en builds .debug.
+                // La instantánea se guarda ANTES de avisar al estado (igual que con el Binder real), así que
+                // openWazeModPanel ya la pinta en su primer onState aunque no haya llegado ningún onUpdate.
+                else if ("waze-panel".equals(v)) {
+                    if (!prefs.getBoolean("waze_mod_on", false) || wazeMod == null)
+                        Guard.log("PRUEBA waze-panel: sin datos (enciende «Datos de Waze Mod» e inyecta antes)");
+                    else { openWazeModPanel(); Guard.log("PRUEBA waze-panel"); }
+                }
+                else if ("ajustes-conexion".equals(v)) {
+                    showSettings(C_CONN);
+                    Guard.log("PRUEBA ajustes-conexion");
+                }
             } catch (Throwable e) {
                 Guard.log("Prueba «" + v + "» falló: " + e);
             }
@@ -2160,8 +2254,15 @@ public class Main extends Activity {
         topNavIc = new Nav.ManeuverView(this);
         pIcBox.addView(topNavIc, new FrameLayout.LayoutParams(-1, -1));
         pill.addView(pIcBox, new LinearLayout.LayoutParams((int) (22 * s), (int) (22 * s)));
+        FrameLayout pThenBox = new FrameLayout(this);
+        topNavThenIc = new Nav.ManeuverView(this);
+        pThenBox.addView(topNavThenIc, new FrameLayout.LayoutParams(-1, -1));
+        pill.addView(pThenBox, new LinearLayout.LayoutParams((int) (16 * s), (int) (16 * s)));
         topNavDistTv = tv("", 13, TEXT, true);
         topNavDistTv.setPadding((int) (7 * s), 0, 0, 0);
+        topNavDistTv.setSingleLine(true);
+        topNavDistTv.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        topNavDistTv.setMaxWidth(Math.round(240 * s));
         pill.addView(topNavDistTv);
         LinearLayout.LayoutParams plp = new LinearLayout.LayoutParams(-2, -2);
         plp.leftMargin = (int) (12 * s);
@@ -4419,13 +4520,26 @@ public class Main extends Activity {
         if (topNavPill != null) {
             WazeMod.Snapshot ws = wazeMod != null && wazeMod.isEnabled() ? wazeMod.snapshot() : null;
             boolean wazePill = ws != null && ws.navigating && ws.turn != 0;
-            boolean showPill = wazePill || (r != null && (!showMap || !prefs.getBoolean("map_live", true)));
+            boolean wazeStreet = ws != null && ws.navigating;
+            boolean showPill = wazePill || wazeStreet || (r != null && (!showMap || !prefs.getBoolean("map_live", true)));
             topNavPill.setVisibility(showPill ? View.VISIBLE : View.GONE);
             if (showPill) {
-                if (topNavIc != null) topNavIc.setIcon(wazePill ? WazeMod.turnIcon(ws.turn) : (st != null ? st.icon : 0));
+                if (topNavIc != null) topNavIc.setIcon(wazeStreet ? WazeMod.turnIcon(ws.turn) : (st != null ? st.icon : 0));
+                boolean roundabout = ws != null && (ws.turn == 10 || ws.turn == 11 || ws.turn == 12 || ws.turn == 19 || ws.turn == 20);
+                boolean hasThen = ws != null && ws.thenTurn > 0 && roundabout;
+                if (topNavThenIc != null) {
+                    topNavThenIc.setIcon(hasThen ? WazeMod.turnIcon(ws.thenTurn) : 0);
+                    topNavThenIc.setVisibility(hasThen ? View.VISIBLE : View.GONE);
+                    android.view.ViewParent parent = topNavThenIc.getParent();
+                    if (parent instanceof View) ((View) parent).setVisibility(hasThen ? View.VISIBLE : View.GONE);
+                }
                 if (topNavDistTv != null) {
                     String td;
-                    if (wazePill) td = ws.turnDistanceM >= 0 ? Nav.fmtStepDist(ws.turnDistanceM, mph) : "";
+                    if (wazePill) {
+                        if (hasThen && ws.roundaboutExit > 0)
+                            td = I18n.t("Salida {}").replace("{}", String.valueOf(ws.roundaboutExit));
+                        else td = ws.turnDistanceM >= 0 ? Nav.fmtStepDist(ws.turnDistanceM, mph) : "";
+                    } else if (wazeStreet && ws.currentStreet.length() > 0) td = ws.currentStreet;
                     else td = Nav.rerouting ? I18n.t("Recalculando…")
                         : Nav.offlineOffRoute ? Nav.fmtStepDist(Nav.offRouteM, mph)
                         : Nav.fmtStepDist(Nav.distToStepM, mph);
@@ -5568,7 +5682,7 @@ public class Main extends Activity {
         place(board, row, x + 4, 8, w * 0.6f, 34);
         premTopRow = row;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
 
         LinearLayout right = new LinearLayout(this);
         right.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
@@ -6200,7 +6314,7 @@ public class Main extends Activity {
         float W0 = premW(), x = "left".equals(cdDock) ? cdRailW + 12 : 12;
         float xr = "right".equals(cdDock) ? W0 - cdRailW - 12 : W0 - 12, w = xr - x, y = 8;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         greetTv = tv("", 13, MUTED, false);   // no se muestran: la hora y la fecha van en su tarjeta
         // el logo al centro (como la marca de la referencia); en vertical no cabe junto a los botones
         if (!vertical) {
@@ -7877,7 +7991,7 @@ public class Main extends Activity {
         faroGauge = null; faroBar = null; faroWxIc = null; faroMaintBox = null;
         carbMaintBox = null; carbSetOpen = null;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         aaBtnTv = null; aaSubTv = null; cpSubTv = null; premTopRow = null;
         wifiIc = null; btIc = null;
         oilValTv = null; oilBar = null; oilBarBg = null; oilLblTv = null; oilIc = null; chipTv = null;
@@ -8908,7 +9022,7 @@ public class Main extends Activity {
         ckGauge = null; ckLogo = null; ckRing = null; ckHoleMask = null; ckTap = null; ckDot = null; ckMapUi = null;
         ckMaintBox = null; ckWxIc = null; ckWxTv = null; ckCityTv = null;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         aaBtnTv = null; aaSubTv = null; cpSubTv = null;
         wifiIc = null; btIc = null; premTopRow = null;
         greetTv = tv("", 13, MUTED, false);   // no se muestra (el reloj lo actualiza)
@@ -9869,7 +9983,7 @@ public class Main extends Activity {
     private void buildCockpitTop() {
         float W0 = premW(), x = 12, xr = W0 - 12, w = xr - x, y = 8;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         greetTv = tv("", 13, MUTED, false);   // no se muestra (el reloj lo actualiza)
         LinearLayout proj = new LinearLayout(this);
         proj.setGravity(Gravity.LEFT | Gravity.CENTER_VERTICAL);
@@ -10554,7 +10668,7 @@ public class Main extends Activity {
     private void buildArcoTop() {
         float W0 = premW(), x = 18, xr = W0 - 12, w = xr - x, y = 8;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         aaBtnTv = null; aaSubTv = null; cpSubTv = null;
         LinearLayout left = new LinearLayout(this);
         left.setGravity(Gravity.LEFT | Gravity.CENTER_VERTICAL);
@@ -11520,7 +11634,7 @@ public class Main extends Activity {
     private void buildCarbTop() {
         float W0 = premW(), x = 12, w = W0 - 24, y = 8;
         topSpeedTv = null; topOilTv = null; topIconName = null; weatherBox = null;
-        topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topNavPill = null; topNavIc = null; topNavThenIc = null; topNavDistTv = null; wazeLaneBox = null; wazeLaneView = null;
         greetTv = tv("", 13, MUTED, false);   // no se muestra (el reloj lo actualiza)
         LinearLayout left = new LinearLayout(this);
         left.setGravity(Gravity.CENTER_VERTICAL);
@@ -12018,8 +12132,15 @@ public class Main extends Activity {
         topNavIc = new Nav.ManeuverView(this);
         pIcBox.addView(topNavIc, new FrameLayout.LayoutParams(-1, -1));
         pill.addView(pIcBox, new LinearLayout.LayoutParams((int) (22 * s), (int) (22 * s)));
+        FrameLayout pThenBox = new FrameLayout(this);
+        topNavThenIc = new Nav.ManeuverView(this);
+        pThenBox.addView(topNavThenIc, new FrameLayout.LayoutParams(-1, -1));
+        pill.addView(pThenBox, new LinearLayout.LayoutParams((int) (16 * s), (int) (16 * s)));
         topNavDistTv = tv("", 13, TEXT, true);
         topNavDistTv.setPadding((int) (7 * s), 0, 0, 0);
+        topNavDistTv.setSingleLine(true);
+        topNavDistTv.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        topNavDistTv.setMaxWidth(Math.round(240 * s));
         pill.addView(topNavDistTv);
         LinearLayout.LayoutParams plp = new LinearLayout.LayoutParams(-2, -2);
         plp.leftMargin = (int) (12 * s);
@@ -14430,9 +14551,129 @@ public class Main extends Activity {
     // señal redonda del mapa (Faro y Sport Cockpit: en su velocímetro) y se pone roja al pasarte; el sonido es opcional:
     // un pitido al pasarte, o además uno repetido cada 5 s desde el margen elegido. Las alertas de vía (radares, pasos a
     // nivel, reductores, peajes, túneles) salen en un aviso arriba al centro, debajo del de la alerta de velocidad.
-    private TextView roadAlertTv, wazeAlertTv;
+    private TextView roadAlertTv, wazeAlertTv, wazeSpeedWarnTv;
     private boolean limitOver;
     private long limitBeepAt;
+
+    /** Convierte un valor km/h de la Data API a la unidad mostrada (mph redondeado a 5 como limitShown). */
+    private int fmtWazeSpeed(int kmh) {
+        if (kmh <= 0) return 0;
+        return useMph() ? Math.max(5, (int) (Math.round((kmh / 1.60934) / 5.0) * 5)) : kmh;
+    }
+
+    /**
+     * Aviso de velocidad propio de Waze Mod (overspeed / speed_min / avg_*), con vista,
+     * ajuste y estado propios: NUNCA comparte speedWarn(), speed_warn_kmh ni su histéresis/beep.
+     * v = velocidad ya mostrada en la unidad actual; NaN = tomar ws.speed convertida.
+     */
+    private void paintWazeSpeedWarn(float v) {
+        WazeMod.Snapshot ws = wazeMod != null && wazeMod.isEnabled() ? wazeMod.snapshot() : null;
+        boolean fresh = ws != null && (ws.timestamp <= 0 || SystemClock.elapsedRealtime() - ws.timestamp <= 60000);
+        String txt = null;
+        boolean danger = false;
+        if (fresh && root != null && prefs.getBoolean("waze_mod_speed_warn", false)) {
+            float shown = Float.isNaN(v) ? fmtWazeSpeed(ws.speed) : v;
+            int lim = 0;
+            boolean zone = false;
+            if (ws.avgZone && ws.avgRecommendedSpeed > 0 && ws.avgRemainingM > 0) {
+                lim = fmtWazeSpeed(ws.avgRecommendedSpeed);
+                zone = true;
+            } else if (ws.speedLimit > 0) {
+                lim = fmtWazeSpeed(ws.speedLimit);
+            }
+            boolean over = ws.overspeed || (lim > 0 && shown > lim + 1);
+            int min = ws.speedMin > 0 ? fmtWazeSpeed(ws.speedMin) : 0;
+            int margin = useMph() ? 2 : 3;
+            boolean tooSlow = ws.navigating && min > 0 && shown < min - margin;
+            if (over) {
+                danger = true;
+                String unit = useMph() ? " mph" : " km/h";
+                txt = I18n.t(zone ? "Zona media · {}" : "Exceso de velocidad · {}")
+                    .replace("{}", lim > 0 ? lim + unit : I18n.t("Exceso de velocidad"));
+                if (lim <= 0) txt = I18n.t("Exceso de velocidad");
+            } else if (tooSlow) {
+                txt = I18n.t("Límite inferior: {}").replace("{}", min + (useMph() ? " mph" : " km/h"));
+            }
+        }
+        // Exclusión mutua con la alerta roja propia de TN Launcher (prioridad a esta última).
+        if (txt == null || root == null
+                || (speedWarnTv != null && speedWarnTv.getVisibility() == View.VISIBLE && speedWarnTv.getParent() == root)) {
+            if (wazeSpeedWarnTv != null) wazeSpeedWarnTv.setVisibility(View.GONE);
+            layoutWazeOverlays();
+            return;
+        }
+        if (wazeSpeedWarnTv == null || wazeSpeedWarnTv.getParent() != root) {
+            if (wazeSpeedWarnTv != null && wazeSpeedWarnTv.getParent() instanceof ViewGroup)
+                ((ViewGroup) wazeSpeedWarnTv.getParent()).removeView(wazeSpeedWarnTv);
+            wazeSpeedWarnTv = tv("", 22, Color.WHITE, true);
+            wazeSpeedWarnTv.setGravity(Gravity.CENTER);
+            wazeSpeedWarnTv.setPadding(Math.round(20 * s), Math.round(9 * s), Math.round(20 * s), Math.round(9 * s));
+            GradientDrawable bg = round(danger ? 0xF0D9722B : 0xF0276FA3, 24);
+            bg.setStroke(Math.max(2, Math.round(2 * s)), Color.WHITE);
+            wazeSpeedWarnTv.setBackground(bg);
+            root.addView(wazeSpeedWarnTv, new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
+        }
+        GradientDrawable bg = (GradientDrawable) wazeSpeedWarnTv.getBackground();
+        if (bg != null) bg.setColor(danger ? 0xF0D9722B : 0xF0276FA3);
+        wazeSpeedWarnTv.setMaxWidth(Math.round(880 * s));
+        wazeSpeedWarnTv.setText(txt);
+        wazeSpeedWarnTv.setVisibility(View.VISIBLE);
+        wazeSpeedWarnTv.bringToFront();
+        layoutWazeOverlays();
+    }
+
+    /** Apila sin solapamiento los avisos centrados del mapa y limita su ancho para no invadir el Pill / la señal. */
+    private void layoutWazeOverlays() {
+        if (root == null) return;
+        int top = Math.round(64 * s);
+        TextView[] banners = { speedWarnTv, wazeSpeedWarnTv, wazeAlertTv, roadAlertTv };
+        int maxW = Math.round(880 * s);
+        for (int i = 0; i < banners.length; i++) {
+            TextView v = banners[i];
+            if (v == null || v.getParent() != root || v.getVisibility() != View.VISIBLE) continue;
+            FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) v.getLayoutParams();
+            if (lp == null) continue;
+            if (lp.topMargin != top) { lp.topMargin = top; v.setLayoutParams(lp); }
+            v.setMaxWidth(maxW);
+            int h = v.getHeight();
+            if (h <= 0) {
+                int lines = v.getMaxLines() > 0 ? Math.min(v.getMaxLines(), 3) : 1;
+                h = Math.round((v.getTextSize() * lines + v.getPaddingTop() + v.getPaddingBottom()) * 1.35f);
+            }
+            top += h + Math.round(8 * s);
+        }
+        if (wazeLaneBox != null && wazeLaneBox.getParent() == root && wazeLaneBox.getVisibility() == View.VISIBLE) {
+            FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) wazeLaneBox.getLayoutParams();
+            if (lp != null && lp.topMargin != top) { lp.topMargin = top; wazeLaneBox.setLayoutParams(lp); }
+        }
+    }
+
+    /** Carriles recomendados por Waze Mod (fuente y máscaras propias, nunca Nav.Step.lanes). */
+    private void paintWazeLanes() {
+        WazeMod.Snapshot ws = wazeMod != null && wazeMod.isEnabled() ? wazeMod.snapshot() : null;
+        boolean navLanesVisible = navLaneBox != null && navLaneBox.getParent() == root
+            && navLaneBox.getVisibility() == View.VISIBLE;
+        boolean show = ws != null && ws.navigating && ws.lanes != null && ws.lanes.length > 0
+            && prefs.getBoolean("waze_mod_lanes", false) && !navLanesVisible && root != null;
+        if (!show) {
+            if (wazeLaneBox != null) wazeLaneBox.setVisibility(View.GONE);
+            return;
+        }
+        if (wazeLaneBox == null || wazeLaneBox.getParent() != root) {
+            if (wazeLaneBox != null && wazeLaneBox.getParent() instanceof ViewGroup)
+                ((ViewGroup) wazeLaneBox.getParent()).removeView(wazeLaneBox);
+            wazeLaneBox = new LinearLayout(this);
+            wazeLaneBox.setGravity(Gravity.CENTER);
+            wazeLaneBox.setPadding(Math.round(10 * s), Math.round(6 * s), Math.round(10 * s), Math.round(6 * s));
+            wazeLaneBox.setBackground(round(0xF0202227, 14));
+            wazeLaneView = new Nav.LaneStripView(this);
+            ((LinearLayout) wazeLaneBox).addView(wazeLaneView);
+            root.addView(wazeLaneBox, new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
+        }
+        if (wazeLaneView != null) wazeLaneView.setLanes(WazeMod.laneMasks(ws.lanes));
+        wazeLaneBox.setVisibility(View.VISIBLE);
+        layoutWazeOverlays();
+    }
 
     /** Límite en km/h (0 = no se sabe o apagado). */
     private int roadLimitKmh() {
@@ -14507,10 +14748,9 @@ public class Main extends Activity {
             roadAlertTv.setBackground(bg);
             root.addView(roadAlertTv, new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
         }
-        boolean warn = speedWarnTv != null && speedWarnTv.getVisibility() == View.VISIBLE && speedWarnTv.getParent() == root;
-        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) roadAlertTv.getLayoutParams();
-        int top = Math.round((warn ? 126 : 64) * s);
-        if (lp.topMargin != top) { lp.topMargin = top; roadAlertTv.setLayoutParams(lp); }
+        roadAlertTv.setSingleLine(false);
+        roadAlertTv.setMaxLines(2);
+        roadAlertTv.setMaxWidth(Math.round(880 * s));
         boolean mph = useMph();
         String txt = "⚠ " + I18n.t(RoadInfo.label(a.type));
         if (a.type == RoadInfo.CAM && a.sp > 0)
@@ -14519,18 +14759,21 @@ public class Main extends Activity {
         roadAlertTv.setText(txt);
         roadAlertTv.setVisibility(View.VISIBLE);
         roadAlertTv.bringToFront();
+        layoutWazeOverlays();
     }
 
-    /** Aviso superior con la alerta más cercana publicada por Waze Mod (Data API v14+). */
+    /** Aviso superior con hasta 3 alertas cercanas publicadas por Waze Mod (Data API v14+). */
     private void paintWazeRoadAlert() {
         Bundle[] alerts = null;
         if (wazeMod != null && wazeMod.isEnabled()) {
             WazeMod.Snapshot ws = wazeMod.snapshot();
             if (ws != null) alerts = ws.alerts;
         }
-        Bundle a = alerts != null && alerts.length > 0 ? alerts[0] : null;
-        if (a == null || root == null || !prefs.getBoolean("waze_mod_alerts", true)) {
+        boolean any = false;
+        if (alerts != null) for (int i = 0; i < alerts.length; i++) if (alerts[i] != null) any = true;
+        if (!any || root == null || !prefs.getBoolean("waze_mod_alerts", true)) {
             if (wazeAlertTv != null) wazeAlertTv.setVisibility(View.GONE);
+            layoutWazeOverlays();
             return;
         }
         if (wazeAlertTv == null || wazeAlertTv.getParent() != root) {
@@ -14538,25 +14781,42 @@ public class Main extends Activity {
                 ((ViewGroup) wazeAlertTv.getParent()).removeView(wazeAlertTv);
             wazeAlertTv = tv("", 18, Color.WHITE, true);
             wazeAlertTv.setGravity(Gravity.CENTER);
-            wazeAlertTv.setSingleLine(true);
+            wazeAlertTv.setSingleLine(false);
+            wazeAlertTv.setMaxLines(3);
             wazeAlertTv.setPadding(Math.round(16 * s), Math.round(7 * s), Math.round(16 * s), Math.round(7 * s));
             GradientDrawable bg = round(0xF0202227, 20);
             bg.setStroke(Math.max(2, Math.round(2 * s)), 0xFFF5A623);
             wazeAlertTv.setBackground(bg);
             root.addView(wazeAlertTv, new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
         }
-        String txt = "⚠ " + I18n.t(WazeMod.alertLabel(a.getInt("type", 0)));
-        int dist = a.getInt("distance_m", -1);
-        if (dist >= 0) txt += " · " + Nav.fmtStepDist(dist, useMph());
-        wazeAlertTv.setText(txt);
+        StringBuilder sb = new StringBuilder();
+        boolean severeJam = false;
+        for (int i = 0; i < alerts.length && i < 3; i++) {
+            Bundle a = alerts[i];
+            if (a == null) continue;
+            int type = a.getInt("type", 0);
+            if (i > 0) sb.append('\n');
+            sb.append(I18n.t(WazeMod.alertLabel(type)));
+            int dist = a.getInt("distance_m", -1);
+            if (dist >= 0) sb.append(" · ").append(Nav.fmtStepDist(dist, useMph()));
+            if (type == WazeMod.ALERT_LIMIT_CHANGE && a.containsKey("value"))
+                sb.append(" · ").append(I18n.t("Nuevo límite {}").replace("{}", String.valueOf(fmtWazeSpeed(a.getInt("value", 0))))
+                    + (useMph() ? " mph" : " km/h"));
+            if (type == WazeMod.ALERT_JAM) {
+                int sev = a.getInt("jam_severity", 0);
+                if (sev > 0) sb.append(" · ").append(I18n.t("Intensidad {}/5").replace("{}", String.valueOf(sev)));
+                int delay = a.getInt("jam_delay_min", 0);
+                if (delay > 0) sb.append(" · ").append(I18n.t("Retardo +{} min").replace("{}", String.valueOf(delay)));
+                if (sev >= 4) severeJam = true;
+            }
+        }
+        GradientDrawable bg = (GradientDrawable) wazeAlertTv.getBackground();
+        if (bg != null) bg.setStroke(Math.max(2, Math.round(2 * s)), severeJam ? 0xFFD92B2B : 0xFFF5A623);
+        wazeAlertTv.setMaxWidth(Math.round(880 * s));
+        wazeAlertTv.setText(sb.toString());
         wazeAlertTv.setVisibility(View.VISIBLE);
         wazeAlertTv.bringToFront();
-        // Si también hay una alerta propia, se coloca debajo de esta.
-        if (roadAlertTv != null && roadAlertTv.getVisibility() == View.VISIBLE) {
-            FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) roadAlertTv.getLayoutParams();
-            int top = Math.round((wazeAlertTv.getVisibility() == View.VISIBLE ? 126 : 64) * s);
-            if (lp.topMargin != top) { lp.topMargin = top; roadAlertTv.setLayoutParams(lp); }
-        }
+        layoutWazeOverlays();
     }
 
     private float speedSim = Float.NaN;   // solo el gancho de prueba «vel-alerta» (TN Launcher Prueba)
@@ -14578,6 +14838,8 @@ public class Main extends Activity {
         if (ppanel != null) ppanel.setSpeed(kmh < 2 ? 0 : conv, ok);
         try { speedWarn(ok && kmh >= 2 ? conv : 0); } catch (Throwable ignored) { }
         try { limitCheck(ok && kmh >= 2 ? conv : 0); } catch (Throwable ignored) { }
+        try { paintWazeSpeedWarn(ok && kmh >= 2 ? conv : 0); } catch (Throwable ignored) { }
+        try { paintWazeLanes(); } catch (Throwable ignored) { }
         if (speedTv == null) return;
         float v = conv;
         speedTv.setText(ok ? String.valueOf(Math.round(kmh < 2 ? 0 : v)) : "--");
@@ -15463,21 +15725,26 @@ public class Main extends Activity {
         int pad = (int) (20 * s);
         card.setPadding(pad, pad, pad, pad);
         final TextView title = tv(I18n.t("Waze Mod · datos en vivo"), 20, TEXT, true);
-        final TextView body = tv("", 15, SOFT, false);
-        body.setSingleLine(false);
+        final TextView body = new TextView(this);
+        body.setTextColor(SOFT);
+        body.setTextSize(TypedValue.COMPLEX_UNIT_PX, 15 * s * FONT);
+        body.setIncludeFontPadding(false);
+        body.setSingleLine(false);   // tv() recorta a una línea: el texto del panel es largo
         body.setPadding(0, (int) (14 * s), 0, (int) (14 * s));
         card.addView(title);
         card.addView(body);
-        new TB(this, dlg()).setView(card)
-            .setPositiveButton("Dar permiso", new DialogInterface.OnClickListener() {
-                public void onClick(DialogInterface d, int w) { wazeModDialog(); }
-            })
-            .setNegativeButton("Cerrar", null)
-            .setOnDismissListener(new DialogInterface.OnDismissListener() {
-                public void onDismiss(DialogInterface d) { wazeMod.setListener(wazeGlobal); }
-            }).show();
-        wazeMod.setListener(new WazeMod.Listener() {
+        // Dlg mete solo el setView en un ScrollView si la tarjeta no cabe entera, así que aquí no hace falta otro.
+        // La ventana se crea ahora y se muestra más abajo, cuando el cuerpo ya trae la instantánea: así su primera
+        // medida conoce el alto real del texto.
+        final WazeMod.Listener[] holder = new WazeMod.Listener[1];
+        final android.app.AlertDialog[] panelDlg = new android.app.AlertDialog[1];
+        // El primer relleno del cuerpo es directo con la instantánea que ya hay: si se dejara solo al rebote
+        // de setListener, un idioma puesto a mitad de camino (rebuild recrea el diálogo y anula este oyente)
+        // dejaría el panel en blanco para siempre.
+        final WazeMod.Listener wl = new WazeMod.Listener() {
             public void onState(int st, String detail) {
+                if (holder[0] != this) return;   // una ventana vieja ya no manda: no toca el cuerpo nuevo
+                if (body.getText().length() > 0) return;   // onSnapshot ya pintó más detalle: no lo pisa
                 body.setText(I18n.t("Estado") + ": " + I18n.t(WazeMod.stateText(st))
                     + (detail != null ? " · " + detail : "")
                     + (wazeMod.hostPackage() != null ? "\n" + wazeMod.hostPackage() : ""));
@@ -15486,29 +15753,131 @@ public class Main extends Activity {
                 updateNavHud();
             }
             public void onSnapshot(WazeMod.Snapshot ws) {
-                if (ws == null) return;
+                if (ws == null || holder[0] != this) return;   // una ventana vieja ya no manda
                 boolean mph = useMph();
+                String unit = mph ? " mph" : " km/h";
                 StringBuilder sb = new StringBuilder();
                 sb.append(I18n.t("Estado")).append(": ").append(I18n.t(WazeMod.stateText(wazeMod.state())));
                 if (wazeMod.hostLabel() != null) sb.append(" · ").append(wazeMod.hostLabel());
-                sb.append('\n').append(I18n.t("Velocidad")).append(": ").append(ws.speed).append(mph ? " mph" : " km/h");
-                if (ws.speedLimit > 0) sb.append(" · ").append(I18n.t("Límite")).append(": ").append(ws.speedLimit).append(mph ? " mph" : " km/h");
+                long ageMs = ws.timestamp > 0 ? SystemClock.elapsedRealtime() - ws.timestamp : -1;
+                String age = ageMs < 0 ? "—" : Math.max(0, ageMs / 1000) + " s";
+                sb.append('\n').append(I18n.t("API: {}").replace("{}", String.valueOf(ws.api)));
+                sb.append(" · ").append(I18n.t("Marca de tiempo: {}").replace("{}", age));
+                sb.append('\n').append(I18n.t("Velocidad")).append(": ").append(ws.speed).append(unit);
+                if (ws.speedLimit > 0) sb.append(" · ").append(I18n.t("Límite")).append(": ").append(ws.speedLimit).append(unit);
+                if (ws.speedMin > 0) sb.append(" · ").append(I18n.t("Mínimo: {}").replace("{}", fmtWazeSpeed(ws.speedMin) + unit));
+                if (ws.overspeed) sb.append(" · ").append(I18n.t("Exceso de velocidad"));
+                if (!ws.currentStreet.isEmpty()) sb.append('\n').append(I18n.t("Calle actual: {}").replace("{}", ws.currentStreet));
                 if (ws.navigating) {
                     if (ws.turn != 0) sb.append('\n').append(I18n.t("Maniobra")).append(": ").append(I18n.t(WazeMod.turnLabel(ws.turn)));
                     if (ws.turnDistanceM >= 0) sb.append(" · ").append(Nav.fmtStepDist(ws.turnDistanceM, mph));
+                    if (ws.thenTurn > 0) sb.append(" · ").append(I18n.t("Después: {}").replace("{}", I18n.t(WazeMod.turnLabel(ws.thenTurn))));
+                    if (ws.roundaboutExit > 0) sb.append('\n').append(I18n.t("Salida de rotonda: {}").replace("{}", String.valueOf(ws.roundaboutExit)));
+                    if (ws.lanes != null && ws.lanes.length > 0) {
+                        int rec = 0;
+                        for (int i = 0; i < ws.lanes.length; i++) {
+                            Bundle l = ws.lanes[i];
+                            if (l != null && l.getInt("recommended", 0) != 0) rec++;
+                        }
+                        sb.append('\n').append(I18n.t("Carriles: {}").replace("{}", ws.lanes.length + " (" + rec + ")"));
+                    }
                     if (!ws.nextStreet.isEmpty()) sb.append('\n').append(I18n.t("Siguiente calle")).append(": ").append(ws.nextStreet);
                     if (ws.etaMinutes >= 0) sb.append('\n').append(I18n.t("Llegada")).append(": ").append(ws.etaMinutes).append(" min");
                     if (!ws.etaClock.isEmpty()) sb.append(" (").append(ws.etaClock).append(')');
                     if (ws.remainingM >= 0) sb.append(" · ").append(Nav.fmtStepDist(ws.remainingM, mph));
                 } else sb.append('\n').append(I18n.t("Sin navegación activa"));
+                if (ws.avgZone) {
+                    sb.append('\n').append(I18n.t("Zona de promedio"));
+                    if (ws.avgRemainingM >= 0) sb.append(" · ").append(I18n.t("Restante: {}").replace("{}", Nav.fmtStepDist(ws.avgRemainingM, mph)));
+                    if (ws.avgRecommendedSpeed > 0) sb.append(" · ").append(I18n.t("Recomendada: {}").replace("{}", fmtWazeSpeed(ws.avgRecommendedSpeed) + unit));
+                    if (ws.avgPercent >= 0) sb.append(" · ").append(I18n.t("Progreso: {}%").replace("{}", String.valueOf(ws.avgPercent)));
+                }
                 if (ws.alerts != null && ws.alerts.length > 0) {
-                    Bundle a = ws.alerts[0];
-                    sb.append('\n').append(I18n.t("Alerta")).append(": ").append(I18n.t(WazeMod.alertLabel(a.getInt("type", 0))));
-                    if (a.getInt("distance_m", -1) >= 0) sb.append(" · ").append(Nav.fmtStepDist(a.getInt("distance_m"), mph));
+                    for (int i = 0; i < ws.alerts.length && i < 3; i++) {
+                        Bundle a = ws.alerts[i];
+                        if (a == null) continue;
+                        int type = a.getInt("type", 0);
+                        sb.append('\n').append(I18n.t("Alerta #{}").replace("{}", String.valueOf(i + 1)))
+                            .append(": ").append(I18n.t(WazeMod.alertLabel(type)));
+                        if (a.getInt("distance_m", -1) >= 0) sb.append(" · ").append(Nav.fmtStepDist(a.getInt("distance_m"), mph));
+                        if (type == WazeMod.ALERT_LIMIT_CHANGE && a.containsKey("value"))
+                            sb.append(" · ").append(I18n.t("Nuevo límite: {}").replace("{}", fmtWazeSpeed(a.getInt("value", 0)) + unit));
+                        if (type == WazeMod.ALERT_JAM) {
+                            int sev = a.getInt("jam_severity", 0);
+                            if (sev > 0) sb.append(" · ").append(I18n.t("Nivel de tráfico: {}").replace("{}", sev + "/5"));
+                            int delay = a.getInt("jam_delay_min", 0);
+                            if (delay > 0) sb.append(" · ").append(I18n.t("Demora: +{} min").replace("{}", String.valueOf(delay)));
+                        }
+                    }
+                    if (ws.alerts.length > 3)
+                        sb.append('\n').append(I18n.t("+{} alertas").replace("{}", String.valueOf(ws.alerts.length - 3)));
                 }
                 body.setText(sb.toString());
+                StringBuilder st = new StringBuilder("TNL-Waze");
+                st.append(" api=").append(ws.api).append(" timestamp=").append(ws.timestamp).append(" age_ms=").append(ageMs);
+                st.append(" navigating=").append(ws.navigating).append(" speed=").append(ws.speed)
+                    .append(" speed_limit=").append(ws.speedLimit).append(" speed_min=").append(ws.speedMin)
+                    .append(" overspeed=").append(ws.overspeed).append(" turn=").append(ws.turn)
+                    .append(" then_turn=").append(ws.thenTurn).append(" turn_distance_m=").append(ws.turnDistanceM)
+                    .append(" roundabout_exit=").append(ws.roundaboutExit)
+                    .append(" lanes=").append(ws.lanes != null ? ws.lanes.length : 0)
+                    .append(" current_street=").append(ws.currentStreet).append(" next_street=").append(ws.nextStreet)
+                    .append(" eta_clock=").append(ws.etaClock).append(" eta_minutes=").append(ws.etaMinutes)
+                    .append(" remaining_m=").append(ws.remainingM).append(" avg_zone=").append(ws.avgZone)
+                    .append(" avg_remaining_m=").append(ws.avgRemainingM)
+                    .append(" avg_recommended_speed=").append(ws.avgRecommendedSpeed)
+                    .append(" avg_percent=").append(ws.avgPercent)
+                    .append(" alerts=").append(ws.alerts != null ? ws.alerts.length : 0);
+                if (ws.alerts != null) for (int i = 0; i < ws.alerts.length && i < 3; i++) {
+                    Bundle a = ws.alerts[i];
+                    if (a == null) continue;
+                    st.append(" alerts[").append(i).append("]={type=").append(a.getInt("type", 0))
+                        .append(",distance_m=").append(a.getInt("distance_m", -1))
+                        .append(",value=").append(a.getInt("value", 0))
+                        .append(",jam_severity=").append(a.getInt("jam_severity", 0))
+                        .append(",jam_delay_min=").append(a.getInt("jam_delay_min", 0)).append('}');
+                }
+                android.util.Log.i("TNL-Waze", st.toString());
+                // fallos.txt puede acabar en TNL-Diag/ (memoria externa) y adjuntarse a un informe:
+                // ahí no van la calle actual, la siguiente ni la llegada, solo contadores sin ruta.
+                if (getPackageName().endsWith(".debug")) {
+                    StringBuilder red = new StringBuilder("TNL-Waze");
+                    red.append(" api=").append(ws.api).append(" navigating=").append(ws.navigating)
+                        .append(" speed=").append(ws.speed).append(" speed_limit=").append(ws.speedLimit)
+                        .append(" overspeed=").append(ws.overspeed)
+                        .append(" lanes=").append(ws.lanes != null ? ws.lanes.length : 0)
+                        .append(" alerts=").append(ws.alerts != null ? ws.alerts.length : 0);
+                    Guard.log(red.toString());
+                }
             }
-        });
+        };
+        holder[0] = wl;
+        panelDlg[0] = new TB(this, dlg()).setView(card)
+            .setPositiveButton("Dar permiso", new DialogInterface.OnClickListener() {
+                public void onClick(DialogInterface d, int w) { wazeModDialog(); }
+            })
+            .setNegativeButton("Cerrar", null)
+            .setOnDismissListener(new DialogInterface.OnDismissListener() {
+                public void onDismiss(DialogInterface d) {
+                    // Se vuelve al oyente global solo si sigue siendo el de esta ventana: si el inicio se
+                    // reconstruyó (idioma), su ventana nueva ya puso el suyo y no se le pisa.
+                    if (wazeMod.listenerForTest() == holder[0]) wazeMod.setListener(wazeGlobal);
+                }
+            }).create();
+        WazeMod.Snapshot first = wazeMod.snapshot();
+        if (first != null) wl.onSnapshot(first);   // relleno inmediato, sin esperar el rebote del oyente
+        wazeMod.setListener(wl);
+        // El cuerpo ya está lleno antes de show(): así la primera medida de la ventana ya conoce su alto real
+        // (con el texto puesto después, un contenido largo quedaba recortado por dentro del ScrollView).
+        panelDlg[0].show();
+        // Solo en la versión de prueba: si un cambio de idioma u otra reconstrucción recrea el inicio y deja
+        // esta ventana huérfana (su oyente ya no manda), se cierra sola en vez de tapar la pantalla.
+        if (getPackageName().endsWith(".debug")) {
+            final android.app.AlertDialog pd = panelDlg[0];
+            h.postDelayed(new Runnable() { public void run() {
+                try { if (holder[0] != null && wazeMod.listenerForTest() != holder[0] && pd.isShowing()) pd.dismiss(); } catch (Throwable ignored) { }
+            }}, 2500);
+        }
     }
 
     private void runDiag() {
@@ -15612,8 +15981,20 @@ public class Main extends Activity {
             "cn.manstep.phonemirrorBox.nomap", "com.suding.speedplay", "com.tlink.carplay", "com.syu.carlink", "com.carlinkit.autokit"};
 
     private void rebuild() {
+        // En .debug, una reconstrucción por idioma/tema no debe borrar la inyección determinista:
+        // sin esto, Ajustes → Conexión y el panel se quedan con la instantánea vacía del reinicio.
+        WazeMod.Snapshot keepSnap = null;
+        Bundle keepInjected = null;
+        if (wazeMod != null && wazeMod.isTestInjected()) {
+            keepSnap = wazeMod.snapshot();
+            keepInjected = wazeMod.lastInjected();
+        }
         builtW = 0;
         if (root.getWidth() > 0) build(root.getWidth(), root.getHeight());
+        if (keepInjected != null && wazeMod != null && wazeMod.isTestInjected()
+                && wazeMod.snapshot() != keepSnap) {
+            wazeMod.injectForTest(keepInjected);
+        }
     }
 
     private void applyAccent() {
@@ -17987,9 +18368,19 @@ public class Main extends Activity {
         }});
         if (wOn) {
             row(wz, "Estado de la conexión", "Con Waze Mod v14+ abierto en el celular y el permiso concedido", I18n.t(wState), null);
-            toggle(wz, "Alertas de Waze Mod", "Muestra arriba la alerta más cercana que publica Waze Mod", prefs.getBoolean("waze_mod_alerts", true), new IntCb() { public void on(int i) {
+            toggle(wz, "Alertas de Waze Mod", "Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)", prefs.getBoolean("waze_mod_alerts", true), new IntCb() { public void on(int i) {
                 prefs.edit().putBoolean("waze_mod_alerts", i == 1).apply();
                 paintWazeRoadAlert();
+                showSettings(C_CONN);
+            }});
+            toggle(wz, "Aviso de velocidad de Waze Mod", "Exceso y mínimo de velocidad y zona media según Waze Mod", prefs.getBoolean("waze_mod_speed_warn", false), new IntCb() { public void on(int i) {
+                prefs.edit().putBoolean("waze_mod_speed_warn", i == 1).apply();
+                paintWazeSpeedWarn(Float.NaN);
+                showSettings(C_CONN);
+            }});
+            toggle(wz, "Carriles de Waze Mod", "Carriles recomendados por Waze Mod, aparte de los de la ruta", prefs.getBoolean("waze_mod_lanes", false), new IntCb() { public void on(int i) {
+                prefs.edit().putBoolean("waze_mod_lanes", i == 1).apply();
+                paintWazeLanes();
                 showSettings(C_CONN);
             }});
             row(wz, "Ver datos de Waze Mod", "Velocidad, maniobra, llegada y alertas en vivo", null,

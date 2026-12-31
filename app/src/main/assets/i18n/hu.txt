@@ -2695,3 +2695,36 @@ Canción: {} — {}	Dal: {} — {}
   ERROR: Exception: HTTP 503	  HIBA: Exception: HTTP 503
   no está (404)	  nincs ott (404)
   demasiadas redirecciones	  túl sok átirányítás
+API: {}	API: {}
+Marca de tiempo: {}	Időbélyeg: {}
+Mínimo: {}	Minimum: {}
+Exceso de velocidad	Túlsebesség
+Exceso de velocidad · {}	Túlsebesség · {}
+Zona media · {}	Átlagsebesség-zóna · {}
+Límite inferior: {}	Alsó sebességhatár: {}
+Nuevo límite {}	Új korlát {}
+Nuevo límite: {}	Új korlát: {}
+Intensidad {}/5	Intenzitás {}/5
+Retardo +{} min	Késés +{} perc
+Salida {}	Kijárat {}
+Zona de promedio	Átlagsebesség-zóna
+Restante: {}	Hátralévő: {}
+Recomendada: {}	Ajánlott: {}
+Progreso: {}%	Folyamat: {}%
+Después: {}	Utána: {}
+Salida de rotonda: {}	Körforgalom-kijárat: {}
+Carriles: {}	Sávok: {}
+Nivel de tráfico: {}	Forgalmi szint: {}
+Demora: +{} min	Késés: +{} perc
+Alerta #{}	Figyelmeztetés #{}
++{} alertas	+{} figyelmeztetés
+Calle actual: {}	Jelenlegi utca: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Felül mutatja a Waze Mod által közzétett legközelebbi figyelmeztetéseket (legfeljebb 3)
+Aviso de velocidad de Waze Mod	Waze Mod sebességfigyelmeztetés
+Exceso y mínimo de velocidad y zona media según Waze Mod	Túlsebesség, alsó határ és átlagsebesség-zóna a Waze Mod szerint
+Carriles de Waze Mod	Waze Mod sávok
+Carriles recomendados por Waze Mod, aparte de los de la ruta	A Waze Mod által ajánlott sávok, az útvonal sávjaitól külön
+ (sin interfaz)	 (nincs felület)
+ (api {})	 (API {})
+ (acceso denegado)	 (hozzáférés megtagadva)
+ (fallo {})	 (hiba {})

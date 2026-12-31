@@ -2710,3 +2710,36 @@ Canción: {} — {}	Lagu: {} — {}
   ERROR: Exception: HTTP 503	  RALAT: Exception: HTTP 503
   no está (404)	  tiada (404)
   demasiadas redirecciones	  terlalu banyak pengalihan
+API: {}	API: {}
+Marca de tiempo: {}	Cap masa: {}
+Mínimo: {}	Minimum: {}
+Exceso de velocidad	Melebihi kelajuan
+Exceso de velocidad · {}	Melebihi kelajuan · {}
+Zona media · {}	Zon kelajuan purata · {}
+Límite inferior: {}	Had laju minimum: {}
+Nuevo límite {}	Had baharu {}
+Nuevo límite: {}	Had baharu: {}
+Intensidad {}/5	Keamatan {}/5
+Retardo +{} min	Lewat +{} min
+Salida {}	Keluar {}
+Zona de promedio	Zon kelajuan purata
+Restante: {}	Baki: {}
+Recomendada: {}	Disyorkan: {}
+Progreso: {}%	Kemajuan: {}%
+Después: {}	Kemudian: {}
+Salida de rotonda: {}	Keluar bulatan: {}
+Carriles: {}	Lorong: {}
+Nivel de tráfico: {}	Tahap trafik: {}
+Demora: +{} min	Lewat: +{} min
+Alerta #{}	Amaran #{}
++{} alertas	+{} amaran
+Calle actual: {}	Jalan semasa: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Papar di atas amaran terdekat yang diterbitkan oleh Waze Mod (sehingga 3)
+Aviso de velocidad de Waze Mod	Amaran kelajuan Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	Melebihi, minimum dan zon kelajuan purata mengikut Waze Mod
+Carriles de Waze Mod	Lorong Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Lorong yang disyorkan oleh Waze Mod, berasingan daripada lorong laluan
+ (sin interfaz)	 (tiada antara muka)
+ (api {})	 (API {})
+ (acceso denegado)	 (akses ditolak)
+ (fallo {})	 (ralat {})

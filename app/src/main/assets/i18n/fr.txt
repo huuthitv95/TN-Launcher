@@ -2710,3 +2710,36 @@ Canción: {} — {}	Chanson : {} — {}
   ERROR: Exception: HTTP 503	  ERREUR : Exception: HTTP 503
   no está (404)	  absent (404)
   demasiadas redirecciones	  trop de redirections
+API: {}	API: {}
+Marca de tiempo: {}	Horodatage : {}
+Mínimo: {}	Minimum : {}
+Exceso de velocidad	Excès de vitesse
+Exceso de velocidad · {}	Excès de vitesse · {}
+Zona media · {}	Zone de vitesse moyenne · {}
+Límite inferior: {}	Vitesse minimale : {}
+Nuevo límite {}	Nouvelle limite {}
+Nuevo límite: {}	Nouvelle limite : {}
+Intensidad {}/5	Intensité {}/5
+Retardo +{} min	Retard +{} min
+Salida {}	Sortie {}
+Zona de promedio	Zone de vitesse moyenne
+Restante: {}	Restant : {}
+Recomendada: {}	Recommandée : {}
+Progreso: {}%	Progression : {}%
+Después: {}	Ensuite : {}
+Salida de rotonda: {}	Sortie du giratoire : {}
+Carriles: {}	Voies : {}
+Nivel de tráfico: {}	Niveau de trafic : {}
+Demora: +{} min	Retard : +{} min
+Alerta #{}	Alerte #{}
++{} alertas	+{} alertes
+Calle actual: {}	Rue actuelle : {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Affiche en haut les alertes les plus proches publiées par Waze Mod (jusqu’à 3)
+Aviso de velocidad de Waze Mod	Alerte de vitesse de Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	Excès, minimum et zone de vitesse moyenne selon Waze Mod
+Carriles de Waze Mod	Voies de Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Voies recommandées par Waze Mod, séparées de celles de l’itinéraire
+ (sin interfaz)	 (aucune interface)
+ (api {})	 (API {})
+ (acceso denegado)	 (accès refusé)
+ (fallo {})	 (erreur {})

@@ -2670,3 +2670,36 @@ Canción: {} — {}	Bài hát: {} — {}
   ERROR: Exception: HTTP 503	  LỖI: Exception: HTTP 503
   no está (404)	  không có (404)
   demasiadas redirecciones	  quá nhiều lần chuyển hướng
+API: {}	API: {}
+Marca de tiempo: {}	Dấu thời gian: {}
+Mínimo: {}	Tối thiểu: {}
+Exceso de velocidad	Vượt tốc độ
+Exceso de velocidad · {}	Vượt tốc độ · {}
+Zona media · {}	Khu vực tốc độ trung bình · {}
+Límite inferior: {}	Giới hạn dưới: {}
+Nuevo límite {}	Giới hạn mới {}
+Nuevo límite: {}	Giới hạn mới: {}
+Intensidad {}/5	Mức độ {}/5
+Retardo +{} min	Chậm trễ +{} phút
+Salida {}	Lối ra {}
+Zona de promedio	Khu vực tốc độ trung bình
+Restante: {}	Còn lại: {}
+Recomendada: {}	Khuyến nghị: {}
+Progreso: {}%	Tiến độ: {}%
+Después: {}	Sau đó: {}
+Salida de rotonda: {}	Lối ra khỏi vòng xoay: {}
+Carriles: {}	Làn xe: {}
+Nivel de tráfico: {}	Mức độ kẹt xe: {}
+Demora: +{} min	Trễ: +{} phút
+Alerta #{}	Cảnh báo #{}
++{} alertas	+{} cảnh báo
+Calle actual: {}	Đường hiện tại: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Hiển thị ở trên cùng các cảnh báo gần nhất do Waze Mod phát (tối đa 3)
+Aviso de velocidad de Waze Mod	Cảnh báo tốc độ của Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	Vượt tốc độ, tốc độ tối thiểu và khu vực tốc độ trung bình theo Waze Mod
+Carriles de Waze Mod	Làn xe của Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Làn xe được Waze Mod khuyến nghị, riêng với làn của tuyến đường
+ (sin interfaz)	 (không có giao diện)
+ (api {})	 (API {})
+ (acceso denegado)	 (truy cập bị từ chối)
+ (fallo {})	 (lỗi {})

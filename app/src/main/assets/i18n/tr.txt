@@ -2712,3 +2712,36 @@ Canción: {} — {}	Şarkı: {} — {}
   ERROR: Exception: HTTP 503	  HATA: Exception: HTTP 503
   no está (404)	  yok (404)
   demasiadas redirecciones	  çok fazla yönlendirme
+API: {}	API: {}
+Marca de tiempo: {}	Zaman damgası: {}
+Mínimo: {}	Minimum: {}
+Exceso de velocidad	Hız sınırı aşımı
+Exceso de velocidad · {}	Hız sınırı aşımı · {}
+Zona media · {}	Ortalama hız bölgesi · {}
+Límite inferior: {}	Minimum hız: {}
+Nuevo límite {}	Yeni sınır {}
+Nuevo límite: {}	Yeni sınır: {}
+Intensidad {}/5	Şiddet {}/5
+Retardo +{} min	Gecikme +{} dk
+Salida {}	Çıkış {}
+Zona de promedio	Ortalama hız bölgesi
+Restante: {}	Kalan: {}
+Recomendada: {}	Önerilen: {}
+Progreso: {}%	İlerleme: {}%
+Después: {}	Sonra: {}
+Salida de rotonda: {}	Dönel kavşak çıkışı: {}
+Carriles: {}	Şeritler: {}
+Nivel de tráfico: {}	Trafik seviyesi: {}
+Demora: +{} min	Gecikme: +{} dk
+Alerta #{}	Uyarı #{}
++{} alertas	+{} uyarı
+Calle actual: {}	Mevcut cadde: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Waze Mod tarafından yayımlanan en yakın uyarıları üstte gösterir (en fazla 3)
+Aviso de velocidad de Waze Mod	Waze Mod hız uyarısı
+Exceso y mínimo de velocidad y zona media según Waze Mod	Waze Mod’a göre hız aşımı, minimum hız ve ortalama hız bölgesi
+Carriles de Waze Mod	Waze Mod şeritleri
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Waze Mod’un önerdiği şeritler, rota şeritlerinden ayrı
+ (sin interfaz)	 (arayüz yok)
+ (api {})	 (API {})
+ (acceso denegado)	 (erişim reddedildi)
+ (fallo {})	 (hata {})

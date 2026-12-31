@@ -2689,3 +2689,36 @@ Canción: {} — {}	Utwór: {} — {}
   ERROR: Exception: HTTP 503	  BŁĄD: Exception: HTTP 503
   no está (404)	  brak (404)
   demasiadas redirecciones	  zbyt wiele przekierowań
+API: {}	API: {}
+Marca de tiempo: {}	Znacznik czasu: {}
+Mínimo: {}	Minimum: {}
+Exceso de velocidad	Przekroczenie prędkości
+Exceso de velocidad · {}	Przekroczenie prędkości · {}
+Zona media · {}	Strefa prędkości średniej · {}
+Límite inferior: {}	Minimalna prędkość: {}
+Nuevo límite {}	Nowy limit {}
+Nuevo límite: {}	Nowy limit: {}
+Intensidad {}/5	Intensywność {}/5
+Retardo +{} min	Opóźnienie +{} min
+Salida {}	Zjazd {}
+Zona de promedio	Strefa prędkości średniej
+Restante: {}	Pozostało: {}
+Recomendada: {}	Zalecana: {}
+Progreso: {}%	Postęp: {}%
+Después: {}	Potem: {}
+Salida de rotonda: {}	Zjazd z ronda: {}
+Carriles: {}	Pasy: {}
+Nivel de tráfico: {}	Poziom ruchu: {}
+Demora: +{} min	Opóźnienie: +{} min
+Alerta #{}	Alert #{}
++{} alertas	+{} alertów
+Calle actual: {}	Obecna ulica: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Wyświetla u góry najbliższe alerty publikowane przez Waze Mod (do 3)
+Aviso de velocidad de Waze Mod	Ostrzeżenie o prędkości Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	Przekroczenie, minimum i strefa prędkości średniej według Waze Mod
+Carriles de Waze Mod	Pasy Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Pasy zalecane przez Waze Mod, oddzielne od pasów trasy
+ (sin interfaz)	 (brak interfejsu)
+ (api {})	 (API {})
+ (acceso denegado)	 (odmowa dostępu)
+ (fallo {})	 (błąd {})

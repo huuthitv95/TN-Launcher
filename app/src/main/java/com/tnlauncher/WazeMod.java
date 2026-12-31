@@ -106,6 +106,26 @@ final class WazeMod {
         }
     }
 
+    /**
+     * Convierte los carriles de Waze Mod (máscaras de dirección/recomendado 1..128) a las máscaras
+     * que dibuja Nav.LaneStripView (bit 256 = LANE_VALID cuando el carril es recomendado).
+     * Nunca mezclar con Nav.Step.lanes, que usa otra fuente y otro tipo (int[]).
+     */
+    static int[] laneMasks(Bundle[] lanes) {
+        if (lanes == null || lanes.length == 0) return null;
+        int[] out = new int[lanes.length];
+        for (int i = 0; i < lanes.length; i++) {
+            int dirs = lanes[i] != null ? lanes[i].getInt("directions", 0) : 0;
+            int rec = lanes[i] != null ? lanes[i].getInt("recommended", 0) : 0;
+            int mask = (dirs | rec) & 255;
+            if (mask == 0) mask = Nav.LANE_STRAIGHT;
+            if ((rec & 255) != 0) mask |= Nav.LANE_VALID;
+            out[i] = mask;
+        }
+        return out;
+    }
+
+
     private final Context ctx;
     private final Handler main = new Handler();
     private Listener listener;
@@ -113,8 +133,9 @@ final class WazeMod {
     private String hostLabel;
     private IWazeModData api;
     private Snapshot snapshot;
+    private Bundle lastInjected;
     private int state = DISCONNECTED;
-    private boolean enabled, bound, registering;
+    private boolean enabled, bound, registering, testInjected;
     private int apiVersion;
 
     WazeMod(Context c) { ctx = c.getApplicationContext(); }
@@ -132,6 +153,9 @@ final class WazeMod {
     String hostLabel() { return hostLabel; }
     String hostPackage() { return hostPackage; }
     Snapshot snapshot() { return snapshot; }
+    Bundle lastInjected() { return lastInjected; }
+    /** El oyente puesto ahora (solo lo mira la prueba del panel en builds .debug). */
+    Listener listenerForTest() { return listener; }
 
     /** Todos los host que ofrecen la Data API, sin hard-codear paquetes (Waze normal, Waze Mod Dual…). */
     static List<ResolveInfo> discover(Context c) {
@@ -148,6 +172,10 @@ final class WazeMod {
 
     /** Activa/desactiva la integración. Al activar, busca host y se conecta si ya tiene permiso. */
     void setEnabled(boolean on) {
+        if (testInjected) {
+            if (!on) clearInjected();
+            return;
+        }
         enabled = on;
         if (!on) {
             disconnect(false);
@@ -159,6 +187,7 @@ final class WazeMod {
 
     /** Elige un host explícitamente (cuando hay más de uno instalado). */
     void useHost(ResolveInfo info) {
+        if (testInjected) return;
         if (info == null || info.serviceInfo == null) {
             discoverHost();
             return;
@@ -174,6 +203,7 @@ final class WazeMod {
 
     /** Busca el host de la Data API. Devuelve false si no hay ninguno compatible. */
     boolean discoverHost() {
+        if (testInjected) return true;
         List<ResolveInfo> found = discover(ctx);
         if (found.isEmpty()) {
             stopBinding();
@@ -236,7 +266,7 @@ final class WazeMod {
     }
 
     private void connect() {
-        if (!enabled || hostPackage == null) return;
+        if (testInjected || !enabled || hostPackage == null) return;
         stopBinding();
         setState(CONNECTING, hostLabel);
         Intent i = new Intent(ACTION_BIND).setPackage(hostPackage);
@@ -254,14 +284,64 @@ final class WazeMod {
 
     /** Se llama al volver a la pantalla, para reconectar si el host cambió o el permiso fue concedido. */
     void refresh() {
-        if (!enabled) return;
+        if (testInjected || !enabled) return;
         if (hostPackage != null && state != CONNECTED && !bound) connect();
         else discoverHost();
     }
 
+    /**
+     * Puente reflectivo invocado SOLO por el hook --es prueba de un build .debug.
+     * El fixture vive en app/src/debug; el bytecode de release no contiene ni el
+     * fixture ni la ruta de inyección (sin referencias compiladas a clases debug).
+     */
+    void injectFromDebugHook(String scenario) {
+        if (!ctx.getPackageName().endsWith(".debug")) return;
+        try {
+            Class<?> hook = Class.forName("com.tnlauncher.WazeModFixture");
+            java.lang.reflect.Method m = hook.getDeclaredMethod("demoBundle", String.class);
+            m.setAccessible(true);
+            Bundle b = (Bundle) m.invoke(null, scenario);
+            if (b != null) injectForTest(b);
+        } catch (Throwable ignored) { }
+    }
+
+    /** Publica una instantánea determinista por el mismo camino que onUpdate del Binder. */
+    void injectForTest(Bundle b) {
+        if (!ctx.getPackageName().endsWith(".debug") || b == null) return;
+        stopBinding();
+        lastInjected = b;
+        testInjected = true;
+        enabled = true;
+        hostPackage = "com.tnlauncher.debug";
+        hostLabel = "Waze Mod";
+        apiVersion = 14;
+        // La instantánea se guarda ANTES de avisar al estado: si el oyente pregunta por ella en onState
+        // (el panel la pinta ahí), ya está puesta, igual que pasa con el Binder de verdad.
+        snapshot = Snapshot.from(b);
+        setState(CONNECTED, hostLabel);
+        publish(snapshot);
+    }
+
+    /** Cierra la inyección de prueba y deja el estado desconectado sin huella del host falso. */
+    void clearInjected() {
+        if (!testInjected) return;
+        testInjected = false;
+        enabled = false;
+        disconnect(true);
+        setState(DISCONNECTED, null);
+    }
+
+    boolean isTestInjected() { return testInjected; }
+
     /** Desconecta sin cambiar el ajuste de activación. */
     void disconnect(boolean clearHost) {
         stopBinding();
+        // En .debug, onPause/pauseAll llama disconnect(false) aunque no haya ningún enlace real abierto.
+        // Si se borrara ahí la inyección determinista, onResume volvería a enlazarse al Binder real y
+        // publicaría una instantánea vacía (0 km/h) pisando el escenario de prueba en Ajustes → Conexión
+        // y en el panel. Solo clearInjected() o el cierre de la actividad (clearHost) la terminan.
+        if (testInjected && !clearHost && ctx.getPackageName().endsWith(".debug")) return;
+        testInjected = false;
         snapshot = null;
         apiVersion = 0;
         if (clearHost) { hostPackage = null; hostLabel = null; }
@@ -282,11 +362,14 @@ final class WazeMod {
 
     private final ServiceConnection conn = new ServiceConnection() {
         @Override public void onServiceConnected(ComponentName name, IBinder service) {
+            // Un enlace real que llegue tarde no debe pisotear la inyección determinista de prueba.
+            if (testInjected) { try { ctx.unbindService(this); } catch (Throwable ignored) { } bound = false; return; }
             IWazeModData d = IWazeModData.Stub.asInterface(service);
-            if (d == null) { setState(DISCONNECTED, hostLabel + " (sin interfaz)"); return; }
+            if (d == null) { setState(DISCONNECTED, hostLabel + I18n.t(" (sin interfaz)")); return; }
             try {
                 int v = d.getApiVersion();
-                if (v < 1) { setState(DISCONNECTED, hostLabel + " (api " + v + ")"); return; }
+                if (v < 1) setState(DISCONNECTED, hostLabel + I18n.t(" (api {})").replace("{}", String.valueOf(v)));
+                if (v < 1) return;
                 apiVersion = v;
                 api = d;
                 Bundle first = d.getSnapshot();
@@ -296,13 +379,13 @@ final class WazeMod {
                 setState(CONNECTED, hostLabel);
             } catch (SecurityException e) {
                 stopBinding();
-                setState(NEEDS_PERMISSION, hostLabel + " (acceso denegado)");
+                setState(NEEDS_PERMISSION, hostLabel + I18n.t(" (acceso denegado)"));
             } catch (RemoteException e) {
                 stopBinding();
-                setState(DISCONNECTED, hostLabel + " (" + e.getClass().getSimpleName() + ")");
+                setState(DISCONNECTED, hostLabel + I18n.t(" (fallo {})").replace("{}", e.getClass().getSimpleName()));
             } catch (Throwable e) {
                 stopBinding();
-                setState(DISCONNECTED, hostLabel + " (" + e.getClass().getSimpleName() + ")");
+                setState(DISCONNECTED, hostLabel + I18n.t(" (fallo {})").replace("{}", e.getClass().getSimpleName()));
             }
         }
 

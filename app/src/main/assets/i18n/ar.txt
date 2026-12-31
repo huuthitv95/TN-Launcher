@@ -2710,3 +2710,36 @@ Canción: {} — {}	الأغنية: {} — {}
   ERROR: Exception: HTTP 503	  خطأ: Exception: HTTP 503
   no está (404)	  غير موجود (404)
   demasiadas redirecciones	  عمليات إعادة توجيه كثيرة جدًا
+API: {}	API: {}
+Marca de tiempo: {}	الطابع الزمني: {}
+Mínimo: {}	الحد الأدنى: {}
+Exceso de velocidad	تجاوز السرعة
+Exceso de velocidad · {}	تجاوز السرعة · {}
+Zona media · {}	منطقة السرعة المتوسطة · {}
+Límite inferior: {}	الحد الأدنى للسرعة: {}
+Nuevo límite {}	الحد الجديد {}
+Nuevo límite: {}	الحد الجديد: {}
+Intensidad {}/5	الشدة {}/5
+Retardo +{} min	تأخير +{} دقيقة
+Salida {}	المخرج {}
+Zona de promedio	منطقة السرعة المتوسطة
+Restante: {}	المتبقي: {}
+Recomendada: {}	الموصى بها: {}
+Progreso: {}%	التقدم: {}%
+Después: {}	بعد ذلك: {}
+Salida de rotonda: {}	مخرج الدوار: {}
+Carriles: {}	المسارات: {}
+Nivel de tráfico: {}	مستوى الازدحام: {}
+Demora: +{} min	تأخير: +{} دقيقة
+Alerta #{}	تنبيه #{}
++{} alertas	+{} تنبيهات
+Calle actual: {}	الشارع الحالي: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	يعرض في الأعلى أقرب التنبيهات التي ينشرها Waze Mod (حتى 3)
+Aviso de velocidad de Waze Mod	تنبيه السرعة من Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	تجاوز السرعة والحد الأدنى ومنطقة السرعة المتوسطة حسب Waze Mod
+Carriles de Waze Mod	مسارات Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	المسارات الموصى بها من Waze Mod، منفصلة عن مسارات المسار
+ (sin interfaz)	 (لا توجد واجهة)
+ (api {})	 (واجهة {})
+ (acceso denegado)	 (تم رفض الوصول)
+ (fallo {})	 (خطأ {})

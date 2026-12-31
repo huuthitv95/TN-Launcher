@@ -2713,3 +2713,36 @@ Canción: {} — {}	Song: {} — {}
   ERROR: Exception: HTTP 503	  ERROR: Exception: HTTP 503
   no está (404)	  not there (404)
   demasiadas redirecciones	  too many redirects
+API: {}	API: {}
+Marca de tiempo: {}	Timestamp: {}
+Mínimo: {}	Minimum: {}
+Exceso de velocidad	Overspeed
+Exceso de velocidad · {}	Overspeed · {}
+Zona media · {}	Average-speed zone · {}
+Límite inferior: {}	Minimum speed: {}
+Nuevo límite {}	New limit {}
+Nuevo límite: {}	New limit: {}
+Intensidad {}/5	Intensity {}/5
+Retardo +{} min	Delay +{} min
+Salida {}	Exit {}
+Zona de promedio	Average-speed zone
+Restante: {}	Remaining: {}
+Recomendada: {}	Recommended: {}
+Progreso: {}%	Progress: {}%
+Después: {}	Then: {}
+Salida de rotonda: {}	Roundabout exit: {}
+Carriles: {}	Lanes: {}
+Nivel de tráfico: {}	Traffic level: {}
+Demora: +{} min	Delay: +{} min
+Alerta #{}	Alert #{}
++{} alertas	+{} alerts
+Calle actual: {}	Current street: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Shows the nearest alerts published by Waze Mod at the top (up to 3)
+Aviso de velocidad de Waze Mod	Waze Mod speed warning
+Exceso y mínimo de velocidad y zona media según Waze Mod	Overspeed, minimum speed and average-speed zone from Waze Mod
+Carriles de Waze Mod	Waze Mod lanes
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Lanes recommended by Waze Mod, separate from the route lanes
+ (sin interfaz)	 (no interface)
+ (api {})	 (API {})
+ (acceso denegado)	 (access denied)
+ (fallo {})	 (error {})

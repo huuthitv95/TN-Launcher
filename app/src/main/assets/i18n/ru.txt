@@ -2711,3 +2711,36 @@ Canción: {} — {}	Песня: {} — {}
   ERROR: Exception: HTTP 503	  ОШИБКА: Exception: HTTP 503
   no está (404)	  отсутствует (404)
   demasiadas redirecciones	  слишком много перенаправлений
+API: {}	API: {}
+Marca de tiempo: {}	Метка времени: {}
+Mínimo: {}	Минимум: {}
+Exceso de velocidad	Превышение скорости
+Exceso de velocidad · {}	Превышение скорости · {}
+Zona media · {}	Зона средней скорости · {}
+Límite inferior: {}	Минимальная скорость: {}
+Nuevo límite {}	Новый предел {}
+Nuevo límite: {}	Новый предел: {}
+Intensidad {}/5	Интенсивность {}/5
+Retardo +{} min	Задержка +{} мин
+Salida {}	Выезд {}
+Zona de promedio	Зона средней скорости
+Restante: {}	Осталось: {}
+Recomendada: {}	Рекомендуемая: {}
+Progreso: {}%	Прогресс: {}%
+Después: {}	Затем: {}
+Salida de rotonda: {}	Выезд с кольца: {}
+Carriles: {}	Полосы: {}
+Nivel de tráfico: {}	Уровень пробки: {}
+Demora: +{} min	Задержка: +{} мин
+Alerta #{}	Предупреждение #{}
++{} alertas	+{} предупреждений
+Calle actual: {}	Текущая улица: {}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	Показывает сверху ближайшие предупреждения от Waze Mod (до 3)
+Aviso de velocidad de Waze Mod	Предупреждение о скорости Waze Mod
+Exceso y mínimo de velocidad y zona media según Waze Mod	Превышение, минимум и зона средней скорости по данным Waze Mod
+Carriles de Waze Mod	Полосы Waze Mod
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Полосы, рекомендованные Waze Mod, отдельно от полос маршрута
+ (sin interfaz)	 (нет интерфейса)
+ (api {})	 (API {})
+ (acceso denegado)	 (доступ запрещён)
+ (fallo {})	 (ошибка {})

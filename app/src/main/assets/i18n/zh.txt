@@ -2710,3 +2710,36 @@ Canción: {} — {}	歌曲：{} — {}
   ERROR: Exception: HTTP 503	  错误：Exception: HTTP 503
   no está (404)	  不存在（404）
   demasiadas redirecciones	  重定向次数过多
+API: {}	API: {}
+Marca de tiempo: {}	时间戳：{}
+Mínimo: {}	最低：{}
+Exceso de velocidad	超速
+Exceso de velocidad · {}	超速 · {}
+Zona media · {}	平均速度区 · {}
+Límite inferior: {}	最低限速：{}
+Nuevo límite {}	新限速 {}
+Nuevo límite: {}	新限速：{}
+Intensidad {}/5	强度 {}/5
+Retardo +{} min	延误 +{} 分钟
+Salida {}	出口 {}
+Zona de promedio	平均速度区
+Restante: {}	剩余：{}
+Recomendada: {}	建议：{}
+Progreso: {}%	进度：{}%
+Después: {}	然后：{}
+Salida de rotonda: {}	环岛出口：{}
+Carriles: {}	车道：{}
+Nivel de tráfico: {}	拥堵等级：{}
+Demora: +{} min	延误：+{} 分钟
+Alerta #{}	警报 #{}
++{} alertas	+{} 条警报
+Calle actual: {}	当前道路：{}
+Muestra arriba las alertas más cercanas que publica Waze Mod (hasta 3)	在顶部显示 Waze Mod 发布的最近警报（最多 3 条）
+Aviso de velocidad de Waze Mod	Waze Mod 速度警告
+Exceso y mínimo de velocidad y zona media según Waze Mod	根据 Waze Mod 显示超速、最低限速和平均速度区
+Carriles de Waze Mod	Waze Mod 车道
+Carriles recomendados por Waze Mod, aparte de los de la ruta	Waze Mod 推荐的车道，与路线车道分开
+ (sin interfaz)	（无接口）
+ (api {})	（API {}）
+ (acceso denegado)	（访问被拒绝）
+ (fallo {})	（错误 {}）
