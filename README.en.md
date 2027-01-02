@@ -71,7 +71,7 @@ Brings your Android phone's screen to the car **over Wi-Fi, with no cables and w
 3. In TN Launcher Link slide **Get started** and choose your screen.
 
 <a href="https://play.google.com/store/apps/details?id=com.tnlauncher.link"><img src="docs/readme/google-play-en.svg" height="60" alt="Get TN Launcher Link on Google Play"></a>&nbsp;&nbsp;
-<a href="https://github.com/huuthitv95/TN-Launcher/releases/latest/download/TN Launcher-Link.apk"><img src="docs/readme/en/apk.png" height="60" alt="Download the TN Launcher Link APK"></a>
+<a href="https://github.com/huuthitv95/TN-Launcher/releases/latest/download/TN-Launcher-Link.apk"><img src="docs/readme/en/apk.png" height="60" alt="Download the TN Launcher Link APK"></a>
 
 Free and ad-free; its code is closed (see [`link/`](link/)). While driving, use it only for maps, music and calls.
 
