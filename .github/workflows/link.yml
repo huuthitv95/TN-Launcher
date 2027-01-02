@@ -16,8 +16,9 @@ jobs:
       - name: Revisar la firma y la versión
         run: |
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
-          $BT/apksigner verify --print-certs link/TN-Launcher-Link.apk | tee firma.txt
-          grep -qi "A6:F4:B5:A3" firma.txt || { echo "::error::TN Launcher Link no tiene la firma de TN Launcher"; exit 1; }
+          EXPECTED_SHA256='a6f4b5a3c5dcd5f131c3767a3ec2efe9d608df84f630528136bee3a38af27b66'
+          ACTUAL_SHA256="$($BT/apksigner verify --print-certs link/TN-Launcher-Link.apk | tee firma.txt | awk -F': ' '/certificate SHA-256 digest:/ {gsub(/:/, "", $NF); print tolower($NF); exit}')"
+          [ "$ACTUAL_SHA256" = "$EXPECTED_SHA256" ] || { echo "::error::TN Launcher Link no tiene la firma de TN Launcher"; exit 1; }
           $BT/aapt2 dump badging link/TN-Launcher-Link.apk | head -1 | tee badging.txt
           grep -q "name='com.tnlauncher.link'" badging.txt
       - name: Cambiar el APK en el último Release
