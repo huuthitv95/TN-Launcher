@@ -1,8 +1,9 @@
 # Licencia de un tema de pago (Fase 3, 2.27).
 #
 # Andrés la corre a mano (Actions → «Licencia» → Run workflow) con el ID que la persona escribió en su donación
-# de Ko-fi. Crea un código TNL-XXXX-XXXX y una licencia firmada con la llave de publicación de TN Launcher
-# (la misma del APK, en los secretos) y la sube a la rama «licencias», de donde la baja la app con ese código.
+# de Ko-fi. Crea un código TNL-XXXX-XXXX y una licencia firmada con la llave privada dedicada de licencias
+# de TN Launcher (LIC_PRIVATE_KEY_PEM, independiente de la llave de firma del APK) y la sube a la rama
+# «licencias», de donde la baja la app con ese código.
 # El resumen de la ejecución muestra el código para enviárselo a la persona y el archivo para pasarlo por USB.
 #
 # No escribas nombres, correos ni datos de la persona: los registros de las Actions son públicos.
@@ -69,22 +70,20 @@ jobs:
       - name: Firmar la licencia
         id: firma
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          LIC_PRIVATE_KEY_PEM: ${{ secrets.LIC_PRIVATE_KEY_PEM }}
           ID: ${{ steps.datos.outputs.id }}
           TEMAS: ${{ steps.datos.outputs.temas }}
         run: |
           set -e
           umask 077
+          [ -n "$LIC_PRIVATE_KEY_PEM" ] || { echo "::error::Falta el secreto LIC_PRIVATE_KEY_PEM"; exit 1; }
           D="$RUNNER_TEMP/k"; mkdir -p "$D"
-          echo "$KEYSTORE_BASE64" | base64 -d > "$D/ks"
-          TMP=$(openssl rand -hex 16)
-          keytool -importkeystore -noprompt -srckeystore "$D/ks" -srcstorepass "$KEYSTORE_PASSWORD" \
-            -srcalias "$KEY_ALIAS" -srckeypass "${KEY_PASSWORD:-$KEYSTORE_PASSWORD}" \
-            -destkeystore "$D/ks.p12" -deststoretype PKCS12 -deststorepass "$TMP" -destkeypass "$TMP" >/dev/null 2>&1
-          openssl pkcs12 -in "$D/ks.p12" -nocerts -nodes -passin "pass:$TMP" -out "$D/key.pem" 2>/dev/null
+          printf '%s' "$LIC_PRIVATE_KEY_PEM" | base64 -d > "$D/key.pem"
+          # la clave pública dedicada debe coincidir exactamente con la de Lic.java
+          PUB_APP=$(grep 'private static final String PUB = "' src/app/src/main/java/com/tnlauncher/Lic.java | cut -d'"' -f2)
+          PUB_KEY=$(openssl pkey -in "$D/key.pem" -pubout -outform DER | openssl base64 -A)
+          [ "$PUB_APP" = "$PUB_KEY" ] || { echo "::error::La clave privada no coincide con la pública de Lic.java"; exit 1; }
+          openssl pkey -in "$D/key.pem" -pubout -out "$D/pub.pem" 2>/dev/null
           # código al azar: 8 caracteres en base32 de Crockford
           A=0123456789ABCDEFGHJKMNPQRSTVWXYZ
           CODE=""
@@ -92,9 +91,6 @@ jobs:
           FECHA=$(date -u +%F)
           MSG="TNLAUNCHER-LIC-1|$ID|$TEMAS|$FECHA"
           FIRMA=$(printf '%s' "$MSG" | openssl dgst -sha256 -sign "$D/key.pem" | base64 -w0)
-          # comprobación con la llave pública del certificado (la misma que trae la app)
-          keytool -exportcert -rfc -keystore "$D/ks" -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" 2>/dev/null \
-            | openssl x509 -pubkey -noout > "$D/pub.pem"
           printf '%s' "$FIRMA" | base64 -d > "$D/sig"
           printf '%s' "$MSG" | openssl dgst -sha256 -verify "$D/pub.pem" -signature "$D/sig" >/dev/null
           NOMBRE=$(printf '%s' "tnl-lic|$ID|$CODE" | sha256sum | cut -c1-32).txt

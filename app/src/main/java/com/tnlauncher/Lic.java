@@ -24,7 +24,8 @@ import java.util.Locale;
  *
  * Cada pantalla tiene un ID corto (XXXX-XXXX) que la persona escribe en el mensaje de su donación en Ko-fi.
  * Andrés corre la Action «Licencia» con ese ID: crea un código TNL-XXXX-XXXX y una licencia firmada con la
- * llave de publicación de TN Launcher (la misma del APK, guardada en los secretos de GitHub) en la rama «licencias».
+ * llave privada dedicada de licencias de TN Launcher (guardada en los secretos de GitHub como LIC_PRIVATE_KEY_PEM,
+ * independiente de la llave de firma del APK) en la rama «licencias».
  * La app solo trae la llave pública: con el código baja su licencia una vez (o la lee de una USB) y la guarda.
  *
  * Licencia:   TNLAUNCHER-LIC-1 / id=XXXXXXXX / temas=faro / fecha=AAAA-MM-DD / firma=base64
@@ -35,7 +36,7 @@ final class Lic {
     private Lic() { }
 
     static final String HEAD = "TNLAUNCHER-LIC-1";
-    private static final String PUB = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqwazG5DcLSkf7nnyL6Jst4NvL5SBN8DWKCmvmX46NOO8Tmge50pUrbxqjxfdTPhMmIemZBCXCBGGmYSekGFYYQwifAYT6mXbbrD2yO99JzqkAK/T7KlIbx0w6Hg/7QOlA8QNGOs3EkSPkmGBNumr+m6V1Ya+OezwyX2RJDGIaj0LNTCKFYkFuC1iFXBa2AfNVCjoKRm0WAZ5nrizZi48MDNzw50lghh35b4vhfuo3VmkOeOLTgBrMm6BwQLAWoS3KyuDFnsgEGPOwyqkYzRZ4R2bzZP+Vdtze1AmhegI6x1mfehFgCQedBdC4ztS7yKWq2zmdJa5J9Ol/GwXT2AShwIDAQAB";
+    private static final String PUB = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsYl/IJpH3kTDyG+fyqQyNtz3BR7ct3c/4Aw8WH73sUgCiEjOeZmwPyLWJVICMhG7rz0nuLSZwqWHS98P/Sy9To675HwsMMdNLjjlm/5wD9ZqBVitdGEDpNJsQKANfM/UbPZ5zJSEMZ+3oiXvfbfGGRf9x607FoW4J69VsMA9GlFxBQtuTJ+h2aJaumHOPXXPk0eFESpGasaCXzodhky6ycNP6Ahd/nx0EW/0pZnQTqG1kiJIq3Gf97p1/ePhYqqez6iOemRr2QVdFzmtjsnheVhJ16TvmcvRewfiTE+Vd6AooR+JCTYkgLp4FDIctoS2XZhYgBSd+OkBEQ79+Go2cQIDAQAB";
     private static final String ALPHA = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";   // base32 de Crockford (sin I, L, O, U)
     private static final String[] URLS = {
         "https://raw.githubusercontent.com/huuthitv95/TN-Launcher/licencias/l/",
