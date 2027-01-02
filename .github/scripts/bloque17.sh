@@ -58,7 +58,7 @@ adb shell am start -n $ACT --es prueba "bt-probar:com.android.settings/.Settings
 sleep 2; shot b01-app-bt-abierta
 sleep 6; shot b02-volvio-al-inicio
 sleep 6; shot b03-despues
-adb logcat -d -s TNL-Bt:I | tail -20 > $OUT/bt-log.txt
+adb logcat -d -s TN LauncherBt:I | tail -20 > $OUT/bt-log.txt
 adb shell dumpsys activity activities 2>/dev/null | grep -E "mResumedActivity|ResumedActivity" | head -3 > $OUT/al-frente.txt
 # ── #50: con Android Auto simulado, ▶ ya no abre la app de música ──
 go inicio 4; go aa-simular:1 4; go diag-reproductor 6; shot m01-diag-aa; back

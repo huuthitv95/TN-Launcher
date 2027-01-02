@@ -32,7 +32,7 @@ card with cover art for Bluetooth and Android Auto (Open Headunit), Android Auto
 CarPlay launch buttons, light/dark themes, factory shortcuts (radio, reverse camera…).
 
 - Plain Java, no third-party libraries, no trackers, no ads. APK ~0.5 MB.
-- Release APKs are attached to GitHub releases (tags vX.Y.Z, file TN-Launcher-X.Y.Z.apk),
+- Release APKs are attached to GitHub releases (tags vX.Y.Z, file TN Launcher-X.Y.Z.apk),
   signed with my own key (v1 + v2). The Dependency Info block is disabled.
 - Fastlane metadata (es-ES, en-US) is in fastlane/metadata/android.
 

@@ -81,6 +81,6 @@ if [ "$API" -ge 18 ]; then size 1024x600; else go sim:0 6; fi
 go inicio 5
 go pref:nav_app= 4; go inicio 4; shot n21-navegacion-apagada-de-nuevo
 adb logcat -d | grep -E "FATAL EXCEPTION|AndroidRuntime: (java|Caused|\tat com.tnlauncher)" | tail -60 > $OUT/logcat.txt
-adb logcat -d -s TNL-Nav:W | tail -40 > $OUT/nav-log.txt
+adb logcat -d -s TN LauncherNav:W | tail -40 > $OUT/nav-log.txt
 if grep -q "com.tnlauncher" $OUT/logcat.txt; then echo "CIERRE" > $OUT/CIERRES.txt; fi
 ls -l $OUT

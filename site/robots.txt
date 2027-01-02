@@ -4,4 +4,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://huuthitv95.github.io/sitemap.xml
+Sitemap: https://huuthitv95.github.io/TN-Launcher/sitemap.xml

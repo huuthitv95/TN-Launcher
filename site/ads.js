@@ -5,7 +5,7 @@
    Reglas (Andrés, 12 dic. 2026): la cantidad de SimpMusic, pero nunca junto a los botones de descarga ni
    a los botones importantes. Cada espacio va entre secciones y dice «Publicidad». */
 (function () {
-  var CLIENT = 'ca-pub-6147538339346917';   // ID de editor de AdSense (cuenta de tnlauncher@gmail.com)
+  var CLIENT = 'ca-pub-6147538339346917';   // ID de editor de AdSense (cuenta de tnlauncherlauncher@gmail.com)
   var SLOT = '';            // bloque de display adaptable
   var slots = document.querySelectorAll('.ad-slot');
   if (!CLIENT || !SLOT || !slots.length) return;

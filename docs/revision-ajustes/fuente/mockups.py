@@ -97,7 +97,7 @@ open(H + "m-personalizacion.html", "w").write(page(b3, "personalizacion"))
 # 4) Organización de Ajustes: hoy vs propuesta
 NEW = [("PANTALLA", [("star", "Personalización"), ("palette", "Apariencia"), ("dehaze", "Pantalla de inicio"), ("apps", "Barra de apps")]),
        ("TU CARRO", [("directions_car", "Tu vehículo"), ("car_repair", "Mantenimientos"), ("map", "Mapa y clima"), ("music_note", "Música"), ("usb", "Conexión")]),
-       ("TN LAUNCHER", [("tune", "Sistema"), ("info", "Acerca de")])]
+       ("TNLAUNCHER", [("tune", "Sistema"), ("info", "Acerca de")])]
 moves = [("Personalización", "suma «Ajustes de este tema» (color del carro, intensidad del mapa, lado de la barra y del reproductor del tema). Hoy están escondidos en Pantalla de inicio → Tema premium."),
          ("Pantalla de inicio", "solo Tarjetas, Barra de arriba y Diseño, y solo con lo que el tema usa (el resto atenuado)."),
          ("Mapa y clima", "recibe los botones del mapa: conexión, botón del navegador y velocímetro sobre el mapa."),

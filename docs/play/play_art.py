@@ -96,15 +96,15 @@ LINK_PORT = [
 ]
 
 jobs = []
-jobs.append(('tn-launcher/icon-512.png', icon(False), 512, 512))
+jobs.append(('tnlauncher/icon-512.png', icon(False), 512, 512))
 jobs.append(('link/icon-512.png', icon(True), 512, 512))
-jobs.append(('tn-launcher/feature-es.png', feature('TN Launcher', 'Una nueva vida para la pantalla Android de tu carro', False), 1024, 500))
-jobs.append(('tn-launcher/feature-en.png', feature('TN Launcher', 'A new life for your Android car screen', False), 1024, 500))
-jobs.append(('link/feature-es.png', feature('TN Launcher Link', 'La pantalla de tu celular en la de tu carro', True), 1024, 500))
-jobs.append(('link/feature-en.png', feature('TN Launcher Link', 'Your phone screen on your car screen', True), 1024, 500))
+jobs.append(('tnlauncher/feature-es.png', feature('TN Launcher<span>OS</span>', 'Una nueva vida para la pantalla Android de tu carro', False), 1024, 500))
+jobs.append(('tnlauncher/feature-en.png', feature('TN Launcher<span>OS</span>', 'A new life for your Android car screen', False), 1024, 500))
+jobs.append(('link/feature-es.png', feature('TN Launcher<span>OS</span> Link', 'La pantalla de tu celular en la de tu carro', True), 1024, 500))
+jobs.append(('link/feature-en.png', feature('TN Launcher<span>OS</span> Link', 'Your phone screen on your car screen', True), 1024, 500))
 for i, (f, es, en) in enumerate(STRADA, 1):
     for lang, cap in (('es', es), ('en', en)):
-        jobs.append((f'tn-launcher/{lang}/{i}.png', shot_land(f'{f}-{lang}.webp', cap), 1920, 1080))
+        jobs.append((f'tnlauncher/{lang}/{i}.png', shot_land(f'{f}-{lang}.webp', cap), 1920, 1080))
 for i, (f, es, en) in enumerate(LINK_PORT, 1):
     for lang, cap in (('es', es), ('en', en)):
         jobs.append((f'link/{lang}/{i}.png', shot_port(f, cap), 1080, 1920))

@@ -15,7 +15,7 @@ Política de privacidad: https://huuthitv95.github.io/TN-Launcher/privacidad.htm
 TN Launcher: launcher para carro
 
 **Descripción breve (máx. 80):**
-Inicio moderno para la pantalla Android de tu carro. Sin anuncios ni cuentas.
+Launcher para radio Android de carro: mapa, música, OBD2, velocímetro y temas.
 
 **Descripción completa (máx. 4000):**
 TN Launcher le da una nueva vida a la pantalla Android de tu carro: reemplaza el menú genérico de fábrica por una pantalla de inicio moderna, clara y fácil de usar, sin tocar el sistema.
@@ -33,10 +33,10 @@ Funciona en radios y pantallas Android de carro con Android 6 o más nuevo, y ta
 • Accesos a las apps de proyección de tu pantalla (por ejemplo Open Headunit) y a tus apps favoritas.
 • Diseña tu inicio: reproductor a la izquierda o a la derecha, barra normal, compacta o lateral, apps ocultables.
 • Copia de seguridad de tu configuración en un archivo, sin nube.
-• 13 idiomas, modo oscuro, claro o automático y 10 colores de acento.
+• 14 idiomas, modo oscuro, claro o automático y 10 colores de acento.
 
 ★ TEMAS
-Clásico, Aurora, Cobalto y Arco son gratis. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass y Cristal son temas de pago: cada uno se compra una sola vez dentro de la app.
+Clásico, Aurora, Cobalto y Arco son gratis. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass, Cristal y Halo son temas de pago: cada uno se compra una sola vez dentro de la app.
 
 ★ PRIVACIDAD
 Sin cuentas, sin anuncios, sin rastreadores. Tus datos se quedan en tu equipo.
@@ -52,7 +52,7 @@ Nota: TN Launcher no está afiliado a Google, Apple ni a ningún fabricante de v
 TN Launcher: Car Launcher
 
 **Short description (max 80):**
-A modern home screen for your Android car screen. No ads, no accounts.
+Car launcher for Android head units: map, music, OBD2, speedometer and themes.
 
 **Full description (max 4000):**
 TN Launcher gives your Android car screen a new life: it replaces the generic factory menu with a modern, clean and easy home screen, without touching the system.
@@ -70,10 +70,10 @@ It works on Android car radios and head units with Android 6 or newer, and on ta
 • Shortcuts to your screen's projection apps (for example Open Headunit) and to your favorite apps.
 • Design your home screen: player on the left or right, normal, compact or side bar, hideable apps.
 • Backup of your settings to a file, no cloud.
-• 13 languages, dark, light or automatic mode and 10 accent colors.
+• 14 languages, dark, light or automatic mode and 10 accent colors.
 
 ★ THEMES
-Classic, Aurora, Cobalto and Arco are free. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass and Cristal are paid themes: each one is a one-time in-app purchase.
+Classic, Aurora, Cobalto and Arco are free. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass, Cristal and Halo are paid themes: each one is a one-time in-app purchase.
 
 ★ PRIVACY
 No accounts, no ads, no trackers. Your data stays on your device.
@@ -83,7 +83,83 @@ TN Launcher is open source (GPL-3.0): github.com/huuthitv95/TN-Launcher
 
 Note: TN Launcher is not affiliated with Google, Apple or any vehicle maker. Android Auto is a trademark of Google LLC and CarPlay of Apple Inc.; using them requires your screen's matching app or adapter.
 
-**Gráficos:** ícono `tn-launcher/icon-512.png` · gráfico de funciones `tn-launcher/feature-es.png` / `feature-en.png` · capturas de teléfono (y de tablet de 7" y 10", las mismas) `tn-launcher/es/1-8.jpg` / `tn-launcher/en/1-8.jpg`.
+### Português (Brasil, pt-BR)
+
+**Nombre:**
+TN Launcher: launcher para carro
+
+**Descripción breve:**
+Launcher para central multimídia Android: mapa, música, OBD2 e velocímetro.
+
+**Descripción completa:**
+TN Launcher é um launcher para centrais multimídia e telas Android de carro. Ele troca o menu genérico de fábrica por uma tela inicial moderna, clara e fácil de usar, sem mexer no sistema.
+
+Funciona em centrais multimídia e telas Android de carro com Android 6 ou mais recente, e também em tablets.
+
+★ RECURSOS
+• Mapa ao vivo e offline: baixe o mapa do seu país pelo app e use sem internet.
+• Navegação guiada opcional: busque um destino e o TN Launcher guia você por voz, com rotas alternativas e recálculo.
+• Sua música na tela inicial: título, artista, capa e controles do que está tocando.
+• Velocímetro por GPS, clima, relógio e a foto do seu veículo.
+• Lembretes de manutenção: troca de óleo, filtros, seguro e os que você criar.
+• Scanner OBD-II opcional (ELM327 por Bluetooth, Wi-Fi ou USB): temperatura, bateria, RPM, alertas por voz e códigos de falha explicados.
+• A tela do celular no carro com o app gratuito TN Launcher Link (por Wi-Fi, sem cabos).
+• Atalhos para os apps de projeção da sua central (por exemplo, Open Headunit) e para seus apps favoritos.
+• Monte sua tela inicial: player à esquerda ou à direita, barra normal, compacta ou lateral, apps que podem ser ocultados.
+• Backup das suas configurações em um arquivo, sem nuvem.
+• 14 idiomas, modo escuro, claro ou automático e 10 cores de destaque.
+
+★ TEMAS
+Clássico, Aurora, Cobalto e Arco são gratuitos. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass, Cristal e Halo são temas pagos: cada um é comprado uma única vez dentro do app.
+
+★ PRIVACIDADE
+Sem contas, sem anúncios, sem rastreadores. Seus dados ficam no seu aparelho.
+
+★ CÓDIGO ABERTO
+O TN Launcher é de código aberto (GPL-3.0): github.com/huuthitv95/TN-Launcher
+
+Observação: o TN Launcher não é afiliado ao Google, à Apple nem a nenhum fabricante de veículos. Android Auto é uma marca da Google LLC e CarPlay, da Apple Inc.; para usá-los você precisa do app ou do adaptador correspondente da sua central.
+
+### Italiano (it-IT)
+
+**Nombre:**
+TN Launcher: launcher per auto
+
+**Descripción breve:**
+Launcher per autoradio Android: mappa, musica, OBD2, tachimetro e temi.
+
+**Descripción completa:**
+TN Launcher è un launcher per autoradio e schermi Android da auto. Sostituisce il menu generico di fabbrica con una schermata iniziale moderna, chiara e facile da usare, senza toccare il sistema.
+
+Funziona su autoradio e schermi Android da auto con Android 6 o successivo, e anche su tablet.
+
+★ FUNZIONI
+• Mappa in tempo reale e offline: scarica la mappa del tuo Paese dall'app e usala senza internet.
+• Navigazione guidata opzionale: cerca una destinazione e TN Launcher ti guida con la voce, con percorsi alternativi e ricalcolo.
+• La tua musica nella schermata iniziale: titolo, artista, copertina e comandi del brano in riproduzione.
+• Tachimetro GPS, meteo, orologio e la foto del tuo veicolo.
+• Promemoria di manutenzione: cambio olio, filtri, assicurazione e quelli che crei tu.
+• Scanner OBD-II opzionale (ELM327 via Bluetooth, Wi-Fi o USB): temperatura, batteria, giri motore, avvisi vocali e codici di errore spiegati.
+• Lo schermo del telefono in auto con l'app gratuita TN Launcher Link (via Wi-Fi, senza cavi).
+• Collegamenti alle app di proiezione del tuo schermo (per esempio Open Headunit) e alle tue app preferite.
+• Componi la tua schermata iniziale: lettore a sinistra o a destra, barra normale, compatta o laterale, app nascondibili.
+• Backup delle impostazioni in un file, senza cloud.
+• 14 lingue, modalità scura, chiara o automatica e 10 colori d'accento.
+
+★ TEMI
+Classico, Aurora, Cobalto e Arco sono gratuiti. Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass, Cristal e Halo sono temi a pagamento: ognuno si acquista una sola volta nell'app.
+
+★ PRIVACY
+Nessun account, nessuna pubblicità, nessun tracciamento. I tuoi dati restano sul tuo dispositivo.
+
+★ CODICE APERTO
+TN Launcher è open source (GPL-3.0): github.com/huuthitv95/TN-Launcher
+
+Nota: TN Launcher non è affiliato a Google, Apple né ad alcun produttore di veicoli. Android Auto è un marchio di Google LLC e CarPlay di Apple Inc.; per usarli serve l'app o l'adattatore corrispondente del tuo schermo.
+
+_Ficha cambiada el 29 dic. 2026: descripción breve con lo que la gente busca (launcher, radio, OBD2), portugués e italiano, y Cristal y Halo en las dos primeras capturas (`ficha-2026-12/pares.py`). Los textos también están en `tnlauncher/textos.json`._
+
+**Gráficos:** ícono `tnlauncher/icon-512.png` · gráfico de funciones `tnlauncher/feature-es.png` / `feature-en.png` · capturas de teléfono (y de tablet de 7" y 10", las mismas) `tnlauncher/{es,en,pt,it}/1-8.jpg`.
 
 ---
 
@@ -111,7 +187,7 @@ TN Launcher Link lleva la pantalla de tu celular Android a la pantalla de tu car
 • Control táctil opcional: maneja el celular desde la pantalla del carro (toques, deslizar, Atrás, Inicio y Recientes).
 • Celular en horizontal con un toque desde el carro.
 • Calidad automática o a tu gusto, y pantalla encendida mientras transmites.
-• 13 idiomas. Gratis y sin anuncios.
+• 14 idiomas. Gratis y sin anuncios.
 
 ★ PRIVACIDAD Y ACCESIBILIDAD
 La pantalla del celular se envía solo por tu Wi-Fi a la pantalla que tú elegiste: no se graba ni se guarda. El control táctil usa el servicio de Accesibilidad de Android solo para hacer los toques que haces desde el carro; no lee ni guarda lo que hay en la pantalla ni lo que escribes. Es opcional y la app te lo explica antes de activarlo.
@@ -141,7 +217,7 @@ TN Launcher Link brings your Android phone screen to your car screen running the
 • Optional touch control: use your phone from the car screen (taps, swipes, Back, Home and Recents).
 • Phone in landscape with one tap from the car.
 • Automatic or custom quality, and screen kept on while casting.
-• 13 languages. Free, no ads.
+• 14 languages. Free, no ads.
 
 ★ PRIVACY AND ACCESSIBILITY
 Your phone screen is sent only over your Wi-Fi to the screen you chose: it isn't recorded or saved. Touch control uses the Android Accessibility service only to perform the taps you make from the car; it doesn't read or save what's on the screen or what you type. It's optional and the app explains it before you turn it on.
@@ -227,6 +303,9 @@ Monetizar → Productos → Productos únicos. Precio: **5 USD** cada uno (Play 
 | tema_cockpit | Tema Sport Cockpit | Tema premium tipo cabina deportiva, con tablero en píldora y reproductor a la izquierda. |
 | tema_mirage | Tema Mirage Glass | Tema premium de vidrio translúcido con la ventana del celular y fondos elegibles. |
 | tema_cristal | Tema Cristal | Tema Cristal para TN Launcher: mapa a pantalla completa, paneles de vidrio, reproductor grande y velocímetro de rayas. En Android 9+, tu app de mapas va en una ventana junto al panel. Claro y oscuro. (creado y activo el 16 dic.; texto cambiado en la 2.54 por la TS10: hay que pegarlo en Play Console) |
+| tema_halo | Tema Halo | ¡Llega la multitarea a TN Launcher! Mapa y videos a la vez en cualquier Android. En Android 9+, dos apps a la vez aunque tu pantalla no traiga pantalla dividida (requiere permitir ventanas libres). (nuevo en la 2.57) |
+
+**Cada tema de pago nuevo, antes de enviar la versión a revisión:** (1) crear y activar el producto `tema_<nombre>`; (2) promoción «Revision Google - <tema>» (un solo uso, 2 códigos, 1 año; empieza al día siguiente); (3) pegar un código en Contenido de la app → Detalles de acceso → «Temas de pago» (máx. 500 caracteres; actualizar el número de temas). Los códigos nunca van al repo.
 
 Después: copiar la **clave de licencia** (Monetizar → Configuración de monetización → Licencias) a `PLAY_KEY` y agregar el correo de Andrés como **tester de licencias** (Configuración → Pruebas de licencias).
 

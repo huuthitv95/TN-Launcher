@@ -2703,3 +2703,246 @@ Carriles recomendados por Waze Mod, aparte de los de la ruta	Làn xe được Wa
  (api {})	 (API {})
  (acceso denegado)	 (truy cập bị từ chối)
  (fallo {})	 (lỗi {})
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	Cada vez que thay đổi gì đó, một bản sao được cập nhật trong thư mục Download/TN Launcher
+Datos (hasta 8)	Dữ liệu (tối đa 8)
+Música de fábrica NWD: {}	Nhạc gốc NWD: {}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	sự kiện thời gian: {} · nút đã gửi: {} · tệp: {}
+avisos que no se pudieron leer: {}	sự kiện không đọc được: {}
+NWD: botón {} a la música de fábrica	NWD: nút {} tới ứng dụng nhạc gốc
+NWD: error {}	NWD: lỗi {}
+con carátula	có ảnh bìa
+sin carátula	không có ảnh bìa
+no se pudo leer ({})	không đọc được ({})
+Recorrido	Quãng đường
+En marcha	Thời gian lái
+Promedio	Trung bình
+Altitud	Độ cao
+Tu viaje	Chuyến đi của bạn
+Tu viaje (GPS)	Chuyến đi của bạn (GPS)
+Motor (escáner OBD)	Động cơ (máy quét OBD)
+Poner el viaje en cero	Đặt lại chuyến đi
+Datos del inicio	Dữ liệu màn hình chính
+Ajustes de TN Launcher	Cài đặt TN Launcher
+Ajustes de la pantalla (Android)	Cài đặt màn hình (Android)
+Ajustar	Điều chỉnh
+Según la hora	Theo thời gian trong ngày
+Día	Ban ngày
+Tarde	Buổi tối
+Noche	Ban đêm
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	Theo thời gian trong ngày: ban ngày, buổi tối (cả lúc bình minh) và ban đêm. Nếu bạn cũng đặt Giao diện → Chế độ thành Tự động, ban ngày sẽ chuyển sang sáng
+Esconder las tarjetas	Ẩn các thẻ
+Hacia dónde se van	Hướng đi của chúng
+Hacia abajo	Hướng xuống
+Hacia arriba	Hướng lên
+¿Qué abrimos aquí?	Chúng ta mở cái gì ở đây?
+Mostrar u ocultar	Hiện hoặc ẩn
+Mostrar u ocultar las dos	Hiện hoặc ẩn cả hai
+Cambiar de lado	Đổi bên
+Una sobre otra	Chồng lên nhau
+En esta pantalla no caben dos apps una sobre otra	Màn hình này không đủ chỗ cho hai ứng dụng chồng lên nhau
+Con {} eliges desde la barra qué va en cada tarjeta	Với {} bạn chọn từ thanh xem mỗi thẻ hiển thị cái gì
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	Mở ứng dụng khác trong một thẻ cần Android 9 trở lên. Ở đây bạn có thể đặt bản đồ hoặc video của TN Launcher
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	Để có thể di chuyển và ẩn nó, hãy đóng ứng dụng trong Ứng dụng gần đây rồi mở lại từ TN Launcher
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	Hai ứng dụng cùng lúc, mỗi ứng dụng trong một thẻ: từ thanh bạn chọn ứng dụng nào ở mỗi bên, hiện, ẩn, đổi bên hoặc chồng lên nhau. Một thẻ cũng có thể chứa bản đồ TN Launcher hoặc video trong bộ nhớ của bạn. Không có thẻ sẽ là một bảng điều khiển gọn: đồng hồ tốc độ vòng tròn phát sáng theo màu của bạn, giờ dạng chấm, dữ liệu chuyến đi hoặc động cơ, bảo trì và nhạc, trên nền chuyển sắc theo ban ngày, buổi tối và ban đêm. Ứng dụng trong thẻ cần Android 9 trở lên với chế độ cửa sổ tự do; trên các màn hình khác, thẻ hiển thị bản đồ và video của TN Launcher.
+Video	Video
+Botón de navegación en la barra	Nút điều hướng trong thanh
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	Nút đầu tiên của thanh. Không có nó, bạn điều hướng bằng «Đi tới…» trên bản đồ
+Bluetooth de la pantalla ({}): {}	Bluetooth của màn hình ({}): {}
+avisos: {} · botones enviados: {}	sự kiện: {} · nút đã gửi: {}
+último aviso: hace {} s	sự kiện cuối: {} giây trước
+canción: {} — {}	bài hát: {} — {}
+celular: {} · {}	điện thoại: {} · {}
+escuchando	đang nghe
+otra versión de la app de fábrica	phiên bản khác của ứng dụng gốc
+la app de fábrica no respondió	ứng dụng gốc không phản hồi
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	Nguồn âm thanh FYT: {} · trả lại sau cảnh báo: {} · {}
+Microntek: botón {}	Microntek: nút {}
+nFore: botón {}	nFore: nút {}
+Goodocom: botón {}	Goodocom: nút {}
+FYT: botón {}	FYT: nút {}
+Ocultar	Ẩn
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	Để hiện lại: Cài đặt → Cá nhân hóa → Cài đặt Halo
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	Tự động: dữ liệu động cơ khi kết nối máy quét OBD; nếu không, dữ liệu chuyến đi của bạn
+La app no se abrió en una ventana	Ứng dụng không mở trong một cửa sổ
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	Ứng dụng mở toàn màn hình. Có thể do ba lý do:\n\n• Ứng dụng đã mở từ trước. Đóng nó trong Ứng dụng gần đây rồi thử lại.\n• Chưa bật cửa sổ tự do. Bật trong tùy chọn nhà phát triển, sau đó tắt và bật lại màn hình.\n• Màn hình của bạn không hỗ trợ dù đã bật. Tùy thuộc vào nhà sản xuất và TN Launcher không thể thay đổi.\n\nBạn vẫn có thể dùng bản đồ TN Launcher trên màn hình chính và mở ứng dụng khác toàn màn hình.
+Ver cómo encenderlas	Xem cách bật
+Dejar el mapa de TN Launcher	Giữ bản đồ TN Launcher
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	Có kết nối nhưng màn hình không xác minh được tính bảo mật. Hầu như luôn do ngày bị sai. Màn hình của bạn báo: {}\n\nKiểm tra ngày, giờ và năm trong cài đặt của màn hình rồi thử lại. Bạn cũng có thể yêu cầu tệp giấy phép và chép qua USB.
+No encontramos compras	Không tìm thấy lượt mua nào
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	Google Play không có chủ đề nào đã mua bằng tài khoản đang dùng. Nếu bạn đã mua, hãy kiểm tra tài khoản, nhất là khi có nhiều tài khoản:\n\n1. Mở Play Store và chạm vào ảnh của bạn ở góc trên bên phải.\n2. Chọn tài khoản đã mua. Đó là email nhận hóa đơn từ Google.\n3. Quay lại TN Launcher và chạm «Khôi phục lượt mua» một lần nữa.\n\nNếu vẫn không hiện, hãy tắt và bật lại màn hình rồi thử lại.
+Abrir Play Store	Mở Play Store
+Volumen de Android: {} · fijo: {} · último toque: {}	Âm lượng Android: {} · cố định: {} · chạm cuối: {}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	Ứng dụng mở toàn màn hình dù cửa sổ tự do đã bật. Hãy thử theo thứ tự này:\n\n1. Tắt và bật lại màn hình. Sau khi bật cửa sổ tự do cần làm một lần.\n2. Đóng ứng dụng trong Ứng dụng gần đây rồi mở lại từ TN Launcher.\n3. Thử với một ứng dụng khác: một số ứng dụng không hỗ trợ cửa sổ.\n\nNếu không ứng dụng nào mở dạng cửa sổ, màn hình của bạn không hỗ trợ. Tùy thuộc vào nhà sản xuất và TN Launcher không thể thay đổi.
+¿Se ven las barras de Android?	Có đang hiện thanh của Android không?
+Al tener otra app en una ventana	Khi có ứng dụng khác trong một cửa sổ
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	Khi có ứng dụng khác trong cửa sổ, Android hiển thị thanh riêng và TN Launcher không phải lúc nào cũng ẩn được. Khi bỏ cửa sổ đi, thanh trên cùng (giờ và thông báo) sẽ tự ẩn.\n\nThanh có Quay lại, Trang chủ và Ứng dụng gần đây được ẩn trong Cài đặt → Hệ thống → «Ẩn thanh hệ thống». Một số màn hình luôn giữ cố định.
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	Lưu ý: để xem ứng dụng khác trong các thẻ cần Android 9 trở lên với cửa sổ tự do, và một số màn hình không hỗ trợ. Bản đồ và video của TN Launcher hoạt động trên mọi màn hình.
+Llenar el círculo con el ícono	Tô đầy vòng tròn bằng biểu tượng
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	Nền của biểu tượng chạm tới mép vòng tròn. Biểu tượng không có nền giữ nguyên
+Fuente del reproductor	Nguồn trình phát
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	Tự động: bài đang phát. Nếu chọn một ứng dụng, thẻ giữ bài của ứng dụng đó dù điện thoại gửi bài khác qua Bluetooth. Khi ứng dụng đó không có bài, vẫn ở chế độ tự động
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	Lưu ý: Android xóa bản sao này nếu bạn gỡ cài đặt TN Launcher. Trước khi gỡ, hãy dùng «Lưu bản sao» → «Chọn thư mục khác…»
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	Lưu ý: Android xóa thư mục này nếu bạn gỡ cài đặt TN Launcher. Nếu định gỡ, hãy lưu bản sao khác với «Chọn thư mục khác…» hoặc chép tệp này sang nơi khác.
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	Nếu bạn đã lưu trước khi cài lại TN Launcher, Android không hiển thị ở đây: hãy tìm trong thư mục TN Launcher của bộ nhớ hoặc trên USB
+Faltan temas por activar	Còn thiếu chủ đề cần kích hoạt
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	Cài đặt của bạn đã trở lại. Còn cần kích hoạt: {}.\n\nChúng được kích hoạt với ID {1} và màn hình này hiện có ID {2}. ID thay đổi sau khi khôi phục cài đặt gốc hoặc khi chuyển bản sao sang màn hình khác.\n\nHãy viết cho chúng tôi tại https://huuthitv95.github.io/TN-Launcher (Liên hệ) kèm cả hai ID để được kích hoạt lại miễn phí.
+ID de esta pantalla	ID của màn hình này
+Te lo pedimos si escribes por un tema que ya tenías	Chúng tôi hỏi ID nếu bạn viết về một chủ đề đã có trước đây
+Datos propios	Dữ liệu tùy chỉnh
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	Nâng cao: thêm dữ liệu của dòng xe (hộp số, bình nhiên liệu…) hoặc nhập danh sách Torque Pro
+En pausa	Tạm dừng
+Volver a intentar	Thử lại
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	Máy quét mất kết nối hai lần khi đọc dữ liệu nên TN Launcher đã tạm dừng. Mọi thứ khác vẫn hoạt động
+Tus datos	Dữ liệu của bạn
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	Cũng hiển thị trong bảng điều khiển xe, trong «Dữ liệu trực tiếp» và, nếu bạn chọn, trên thanh trên cùng. Để nhận cảnh báo, chạm vào dữ liệu rồi chọn «Cảnh báo»
+Agregar un dato	Thêm một dữ liệu
+Con su cabecera, su PID y su fórmula	Với tiêu đề, PID và công thức
+Importar una lista de Torque Pro	Nhập danh sách Torque Pro
+Un archivo .csv de la memoria o de una USB	Tệp .csv trong bộ nhớ hoặc trên USB
+Agregar ejemplos	Thêm ví dụ
+Cuatro datos que contesta el auto simulado, para conocer la función	Bốn dữ liệu mà xe mô phỏng trả lời, để bạn làm quen với tính năng
+Eliminar todos	Xóa tất cả
+Qué son y de dónde salen	Chúng là gì và từ đâu tới
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher chỉ đọc: không bao giờ thay đổi gì trên xe
+Buscando listas…	Đang tìm danh sách…
+No se encontró ninguna lista	Không tìm thấy danh sách nào
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Chép tệp .csv của Torque Pro vào bộ nhớ của màn hình hoặc vào USB rồi thử lại.
+Elige la lista	Chọn danh sách
+Sin aviso	Không có cảnh báo
+Quitar los avisos	Bỏ các cảnh báo
+Revisa el dato	Kiểm tra dữ liệu
+Cabecera (computador)	Tiêu đề (máy tính)
+General	Chung
+Fórmula	Công thức
+Mínimo	Tối thiểu
+Máximo	Tối đa
+Leerlo	Đọc dữ liệu
+Eliminar	Xóa
+Ya hay {} encendidos: apaga uno primero	Đã bật {} dữ liệu: hãy tắt một cái trước
+PID (en hexadecimal)	PID (dạng thập lục phân)
+Aceite de la caja	Dầu hộp số
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = động cơ · 7E1 = hộp số · trống = chung
+21D9 o 221E1C	21D9 hoặc 221E1C
+El máximo tiene que ser mayor que el mínimo	Giá trị tối đa phải lớn hơn tối thiểu
+Ya hay {} datos guardados: elimina alguno	Đã lưu {} dữ liệu: hãy xóa bớt
+Quedó guardado, pero apagado: ya hay {} encendidos	Đã lưu nhưng đang tắt: đã bật {} dữ liệu
+¿Eliminar este dato?	Xóa dữ liệu này?
+¿Eliminar todos tus datos?	Xóa tất cả dữ liệu của bạn?
+Se borran de esta pantalla. En el auto no cambia nada.	Các dữ liệu này bị xóa khỏi màn hình này. Trên xe không thay đổi gì.
+Preguntándole al auto…	Đang hỏi xe…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	Ngoài khoảng tối thiểu và tối đa bạn đặt: hãy kiểm tra công thức
+El auto contestó. Falta la fórmula	Xe đã trả lời. Chưa có công thức
+Respuesta	Trả lời
+El auto contestó	Xe đã trả lời
+No salió el dato	Không có dữ liệu trả về
+El escáner no contestó a tiempo. Vuelve a intentarlo	Máy quét không trả lời kịp thời. Hãy thử lại
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	Tệp này không phải danh sách Torque Pro. Phải là .csv có các cột Name, ModeAndPID và Equation.
+Datos agregados: {}	Đã thêm dữ liệu: {}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	Để ở trạng thái tắt: hãy bật những cái bạn muốn xem, tối đa {} cùng lúc.
+No se agregaron porque pueden cambiar algo en el auto: {}	Không thêm được vì có thể thay đổi gì đó trên xe: {}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	Không thêm được vì TN Launcher không hiểu mã hoặc công thức: {}
+Ya los tenías: {}	Bạn đã có sẵn: {}
+Lista de Torque Pro	Danh sách Torque Pro
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	Ngoài các dữ liệu chuẩn, nhiều xe còn cung cấp các giá trị tùy theo hãng và dòng xe: nhiệt độ hộp số tự động, số lít trong bình nhiên liệu, áp suất tăng áp…\n\nĐể đọc một giá trị cần tiêu đề (máy tính), PID và công thức. Các chủ xe khác đăng trên diễn đàn của dòng xe, thường dưới dạng danh sách Torque Pro (.csv): bạn có thể nhập ở đây.\n\n1. Thêm dữ liệu hoặc nhập danh sách.\n2. Chạm vào dữ liệu rồi chọn «Thử» khi máy đang chạy.\n3. So sánh với máy quét khác hoặc với giá trị hợp lý: công thức của dòng xe khác có thể cho số sai.\n\nTN Launcher chỉ đọc. Các mã có thể thay đổi gì đó trên xe không được gửi.
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	Máy quét này không cho dùng tiêu đề đó (xảy ra với một số ELM327 rất cơ bản)
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	Xe này không dùng CAN: ở đây chỉ đọc được dữ liệu tùy chỉnh không có tiêu đề
+Este auto usa cabeceras de 29 bits, como 18DA10F1	Xe này dùng tiêu đề 29 bit, như 18DA10F1
+Este auto usa cabeceras de 3 cifras, como 7E0	Xe này dùng tiêu đề 3 chữ số, như 7E0
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	Máy quét này không trở lại đúng chế độ đọc thường sau khi dùng tiêu đề đó nên TN Launcher không dùng
+El escáner no volvió a la lectura normal	Máy quét không trở lại chế độ đọc thường
+Se cortó la conexión con el escáner al pedir este dato	Mất kết nối với máy quét khi yêu cầu dữ liệu này
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	PID phải dạng thập lục phân: 4 chữ số (21D9) hoặc 6 (221E1C)
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	Mã này có thể thay đổi gì đó trên xe. TN Launcher chỉ đọc nên không gửi
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	Tiêu đề phải là tiêu đề chẩn đoán: 3 chữ số (7E1) hoặc, với xe 29 bit, 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	Xe không có dữ liệu này (đã từ chối)
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	Xe không trả lời. Kiểm tra tiêu đề và PID, và đảm bảo máy đang nổ
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	Không hiểu công thức. Ví dụ: A*256+B hoặc (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher chưa hiểu hàm Torque này: {}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	Công thức dùng {}, nhưng câu trả lời của xe không có nhiều byte đó
+La fórmula no da un número con esta respuesta	Công thức không ra số với câu trả lời này
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	Dùng {} miễn phí trong {1} phút. Không tính phí và không cần thêm thẻ.
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	Mỗi chủ đề được thử một lần và phút chỉ tính khi màn hình bật. Khi hết hạn, chủ đề bạn đang dùng sẽ trở lại; nếu đang lái, sẽ đổi khi xe dừng lại.
+Si empiezas, se termina la prueba de {}.	Nếu bắt đầu, phiên dùng thử của {} sẽ kết thúc.
+Empezar la prueba	Bắt đầu dùng thử
+¿Quieres probarlo antes?	Bạn muốn thử trước không?
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	Bạn đã thử {} trên thiết bị này. Phiên dùng thử miễn phí chỉ một lần cho mỗi chủ đề.
+¿Vas a usar TN Launcher en tu carro?	Bạn sẽ dùng TN Launcher trên xe của mình phải không?
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher được làm cho màn hình Android trên xe. Cũng dùng được với máy tính bảng hoặc điện thoại cũ, gắn cố định trên bảng tap-lô theo chiều ngang.\n\nNếu xe có màn hình Android, hãy cài ở đó để dùng tốt nhất.
+Usarla en este equipo	Dùng trên thiết bị này
+Cómo instalarla en mi pantalla	Cách cài lên màn hình xe
+Instalar TN Launcher en la pantalla del carro	Cài TN Launcher lên màn hình xe
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. Trên màn hình xe, mở Google Play và tìm «TN Launcher».\n2. Cài đặt rồi chọn làm màn hình chính.\n3. Nếu bạn đã mua chủ đề, đăng nhập bằng cùng tài khoản Google và chạm «Khôi phục lượt mua».\n\nHướng dẫn đầy đủ tại https://huuthitv95.github.io/TN-Launcher.
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. Trên màn hình xe, mở https://huuthitv95.github.io/TN-Launcher và tải TN Launcher. Bạn cũng có thể tải tại đây rồi chép tệp qua USB.\n2. Mở tệp để cài đặt. Hoạt động từ Android 4.1.\n3. Chọn TN Launcher làm màn hình chính.
+Mostrar el saludo	Hiển thị lời chào
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	«Chào buổi sáng» và tên của bạn, ở phía trên màn hình chính
+{} no muestra el saludo	{} không hiển thị lời chào
+Recorridos y puntos	Đường đi và điểm
+Agregar un archivo	Thêm tệp
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	GPX, KML, KMZ hoặc GeoJSON, từ bộ nhớ hoặc USB: hiển thị trên bản đồ màn hình chính
+Puntos: {}	Điểm: {}
+El archivo no tiene recorridos ni puntos	Tệp không có đường đi hay điểm nào
+El archivo es muy grande para esta pantalla	Tệp quá lớn cho màn hình này
+Buscando recorridos…	Đang tìm đường đi…
+No se encontró ningún recorrido	Không tìm thấy đường đi nào
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Chép tệp .gpx, .kml, .kmz hoặc .geojson vào bộ nhớ của màn hình hoặc vào USB rồi thử lại.
+Elige el recorrido	Chọn đường đi
+Ya hay {} archivos: quita uno primero	Đã có {} tệp: hãy bỏ một tệp trước
+Ver en el mapa	Xem trên bản đồ
+Mostrar en el mapa	Hiển thị trên bản đồ
+Ir al inicio del recorrido	Đi tới đầu đường đi
+Ir a un punto…	Đi tới một điểm…
+Punto {}	Điểm {}
+Recorrido agregado: {}	Đã thêm đường đi: {}
+Leyendo el archivo…	Đang đọc tệp…
+¿Quitar este recorrido?	Bỏ đường đi này?
+Espera a que el mapa encuentre tu ubicación	Đợi bản đồ xác định vị trí của bạn
+Gigante	Khổng lồ
+Ubicación por internet · aproximada	Vị trí qua internet · tương đối
+Sin GPS	Không có GPS
+¿Dónde quieres ver la ruta?	Bạn muốn xem tuyến đường ở đâu?
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	Trên bản đồ của TN Launcher, tuyến đường hiện ngay tại đây. Với ứng dụng khác sẽ mở Google Maps, Waze hoặc tương tự.\n\nBạn có thể đổi sau trong Cài đặt → Bản đồ và thời tiết.
+En otra app	Trong một ứng dụng khác
+¿Qué no funciona?	Có gì không hoạt động?
+La música no aparece o los botones no responden	Nhạc không hiện hoặc nút không phản hồi
+El mapa o la velocidad no funcionan	Bản đồ hoặc tốc độ không hoạt động
+Otra cosa	Khác
+TN Launcher puede leer la canción de tus apps	TN Launcher có thể đọc bài hát từ các ứng dụng của bạn
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	TN Launcher không có quyền đọc bài hát. Chạm để cấp quyền
+Hay música sonando	Đang có nhạc phát
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	Không phát hiện nhạc. Hãy phát một bài, đổi bài một lần rồi quay lại đây
+La fuente del reproductor está en automática	Nguồn trình phát đang ở chế độ tự động
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	Trình phát đang cố định vào một ứng dụng. Chạm để đặt về tự động
+TN Launcher tiene permiso de ubicación	TN Launcher đã có quyền truy cập vị trí
+Falta el permiso de ubicación. Toca para darlo	Chưa có quyền truy cập vị trí. Chạm để cấp quyền
+La ubicación de la pantalla está encendida	Vị trí của màn hình đang bật
+La ubicación de la pantalla está apagada. Toca para encenderla	Vị trí của màn hình đang tắt. Chạm để bật
+La ubicación por internet está encendida	Vị trí qua internet đang bật
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	Vị trí qua internet đang tắt. Chạm rồi chọn «Độ chính xác cao» nếu màn hình có tùy chọn này
+El GPS de la pantalla funciona	GPS của màn hình hoạt động
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	GPS chưa có tín hiệu. Đưa xe ra chỗ trống thoáng 5 phút; nếu vẫn vậy, hãy kiểm tra anten GPS
+El mapa en vivo está encendido	Bản đồ trực tiếp đang bật
+El mapa en vivo está apagado. Toca para abrir sus ajustes	Bản đồ trực tiếp đang tắt. Chạm để mở cài đặt
+Revisa esto primero	Hãy kiểm tra trước những mục này
+Sigue sin funcionar	Vẫn chưa hoạt động
+Ya funciona	Đã hoạt động rồi
+Enviar el reporte desde tu celular	Gửi báo cáo từ điện thoại của bạn
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	Lưu tệp bằng «Xuất ứng dụng Bluetooth gốc của nhà máy», chụp ảnh Chẩn đoán trình phát rồi tải lên trang này:
+Toma fotos del diagnóstico y súbelas en esta página:	Chụp ảnh chẩn đoán rồi tải lên trang này:
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	Gửi tới đội ngũ TN Launcher: chẩn đoán, dòng màn hình của bạn và nội dung bạn viết tại đây. Không gửi vị trí, danh bạ hay bất cứ thứ gì từ điện thoại của bạn.
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	Cả các ứng dụng Bluetooth, nhạc và radio gốc của nhà máy, để học cách đọc chúng
+¿Qué pasa? Marca y modelo del carro o la pantalla	Chuyện gì xảy ra? Hãng và dòng xe hoặc màn hình
+Tu correo o usuario, para responderte (opcional)	Email hoặc tên người dùng để chúng tôi phản hồi (không bắt buộc)
+Enviar reporte	Gửi báo cáo
+Enviar	Gửi
+Enviando… no apagues la pantalla	Đang gửi… đừng tắt màn hình
+Enviando…	Đang gửi…
+Ya enviaste varios reportes hoy. Inténtalo mañana	Bạn đã gửi nhiều báo cáo trong hôm nay. Hãy thử lại ngày mai
+No se pudo enviar. Revisa el internet de la pantalla	Không gửi được. Kiểm tra kết nối internet của màn hình
+¡Gracias! Reporte enviado	Cảm ơn! Đã gửi báo cáo
+Tu número de reporte es	Mã báo cáo của bạn là
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	Kiểm tra phản hồi tại https://huuthitv95.github.io/TN-Launcher/reporte với mã này.
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	Không tải được tệp lên, nhưng chẩn đoán đã gửi tới.
+¿No aparece la música?	Không thấy nhạc?
+Revisa qué falta y, si sigue igual, envía el reporte	Kiểm tra những gì còn thiếu và nếu vẫn vậy, hãy gửi báo cáo
+¿El mapa o la velocidad no funcionan?	Bản đồ hoặc tốc độ không hoạt động?
+Ayuda y reportes	Trợ giúp và báo cáo

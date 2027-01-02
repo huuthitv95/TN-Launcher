@@ -27,7 +27,7 @@ import java.util.List;
  * - los mapas, las copias y los videos de otra carpeta o de una USB se eligen con el selector de Android (SAF) y
  *   TN Launcher guarda el permiso de esa carpeta o ese archivo (takePersistableUriPermission);
  * - las fotos (foto del vehículo, fondo de Mirage, íconos) salen del selector de fotos de Android;
- * - TN-Launcher/ y TNL-Diag/ van dentro de Download/ (Android 11+ deja crear archivos ahí sin permisos);
+ * - TN Launcher/ y TNL-Diag/ van dentro de Download/ (Android 11+ deja crear archivos ahí sin permisos);
  * - los mapas que descarga van a la carpeta propia de TN Launcher (Android/data/…), que se lee sin permisos.
  *
  * Solo se usa con {@link Canal#PLAY}: los llamados van detrás de «Canal.PLAY &&», que el compilador quita de la
@@ -44,7 +44,7 @@ final class Store {
     static boolean saf() { return Canal.PLAY && Build.VERSION.SDK_INT >= 30; }
 
     /**
-     * Dónde van las carpetas TN-Launcher/ (copias) y TNL-Diag/ (diagnóstico): la raíz de la memoria; en la versión Play
+     * Dónde van las carpetas TN Launcher/ (copias) y TNL-Diag/ (diagnóstico): la raíz de la memoria; en la versión Play
      * con Android 11+, Download/ (es la única carpeta a la vista donde una app puede crear archivos sin permisos).
      */
     static File root() {

@@ -125,9 +125,9 @@ final class LinkServer {
             WifiManager wm = (WifiManager) app.getSystemService(Context.WIFI_SERVICE);
             if (wm != null) { mlock = wm.createMulticastLock("TN Launcher Link"); mlock.setReferenceCounted(false); mlock.acquire(); }
         } catch (Throwable ignored) { }
-        thread("TNLinkUdp", new Runnable() { public void run() { udpLoop(); } });
-        thread("TNLinkBeacon", new Runnable() { public void run() { beaconLoop(); } });
-        thread("TNLinkTcp", new Runnable() { public void run() { acceptLoop(); } });
+        thread("TN-Launcher-LinkUdp", new Runnable() { public void run() { udpLoop(); } });
+        thread("TN-Launcher-LinkBeacon", new Runnable() { public void run() { beaconLoop(); } });
+        thread("TN-Launcher-LinkTcp", new Runnable() { public void run() { acceptLoop(); } });
         changed();
     }
 
@@ -229,7 +229,7 @@ final class LinkServer {
 
     private void session(final Socket c) {
         sock = c;
-        thread("TNLinkSession", new Runnable() { public void run() {
+        thread("TN-Launcher-LinkSession", new Runnable() { public void run() {
             try {
                 c.setTcpNoDelay(true);
                 c.setSoTimeout(9000);
@@ -278,7 +278,7 @@ final class LinkServer {
                 Guard.log("Link: conectado " + device + " (" + appVer + ")" + (touchCapable ? " con control táctil" : ""));
                 main.post(new Runnable() { public void run() { if (listener != null) { listener.onLinkChanged(); listener.onLinkConnected(); } } });
                 sendView();
-                thread("TNLinkPing", new Runnable() { public void run() { pingLoop(c); } });
+                thread("TN-Launcher-LinkPing", new Runnable() { public void run() { pingLoop(c); } });
                 // 3) video
                 while (running && sock == c) {
                     Link.Msg m = Link.read(in);
@@ -356,7 +356,7 @@ final class LinkServer {
 
     /** Termina la sesión desde la pantalla (botón «Desconectar»). */
     void disconnect() {
-        thread("TNLinkBye", new Runnable() { public void run() { closeSession(true); } });
+        thread("TN-Launcher-LinkBye", new Runnable() { public void run() { closeSession(true); } });
     }
 
     private int[] screenPx() {
@@ -405,7 +405,7 @@ final class LinkServer {
                 Guard.log("Link: el decodificador no aceptó " + cfgW + "×" + cfgH + ": " + t);
                 decError = cfgW + "×" + cfgH + " · " + (t.getMessage() != null ? t.getMessage() : t.toString());
                 final int w = cfgW, h = cfgH;
-                thread("TNLinkFail", new Runnable() { public void run() {
+                thread("TN-Launcher-LinkFail", new Runnable() { public void run() {
                     try { Link.write(out, Link.DEC_FAIL, Link.u16pair(w, h)); } catch (Throwable ignored) { }
                 }});
                 return;
@@ -431,12 +431,12 @@ final class LinkServer {
             rateIdx++;
             final int f = RATES[rateIdx];
             Guard.log("Link: la pantalla no alcanza (" + why + "), se piden " + f + " cuadros por segundo");
-            thread("TNLinkFps", new Runnable() { public void run() {
+            thread("TN-Launcher-LinkFps", new Runnable() { public void run() {
                 try { Link.write(o, Link.FPS, new byte[]{(byte) f}); } catch (Throwable ignored) { }
             }});
         } else if (Math.max(w, h) > 480) {
             Guard.log("Link: la pantalla no alcanza con " + w + "×" + h + " a " + RATES[rateIdx] + " fps (" + why + "), se pide un video más pequeño");
-            thread("TNLinkSlow", new Runnable() { public void run() {
+            thread("TN-Launcher-LinkSlow", new Runnable() { public void run() {
                 try { Link.write(o, Link.DEC_FAIL, Link.u16pair(w, h)); } catch (Throwable ignored) { }
             }});
         }
@@ -455,7 +455,7 @@ final class LinkServer {
         rateIdx--;
         final int f = RATES[rateIdx];
         Guard.log("Link: la pantalla va al día, se suben a " + f + " cuadros por segundo");
-        thread("TNLinkFps", new Runnable() { public void run() {
+        thread("TN-Launcher-LinkFps", new Runnable() { public void run() {
             try { Link.write(o, Link.FPS, new byte[]{(byte) f}); } catch (Throwable ignored) { }
         }});
         changed();
@@ -479,7 +479,7 @@ final class LinkServer {
 
     /** r5: el decodificador no se pudo vaciar: se cierra y se abre otro con la misma configuración. */
     private void restartDecoder() {
-        thread("TNLinkRestart", new Runnable() { public void run() {
+        thread("TN-Launcher-LinkRestart", new Runnable() { public void run() {
             synchronized (lock) { if (dec != null) { dec.release(); dec = null; } }
             openDecoder();
         }});
@@ -505,7 +505,7 @@ final class LinkServer {
         lastKeyAsk = now;
         final OutputStream o = out;
         if (o == null || state != CONNECTED) return;
-        thread("TNLinkKey", new Runnable() { public void run() {
+        thread("TN-Launcher-LinkKey", new Runnable() { public void run() {
             try { Link.write(o, Link.KEYFRAME, null); } catch (Throwable ignored) { }
         }});
     }
@@ -518,7 +518,7 @@ final class LinkServer {
         // 2.53: en fila y con el estado del momento de escribir. Antes cada aviso llevaba el suyo en un hilo aparte: al ampliar
         // el panel («escondido» y enseguida «a la vista») podían llegar al revés, el celular dejaba de mandar video y la
         // pantalla se quedaba en «Conectando…» hasta cerrarlo (visto en la regresión, Android 14).
-        thread("TNLinkView", new Runnable() { public void run() {
+        thread("TN-Launcher-LinkView", new Runnable() { public void run() {
             synchronized (viewLock) {
                 try { Link.write(o, Link.VIEW, new byte[]{(byte) (showing ? 1 : 0)}); } catch (Throwable ignored) { }
             }
@@ -603,7 +603,7 @@ final class LinkServer {
     private Handler ctlHandler() {
         synchronized (tlock) {
             if (ctl == null && running) {
-                ctlThread = new HandlerThread("TNLinkCtl", android.os.Process.THREAD_PRIORITY_DISPLAY);
+                ctlThread = new HandlerThread("TN-Launcher-LinkCtl", android.os.Process.THREAD_PRIORITY_DISPLAY);
                 ctlThread.start();
                 ctl = new Handler(ctlThread.getLooper());
             }

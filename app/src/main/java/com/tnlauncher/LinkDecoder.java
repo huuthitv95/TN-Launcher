@@ -124,7 +124,7 @@ final class LinkDecoder {
         } else config = null;
         codec = c;
         inputs = c.getInputBuffers();
-        out = new Thread(new Runnable() { public void run() { drain(); } }, "TNLinkOut");
+        out = new Thread(new Runnable() { public void run() { drain(); } }, "TN-Launcher-LinkOut");
         out.start();
     }
 

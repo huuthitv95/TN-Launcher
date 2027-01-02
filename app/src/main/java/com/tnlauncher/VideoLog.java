@@ -66,7 +66,7 @@ final class VideoLog {
         String line = new java.text.SimpleDateFormat("HH:mm:ss", Locale.US).format(new java.util.Date()) + "  " + s;
         LINES.add(line);
         while (LINES.size() > KEEP) LINES.removeFirst();
-        android.util.Log.i("TNVideo", s);
+        android.util.Log.i("TN LauncherVideo", s);
         final String l = line;
         try { IO.execute(new Runnable() { public void run() { save(l); } }); } catch (Throwable ignored) { }
     }

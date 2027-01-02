@@ -90,7 +90,7 @@ go mapa-3d:1 2; go rumbo:1 6; mover 10; sleep 6; shot e01-calle-photon
 mover 10; sleep 8; shot e02-calle-photon-2
 go mapa-diag 4; shot e03-diag
 adb shell input keyevent 4; sleep 2
-adb logcat -d -s TNL-Mapa 2>/dev/null > $OUT/calles.txt
+adb logcat -d -s TN LauncherMapa 2>/dev/null > $OUT/calles.txt
 adb logcat -d 2>/dev/null | grep -E "FATAL EXCEPTION|AndroidRuntime|CIERRE" -A12 > $OUT/logcat-fallos.txt
 adb shell cat /sdcard/TNL-Diag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
 echo "listo"

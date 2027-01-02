@@ -107,7 +107,7 @@ One each. Any version counts. Code is for Google Play (Android 6+), expires Jan 
 🎁 Regalo 20 códigos del tema Carbono {TK} Uno por persona. Sirve la foto con cualquier versión de TN Launcher, con el carro quieto. El código es para TN Launcher de Google Play y vence el 31 de enero de 2027.
 
 #TN Launcher #AndroidAuto #carros #pantallaandroid #tecnologia"""),
-("Primer comentario (déjalo fijado)","""Descarga: https://huuthitv95.github.io/TN-Launcher/ o busca TN Launcher en Google Play 📲 tnlauncher punto com NO es nuestra.""")]),
+("Primer comentario (déjalo fijado)","""Descarga: https://huuthitv95.github.io/TN-Launcher o busca TN Launcher en Google Play 📲 tnlauncher punto com NO es nuestra.""")]),
 ("testers","Mensaje para los testers","",[("Asunto","TN Launcher ya está en Google Play, gracias a ustedes / TN Launcher is live, thanks to you"),
 ("Correo al grupo",f"""Hola a todos:
 

@@ -24,7 +24,6 @@ public class TB extends AlertDialog.Builder {
     View view;
     boolean cancelable = true, translate = true, diag, wide;
     DialogInterface.OnCancelListener onCancel;
-    DialogInterface.OnDismissListener onDismiss;
 
     public TB(Context c, int theme) { super(c, theme); ctx = c; this.theme = theme; }
 
@@ -53,7 +52,6 @@ public class TB extends AlertDialog.Builder {
     @Override public TB setCustomTitle(View v) { customTitle = v; return this; }
     @Override public TB setCancelable(boolean c) { cancelable = c; return this; }
     @Override public TB setOnCancelListener(DialogInterface.OnCancelListener l) { onCancel = l; return this; }
-    @Override public TB setOnDismissListener(DialogInterface.OnDismissListener l) { onDismiss = l; return this; }
 
     @Override public AlertDialog create() { return new Dlg(this); }
     @Override public AlertDialog show() {

@@ -1766,8 +1766,6 @@ Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	What t
 Desbloquear	Unlock
 Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Unlocks with a donation. Every TN Launcher feature stays free.
 Desbloqueado en esta pantalla. ¡Gracias por tu donación!	Unlocked on this screen. Thanks for your donation!
-Prueba: volver a aplicar sin código	Test: apply without a code again
-Prueba: desbloquear como en la versión normal	Test: unlock like the regular version
 1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. Donate 5 USD on Ko-fi: scan the code with your phone or go to {}.
 2. En el mensaje de la donación escribe el ID de esta pantalla:	2. In the donation message, write this screen's ID:
 3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. We'll send you a code TNL-XXXX-XXXX, usually the same day. Enter it under “I have a code”.
@@ -2125,7 +2123,6 @@ Restaurar compras	Restore purchases
 Pago pendiente	Payment pending
 {} es tuyo. Gracias por apoyar TN Launcher.	{} is yours. Thanks for supporting TN Launcher.
 Buscando tus compras en Google Play…	Looking for your purchases on Google Play…
-No encontramos temas comprados con esta cuenta de Google.	We didn't find any themes bought with this Google account.
 Listo: tienes 1 tema comprado.	Done: you have 1 theme purchased.
 Listo: tienes {} temas comprados.	Done: you have {} themes purchased.
 Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	This theme isn't on sale on Google Play yet. Try again later.
@@ -2140,7 +2137,7 @@ Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit�
 Ver la página	View the page
 Descárgala e instálala en esta pantalla.	Download it and install it on this screen.
 Guarda información de las apps de audio en la carpeta Download	Saves information about the audio apps in the Download folder
-Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Every time you change something, a copy is updated in the Download/TN-Launcher folder
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	Every time you change something, a copy is updated in the Download/TN Launcher folder
 Estado de la luz del motor y monitores	Check-engine light and monitor status
 Estado del sistema de combustible	Fuel system status
 Carga del motor (%)	Engine load (%)
@@ -2413,7 +2410,7 @@ Esperando datos del escáner	Waiting for scanner data
 En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	In the top bar of any theme. Tap them to open the vehicle panel
 Botón en la barra	Button in the bar
 Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	Next to Wi-Fi: tap it to show or hide the data; hold it to come here
-Datos (hasta 4)	Readings (up to 4)
+Datos (hasta 8)	Readings (up to 8)
 Lugar {}	Position {}
 Ya hay {}: quita uno para elegir este	There are already {}: remove one to pick this
 Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	They appear in the order you pick them. If they don't all fit on your screen at once, they take turns every few seconds
@@ -2522,6 +2519,257 @@ Se cortó la conexión con el cable USB	The connection with the USB cable was lo
 El escáner no contesta: revisa que esté encendido y cerca	The scanner isn't answering: check that it's on and nearby
 No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	Couldn't connect to the scanner: check that the unit is on its Wi-Fi network
 Se cortó la conexión con el escáner	The connection with the scanner was lost
+# 2.56.1: música de fábrica NWD (diagnóstico)
+Música de fábrica NWD: {}	NWD factory music: {}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	time events: {} · buttons sent: {} · file: {}
+avisos que no se pudieron leer: {}	events that couldn't be read: {}
+NWD: botón {} a la música de fábrica	NWD: {} button to the factory music app
+NWD: error {}	NWD: error {}
+con carátula	with cover art
+sin carátula	no cover art
+no se pudo leer ({})	couldn't be read ({})
+Recorrido	Distance
+En marcha	Driving time
+Promedio	Average
+Altitud	Altitude
+Tu viaje	Your trip
+Tu viaje (GPS)	Your trip (GPS)
+Motor (escáner OBD)	Engine (OBD scanner)
+Poner el viaje en cero	Reset the trip
+Datos del inicio	Home screen data
+Ajustes de TN Launcher	TN Launcher settings
+Ajustes de la pantalla (Android)	Head unit settings (Android)
+Ajustar	Adjust
+Según la hora	By time of day
+Día	Day
+Tarde	Evening
+Noche	Night
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	By time of day: day, evening (also at dawn) and night. If you also set Appearance → Mode to Auto, it turns light during the day
+Esconder las tarjetas	Hide the cards
+Hacia dónde se van	Which way they go
+Hacia abajo	Downwards
+Hacia arriba	Upwards
+¿Qué abrimos aquí?	What should we open here?
+Mostrar u ocultar	Show or hide
+Mostrar u ocultar las dos	Show or hide both
+Cambiar de lado	Switch sides
+Una sobre otra	One above the other
+En esta pantalla no caben dos apps una sobre otra	Two apps one above the other don’t fit on this screen
+Con {} eliges desde la barra qué va en cada tarjeta	With {} you choose from the bar what goes in each card
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	Opening another app in a card requires Android 9 or newer. You can put the TN Launcher map or videos here
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	To be able to move and hide it, close the app in Recents and open it again from TN Launcher
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	Two apps at once, each in its own card: from the bar you choose which one goes on each side, show them, hide them, switch sides or put one above the other. A card can also hold the TN Launcher map or the videos in your storage. Without cards you get a clean dashboard: the ring speedometer lit in your color, the time in dots, your trip or engine data, your maintenance and the music, over a gradient that changes by day, evening and night. Apps in cards require Android 9 or newer with free-form windows; on other head units, the cards show the TN Launcher map and videos.
+Video	Video
+Botón de navegación en la barra	Navigation button in the bar
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	The first one in the bar. Without it, you navigate with “Go to…” on the map
+Bluetooth de la pantalla ({}): {}	Head unit Bluetooth ({}): {}
+avisos: {} · botones enviados: {}	events: {} · buttons sent: {}
+último aviso: hace {} s	last event: {} s ago
+canción: {} — {}	song: {} — {}
+celular: {} · {}	phone: {} · {}
+escuchando	listening
+otra versión de la app de fábrica	different version of the factory app
+la app de fábrica no respondió	the factory app did not respond
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	FYT sound source: {} · given back after an alert: {} · {}
+Microntek: botón {}	Microntek: {} button
+nFore: botón {}	nFore: {} button
+Goodocom: botón {}	Goodocom: {} button
+FYT: botón {}	FYT: {} button
+# 2.59: arreglos de casos reales
+Ocultar	Hide
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	To see it again: Settings → Personalization → Halo settings
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	Automatic: engine data when the OBD scanner is connected; otherwise, your trip
+La app no se abrió en una ventana	The app didn't open in a window
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	It opened in full screen. There are three possible reasons:\n\n• It was already open. Close it in Recents and try again.\n• Free-form windows are off. You turn them on in the developer options, and then restart the head unit.\n• Your head unit doesn't allow them even if you turn them on. That depends on the manufacturer and TN Launcher can't change it.\n\nYou can keep using the TN Launcher map on the home screen and open the other app in full screen.
+Ver cómo encenderlas	See how to turn them on
+Dejar el mapa de TN Launcher	Keep the TN Launcher map
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	There is a connection, but the head unit couldn't check that it is secure. This is almost always because the date is wrong. Your head unit says: {}\n\nCheck the date, time and year in the head unit's settings and try again. You can also ask for the license file and copy it via USB.
+No encontramos compras	No purchases found
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	Google Play has no themes bought with the account it is using right now. If you already bought one, check the account, especially if you have more than one:\n\n1. Open Play Store and tap your photo at the top right.\n2. Choose the account you bought it with. It's the email address where you got Google's receipt.\n3. Come back to TN Launcher and tap “Restore purchases” again.\n\nIf it still doesn't show up, restart the head unit and try again.
+Abrir Play Store	Open Play Store
+Volumen de Android: {} · fijo: {} · último toque: {}	Android volume: {} · fixed: {} · last tap: {}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	It opened full screen even though free-form windows are on. Try this, in order:\n\n1. Turn the screen off and on. It is needed once after turning on free-form windows.\n2. Close the app in Recents and open it again from TN Launcher.\n3. Try another app: some do not accept windows.\n\nIf none of them opens in a window, your screen does not allow it. That depends on the manufacturer and TN Launcher cannot change it.
+¿Se ven las barras de Android?	Are Android's bars showing?
+Al tener otra app en una ventana	When another app is in a window
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	While another app is in a window, Android shows its own bars and TN Launcher can't always hide them. When you remove the window, the top one (time and notifications) hides by itself.\n\nThe bar with Back, Home and Recents is hidden in Settings → System → “Hide the system bar”. Some screens keep it fixed.
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	Note: to see other apps in the cards you need Android 9 or newer with free-form windows, and some screens do not allow them. The TN Launcher map and videos work on every screen.
+Llenar el círculo con el ícono	Fill the circle with the icon
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	The icon's background reaches the edge of the circle. Icons without a background stay the same
+Fuente del reproductor	Player source
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	Automatic: whatever is playing. If you choose an app, the card keeps that app's song even if the phone sends another one over Bluetooth. While that app has no song, it stays automatic
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	Note: Android deletes this backup if you uninstall TN Launcher. Before uninstalling, use “Save a backup” → “Choose another folder…”
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	Note: Android deletes that folder if you uninstall TN Launcher. If you are going to uninstall it, save another backup with “Choose another folder…” or copy this file somewhere else.
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	If you saved it before reinstalling TN Launcher, Android doesn't show it here: look in the TN Launcher folder of the storage or on your USB drive
+Faltan temas por activar	Some themes still need activating
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	Your settings are back. Still to activate: {}.\n\nThey were activated with ID {1} and this screen now has ID {2}. The ID changes after a factory reset or when you move the backup to another screen.\n\nWrite to us at https://huuthitv95.github.io/TN-Launcher (Contact) with both IDs and we will activate them again at no cost.
+ID de esta pantalla	This screen's ID
+Te lo pedimos si escribes por un tema que ya tenías	We ask for it if you write about a theme you already had
+# 2.61: datos propios del OBD (#152)
+Datos propios	Custom data
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	Advanced: add the ones for your make (gearbox, tank…) or import a Torque Pro list
+En pausa	Paused
+Volver a intentar	Try again
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	The scanner disconnected twice while reading your data, so TN Launcher paused it. Everything else keeps working
+Tus datos	Your data
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	They also appear in the vehicle panel, in “Live data” and, if you choose them, in the top bar. To get an alert from one, tap it and choose “Alerts”
+Agregar un dato	Add a value
+Con su cabecera, su PID y su fórmula	With its header, its PID and its formula
+Importar una lista de Torque Pro	Import a Torque Pro list
+Un archivo .csv de la memoria o de una USB	A .csv file from storage or a USB drive
+Agregar ejemplos	Add examples
+Cuatro datos que contesta el auto simulado, para conocer la función	Four values the simulated car answers, to get to know the feature
+Eliminar todos	Delete all
+Qué son y de dónde salen	What they are and where they come from
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher only reads: it never changes anything in the car
+Buscando listas…	Looking for lists…
+No se encontró ninguna lista	No list was found
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Copy the Torque Pro .csv file to the screen's storage or a USB drive and try again.
+Elige la lista	Choose the list
+Sin aviso	No alert
+Quitar los avisos	Remove the alerts
+Revisa el dato	Check the value
+Cabecera (computador)	Header (computer)
+General	General
+Fórmula	Formula
+Mínimo	Minimum
+Máximo	Maximum
+Leerlo	Read it
+Eliminar	Delete
+Ya hay {} encendidos: apaga uno primero	{} are already on: turn one off first
+PID (en hexadecimal)	PID (in hexadecimal)
+Aceite de la caja	Gearbox oil
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = engine · 7E1 = gearbox · empty = general
+21D9 o 221E1C	21D9 or 221E1C
+El máximo tiene que ser mayor que el mínimo	The maximum must be higher than the minimum
+Ya hay {} datos guardados: elimina alguno	There are already {} saved values: delete some
+Quedó guardado, pero apagado: ya hay {} encendidos	Saved, but turned off: {} are already on
+¿Eliminar este dato?	Delete this value?
+¿Eliminar todos tus datos?	Delete all your data?
+Se borran de esta pantalla. En el auto no cambia nada.	They are removed from this screen. Nothing changes in the car.
+Preguntándole al auto…	Asking the car…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	It is outside the minimum and maximum you set: check the formula
+El auto contestó. Falta la fórmula	The car answered. The formula is missing
+Respuesta	Answer
+El auto contestó	The car answered
+No salió el dato	No value came out
+El escáner no contestó a tiempo. Vuelve a intentarlo	The scanner didn't answer in time. Try again
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	This file is not a Torque Pro list. It must be a .csv with the columns Name, ModeAndPID and Equation.
+Datos agregados: {}	Values added: {}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	They were left off: turn on the ones you want to see, up to {} at a time.
+No se agregaron porque pueden cambiar algo en el auto: {}	Not added because they can change something in the car: {}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	Not added because TN Launcher doesn't understand their code or formula: {}
+Ya los tenías: {}	You already had them: {}
+Lista de Torque Pro	Torque Pro list
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	Besides the standard data, many cars provide other values that depend on the make and model: automatic gearbox temperature, litres in the tank, turbo pressure…\n\nTo read one you need its header (the computer), its PID and its formula. Other owners publish them in forums for your model, almost always as Torque Pro lists (.csv): you can import them here.\n\n1. Add the value or import the list.\n2. Tap it and choose “Test” with the engine running.\n3. Compare it with another scanner or with what you'd expect: a formula from another model can give a wrong number.\n\nTN Launcher only reads. Codes that can change something in the car are not sent.
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	This scanner doesn't allow that header (it happens with some very basic ELM327 units)
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	This car doesn't use CAN: only custom data without a header can be read here
+Este auto usa cabeceras de 29 bits, como 18DA10F1	This car uses 29-bit headers, such as 18DA10F1
+Este auto usa cabeceras de 3 cifras, como 7E0	This car uses 3-digit headers, such as 7E0
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	This scanner doesn't return properly to normal reading after using that header, so TN Launcher doesn't use it
+El escáner no volvió a la lectura normal	The scanner didn't return to normal reading
+Se cortó la conexión con el escáner al pedir este dato	The connection with the scanner was lost while asking for this value
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	The PID goes in hexadecimal: 4 digits (21D9) or 6 (221E1C)
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	That code can change something in the car. TN Launcher only reads, so it doesn't send it
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	The header must be a diagnostic one: 3 digits (7E1) or, in 29-bit cars, 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	The car doesn't have that value (it rejected it)
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	The car didn't answer. Check the header and the PID, and that the engine is running
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	I don't understand the formula. Example: A*256+B or (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher doesn't understand this Torque function yet: {}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	The formula uses {}, but the car's answer doesn't have that many bytes
+La fórmula no da un número con esta respuesta	The formula doesn't give a number with this answer
+# 2.61: prueba gratis de temas y aviso en celulares
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	Use {} for free for {1} minutes. Nothing is charged and you don't need to add a card.
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	Each theme can be tried once, and minutes only count while the screen is on. When the trial ends, the theme you have now comes back; if you're driving, it changes when the car stops.
+Si empiezas, se termina la prueba de {}.	If you start, the {} trial ends.
+Empezar la prueba	Start the trial
+¿Quieres probarlo antes?	Want to try it first?
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	You already tried {} on this device. The free trial is once per theme.
+¿Vas a usar TN Launcher en tu carro?	Will you use TN Launcher in your car?
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher is made for the car's Android screen. A tablet or a phone you no longer use also works, mounted on the dashboard in landscape.\n\nIf your car has an Android screen, install it there to get the most out of it.
+Usarla en este equipo	Use it on this device
+Cómo instalarla en mi pantalla	How to install it on my car screen
+Instalar TN Launcher en la pantalla del carro	Install TN Launcher on the car screen
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. On the car screen, open Google Play and search for “TN Launcher”.\n2. Install it and choose it as the home screen.\n3. If you bought a theme, sign in there with the same Google account and tap “Restore purchases”.\n\nThe full guide is at https://huuthitv95.github.io/TN-Launcher.
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. On the car screen, open https://huuthitv95.github.io/TN-Launcher and download TN Launcher. You can also download it here and copy the file with a USB drive.\n2. Open it to install. It works on Android 4.1 and newer.\n3. Choose TN Launcher as the home screen.
+Mostrar el saludo	Show the greeting
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	“Good morning” and your name, at the top of the home screen
+{} no muestra el saludo	{} doesn't show the greeting
+Recorridos y puntos	Tracks and points
+Agregar un archivo	Add a file
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	GPX, KML, KMZ or GeoJSON, from the storage or a USB drive: shown on the home screen map
+Puntos: {}	Points: {}
+El archivo no tiene recorridos ni puntos	The file has no tracks or points
+El archivo es muy grande para esta pantalla	The file is too large for this screen
+Buscando recorridos…	Looking for tracks…
+No se encontró ningún recorrido	No tracks found
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Copy the .gpx, .kml, .kmz or .geojson file to the screen's storage or a USB drive and try again.
+Elige el recorrido	Choose the track
+Ya hay {} archivos: quita uno primero	There are already {} files: remove one first
+Ver en el mapa	See on the map
+Mostrar en el mapa	Show on the map
+Ir al inicio del recorrido	Go to the start of the track
+Ir a un punto…	Go to a point…
+Punto {}	Point {}
+Recorrido agregado: {}	Track added: {}
+Leyendo el archivo…	Reading the file…
+¿Quitar este recorrido?	Remove this track?
+Espera a que el mapa encuentre tu ubicación	Wait for the map to find your location
+# 2.63
+Gigante	Giant
+Ubicación por internet · aproximada	Internet location · approximate
+Sin GPS	No GPS
+¿Dónde quieres ver la ruta?	Where do you want to see the route?
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	On the TN Launcher map the route shows right here. Another app opens Google Maps, Waze or similar.\n\nYou can change it later in Settings → Map & weather.
+En otra app	In another app
+¿Qué no funciona?	What isn't working?
+La música no aparece o los botones no responden	Music doesn't show or the buttons don't respond
+El mapa o la velocidad no funcionan	The map or the speed doesn't work
+Otra cosa	Something else
+TN Launcher puede leer la canción de tus apps	TN Launcher can read the song from your apps
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	TN Launcher has no permission to read the song. Tap to allow it
+Hay música sonando	Music is playing
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	No music detected. Play a song, change it once and come back here
+La fuente del reproductor está en automática	The player source is automatic
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	The player is locked to one app. Tap to make it automatic
+TN Launcher tiene permiso de ubicación	TN Launcher has location permission
+Falta el permiso de ubicación. Toca para darlo	Location permission is missing. Tap to allow it
+La ubicación de la pantalla está encendida	The unit's location is on
+La ubicación de la pantalla está apagada. Toca para encenderla	The unit's location is off. Tap to turn it on
+La ubicación por internet está encendida	Internet location is on
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	Internet location is off. Tap and choose “High accuracy” if your unit has it
+El GPS de la pantalla funciona	The unit's GPS works
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	The GPS has no signal yet. Take the car under open sky for 5 minutes; if it stays the same, check the GPS antenna
+El mapa en vivo está encendido	The live map is on
+El mapa en vivo está apagado. Toca para abrir sus ajustes	The live map is off. Tap to open its settings
+Revisa esto primero	Check this first
+Sigue sin funcionar	Still not working
+Ya funciona	It works now
+Enviar el reporte desde tu celular	Send the report from your phone
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	Save the file with “Export the factory Bluetooth app”, take photos of Player diagnostics and upload them on this page:
+Toma fotos del diagnóstico y súbelas en esta página:	Take photos of the diagnostics and upload them on this page:
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	This is sent to the TN Launcher team: the diagnostics, your unit's model and what you write here. Your location, your contacts and anything on your phone are not sent.
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	Also the factory Bluetooth, music and radio apps, to learn how to read them
+¿Qué pasa? Marca y modelo del carro o la pantalla	What happens? Make and model of the car or the unit
+Tu correo o usuario, para responderte (opcional)	Your email or username, so we can reply (optional)
+Enviar reporte	Send report
+Enviar	Send
+Enviando… no apagues la pantalla	Sending… don't turn the unit off
+Enviando…	Sending…
+Ya enviaste varios reportes hoy. Inténtalo mañana	You've already sent several reports today. Try again tomorrow
+No se pudo enviar. Revisa el internet de la pantalla	It couldn't be sent. Check the unit's internet
+¡Gracias! Reporte enviado	Thank you! Report sent
+Tu número de reporte es	Your report number is
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	Check the answer at https://huuthitv95.github.io/TN-Launcher/reporte with that number.
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	The file couldn't be uploaded, but the diagnostics did arrive.
+¿No aparece la música?	Music not showing?
+Revisa qué falta y, si sigue igual, envía el reporte	Check what's missing and, if it stays the same, send the report
+¿El mapa o la velocidad no funcionan?	Map or speed not working?
+Ayuda y reportes	Help and reports
+Prueba: volver a aplicar sin código	Test: apply without a code again
+Prueba: desbloquear como en la versión normal	Test: unlock like the regular version
+No encontramos temas comprados con esta cuenta de Google.	We didn't find any themes bought with this Google account.
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Every time you change something, a copy is updated in the Download/TN-Launcher folder
+Datos (hasta 4)	Readings (up to 4)
 Waze Mod	Waze Mod
 Datos de Waze Mod	Waze Mod data
 Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Shows the maneuver, speed limit and Waze Mod v14+ alerts on the screen
@@ -2639,7 +2887,6 @@ Estrechamiento del arcén	Shoulder narrows
 Puente estrecho	Narrow bridge
 Paso de peatones elevado	Raised crosswalk
 Paso de peatones en vía rápida	High-speed pedestrian crossing
-# Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Street name: {}
 Calles que cruzan: {}	Cross streets: {}
 Calles que cruzan: internet	Cross streets: internet

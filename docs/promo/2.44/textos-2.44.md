@@ -4,7 +4,7 @@ Imágenes en `docs/promo/2.44/`:
 - **Facebook:** `fb-es-1` a `fb-es-5` · 1440 × 1800 (4:5), solo español.
 - **Reddit y X:** `es-1` a `es-5` y `en-1` a `en-5` · 2000 × 1125 (16:9).
 
-Enlaces oficiales: github.com/huuthitv95/TN-Launcher · huuthitv95.github.io/TN-Launcher · ko-fi.com/tnlauncher
+Enlaces oficiales: github.com/huuthitv95/TN-Launcher · https://huuthitv95.github.io/TN-Launcher/TN Launcher · ko-fi.com/tnlauncher
 
 ---
 
@@ -29,7 +29,7 @@ Imágenes: fb-es-1 a fb-es-5, en ese orden.
 >
 > Es gratis, de código abierto, sin anuncios y sin root. Descárguenlo solo de los enlaces oficiales, porque hay páginas copiando el nombre para venderlo:
 > 👉 GitHub: github.com/huuthitv95/TN-Launcher
-> 👉 Página: huuthitv95.github.io/TN-Launcher
+> 👉 Página: https://huuthitv95.github.io/TN-Launcher/TN Launcher
 > ☕ Si les sirve y quieren apoyar: ko-fi.com/tnlauncher
 >
 > Si ya lo tienen, la app les avisa sola de la actualización. ¿Qué pantalla tienen? Cuéntenme marca y modelo y les digo si les sirve 👇
@@ -64,7 +64,7 @@ My cheap Chinese head unit now shows my phone's screen: no cable, no adapter, no
 >
 > Download only from the official links (someone set up a site selling TN Launcher — it's free):
 > - GitHub (both APKs): https://github.com/huuthitv95/TN-Launcher
-> - Website: https://huuthitv95.github.io/TN-Launcher
+> - Website: https://huuthitv95.github.io/TN-Launcher/TN Launcher
 > - If it helps you: https://ko-fi.com/tnlauncher
 >
 > Tell me your head unit's brand, model and real Android version (Settings → About in TN Launcher) and I'll tell you if it works.
@@ -113,7 +113,7 @@ Hice que la pantalla china de mi carro muestre la del celular: sin cable, sin ad
 >
 > Descárguenlo solo de los enlaces oficiales (hay una página vendiéndolo y es gratis):
 > - GitHub (los dos APK): https://github.com/huuthitv95/TN-Launcher
-> - Página: https://huuthitv95.github.io/TN-Launcher
+> - Página: https://huuthitv95.github.io/TN-Launcher/TN Launcher
 > - Si les sirve: https://ko-fi.com/tnlauncher
 >
 > Cuéntenme marca, modelo y versión real de Android de su pantalla (Ajustes → Acerca de en TN Launcher) y les digo si les sirve.
@@ -149,7 +149,7 @@ Una sola imagen 16:9 por tuit se ve completa en X, sin recortes. Publica el tuit
 >
 > Download only from the official links:
 > github.com/huuthitv95/TN-Launcher
-> huuthitv95.github.io/TN-Launcher
+> https://huuthitv95.github.io/TN-Launcher/TN Launcher
 > ☕ ko-fi.com/tnlauncher
 
 ### Español
@@ -177,7 +177,7 @@ Una sola imagen 16:9 por tuit se ve completa en X, sin recortes. Publica el tuit
 >
 > Descárgalo solo de los enlaces oficiales:
 > github.com/huuthitv95/TN-Launcher
-> huuthitv95.github.io/TN-Launcher
+> https://huuthitv95.github.io/TN-Launcher/TN Launcher
 > ☕ ko-fi.com/tnlauncher
 
 ---

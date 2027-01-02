@@ -1,5 +1,8 @@
 {
   "on": false,
-  "min": 30,
-  "api": "https://tnlauncher-pruebas.huuthitv95.workers.dev"
+  "min": 20,
+  "free": true,
+  "free_min": 20,
+  "api": "https://tnlauncher-pruebas.tnlauncherlauncher.workers.dev",
+  "reportes": "https://tnlauncher-reportes.tnlauncherlauncher.workers.dev"
 }

@@ -3,7 +3,7 @@
    client/slot: AdSense (ID de editor ca-pub-… y bloque «con premio»). Mientras estén vacíos, la página muestra un
    «anuncio de prueba» de unos segundos. La app solo ofrece la prueba cuando update.json lo enciende (try_on). */
 window.PROBAR = {
-  api: 'https://tnlauncher-pruebas.huuthitv95.workers.dev',
+  api: 'https://tnlauncher-pruebas.tnlauncherlauncher.workers.dev',
   client: 'ca-pub-6147538339346917',
   slot: ''
 };

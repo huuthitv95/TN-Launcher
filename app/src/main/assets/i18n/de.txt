@@ -1674,8 +1674,6 @@ Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	Was du
 Desbloquear	Freischalten
 Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Wird mit einer Spende freigeschaltet. Alle Funktionen von TN Launcher bleiben kostenlos.
 Desbloqueado en esta pantalla. ¡Gracias por tu donación!	Auf diesem Bildschirm freigeschaltet. Danke für deine Spende!
-Prueba: volver a aplicar sin código	Test: wieder ohne Code anwenden
-Prueba: desbloquear como en la versión normal	Test: freischalten wie in der normalen Version
 1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. Spende 5 USD auf Ko-fi: Scanne den Code mit dem Handy oder geh auf {}.
 2. En el mensaje de la donación escribe el ID de esta pantalla:	2. Schreib in die Nachricht zur Spende die ID dieses Bildschirms:
 3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. Wir schicken dir einen Code TNL-XXXX-XXXX, meist am selben Tag. Gib ihn unter „Ich habe einen Code“ ein.
@@ -1991,7 +1989,7 @@ Como la velocidad	Wie die Geschwindigkeit
 Reproducir al abrir	Beim Öffnen abspielen
 Le pide a la app que empiece a sonar. Casi todas las apps de música lo aceptan; algunas radios de fábrica no	Bittet die App, mit der Wiedergabe zu beginnen. Fast alle Musik-Apps machen das; manche Werksradios nicht
 No elegiste ninguna imagen: el ícono queda como estaba. Toca Claro u Oscuro para elegir una	Du hast kein Bild gewählt: das Symbol bleibt, wie es war. Tippe auf Hell oder Dunkel, um eins zu wählen
-# 2.41: aviso contra páginas falsas (https://huuthitv95.github.io/TN-Launcher/)
+# 2.41: aviso contra páginas falsas (tnfastvn.com)
 Cuidado con las estafas	Vorsicht vor Betrug
 TN Launcher es gratis y no se vende. tnfastvn.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	TN Launcher ist kostenlos und wird nicht verkauft. tnfastvn.com und ähnliche Seiten gehören nicht uns: Bezahle dort nichts und lade nichts herunter. Die einzigen offiziellen Quellen sind:
 Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado TN Launcher.	Falls es einmal eine neue Website gibt, kündigen wir sie hier an und dort, wo wir TN Launcher immer vorgestellt haben.
@@ -2121,7 +2119,6 @@ Restaurar compras	Käufe wiederherstellen
 Pago pendiente	Zahlung ausstehend
 {} es tuyo. Gracias por apoyar TN Launcher.	{} gehört dir. Danke, dass du TN Launcher unterstützt.
 Buscando tus compras en Google Play…	Suche deine Käufe bei Google Play…
-No encontramos temas comprados con esta cuenta de Google.	Mit diesem Google-Konto wurden keine Designs gekauft.
 Listo: tienes 1 tema comprado.	Fertig: Du hast 1 Design gekauft.
 Listo: tienes {} temas comprados.	Fertig: Du hast {} Designs gekauft.
 Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Dieses Design ist noch nicht bei Google Play erhältlich. Versuche es später erneut.
@@ -2136,7 +2133,7 @@ Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit�
 Ver la página	Seite ansehen
 Descárgala e instálala en esta pantalla.	Lade sie herunter und installiere sie auf diesem Bildschirm.
 Guarda información de las apps de audio en la carpeta Download	Speichert Informationen über die Audio-Apps im Ordner Download
-Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Bei jeder Änderung wird eine Kopie im Ordner Download/TN-Launcher aktualisiert
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	Bei jeder Änderung wird eine Kopie im Ordner Download/TN Launcher aktualisiert
 Estado de la luz del motor y monitores	Status der Motorkontrollleuchte und Monitore
 Estado del sistema de combustible	Status des Kraftstoffsystems
 Carga del motor (%)	Motorlast (%)
@@ -2409,7 +2406,7 @@ Esperando datos del escáner	Warte auf Scannerdaten
 En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	In der oberen Leiste jedes Designs. Antippen öffnet das Fahrzeugfenster
 Botón en la barra	Schaltfläche in der Leiste
 Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	Neben dem WLAN: antippen zeigt oder verbirgt die Daten; gedrückt halten öffnet diese Seite
-Datos (hasta 4)	Daten (bis zu 4)
+Datos (hasta 8)	Daten (bis zu 8)
 Lugar {}	Position {}
 Ya hay {}: quita uno para elegir este	Es sind schon {}: entferne einen, um diesen zu wählen
 Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	Sie erscheinen in der Reihenfolge, in der du sie wählst. Passen nicht alle zusammen auf deinen Bildschirm, wechseln sie sich alle paar Sekunden ab
@@ -2518,6 +2515,257 @@ Se cortó la conexión con el cable USB	Die Verbindung zum USB-Kabel wurde unter
 El escáner no contesta: revisa que esté encendido y cerca	Der Scanner antwortet nicht: Prüfe, ob er eingeschaltet und in der Nähe ist
 No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	Keine Verbindung zum Scanner: Prüfe, ob das Gerät in seinem WLAN ist
 Se cortó la conexión con el escáner	Die Verbindung zum Scanner wurde unterbrochen
+# 2.56.1: música de fábrica NWD (diagnóstico)
+Música de fábrica NWD: {}	NWD-Werksmusik: {}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	Zeit-Ereignisse: {} · gesendete Tasten: {} · Datei: {}
+avisos que no se pudieron leer: {}	nicht lesbare Ereignisse: {}
+NWD: botón {} a la música de fábrica	NWD: Taste {} an die Werksmusik
+NWD: error {}	NWD: Fehler {}
+con carátula	mit Cover
+sin carátula	ohne Cover
+no se pudo leer ({})	konnte nicht gelesen werden ({})
+Recorrido	Strecke
+En marcha	Fahrzeit
+Promedio	Schnitt
+Altitud	Höhe
+Tu viaje	Deine Fahrt
+Tu viaje (GPS)	Deine Fahrt (GPS)
+Motor (escáner OBD)	Motor (OBD-Scanner)
+Poner el viaje en cero	Fahrt zurücksetzen
+Datos del inicio	Daten auf dem Startbildschirm
+Ajustes de TN Launcher	TN Launcher-Einstellungen
+Ajustes de la pantalla (Android)	Geräteeinstellungen (Android)
+Ajustar	Anpassen
+Según la hora	Nach Uhrzeit
+Día	Tag
+Tarde	Abend
+Noche	Nacht
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	Nach Uhrzeit: Tag, Abend (auch bei Sonnenaufgang) und Nacht. Wenn du außerdem Darstellung → Modus auf Auto stellst, wird es tagsüber hell
+Esconder las tarjetas	Karten ausblenden
+Hacia dónde se van	Wohin sie verschwinden
+Hacia abajo	Nach unten
+Hacia arriba	Nach oben
+¿Qué abrimos aquí?	Was soll hier geöffnet werden?
+Mostrar u ocultar	Ein- oder ausblenden
+Mostrar u ocultar las dos	Beide ein- oder ausblenden
+Cambiar de lado	Seite wechseln
+Una sobre otra	Übereinander
+En esta pantalla no caben dos apps una sobre otra	Auf diesem Bildschirm passen keine zwei Apps übereinander
+Con {} eliges desde la barra qué va en cada tarjeta	Mit {} wählst du in der Leiste, was in jede Karte kommt
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	Eine andere App in einer Karte zu öffnen erfordert Android 9 oder neuer. Hier kannst du die TN Launcher-Karte oder deine Videos anzeigen
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	Um sie verschieben und ausblenden zu können, schließe die App in der Übersicht der letzten Apps und öffne sie erneut über TN Launcher
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	Zwei Apps gleichzeitig, jede in ihrer eigenen Karte: In der Leiste wählst du, welche auf welche Seite kommt, blendest sie ein oder aus, tauschst die Seiten oder ordnest sie übereinander an. In einer Karte kannst du auch die TN Launcher-Landkarte oder die Videos aus deinem Speicher anzeigen. Ohne Karten bleibt ein aufgeräumtes Cockpit: der Ring-Tachometer in deiner Farbe beleuchtet, die Uhrzeit aus Punkten, die Daten deiner Fahrt oder des Motors, deine Wartungen und die Musik, auf einem Farbverlauf, der sich bei Tag, Abend und Nacht ändert. Apps in Karten erfordern Android 9 oder neuer mit freien Fenstern; auf anderen Geräten zeigen die Karten die TN Launcher-Landkarte und deine Videos.
+Video	Video
+Botón de navegación en la barra	Navigationsschaltfläche in der Leiste
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	Die erste in der Leiste. Ohne sie navigierst du mit „Ziel…“ auf der Karte
+Bluetooth de la pantalla ({}): {}	Bluetooth des Radios ({}): {}
+avisos: {} · botones enviados: {}	Meldungen: {} · gesendete Tasten: {}
+último aviso: hace {} s	letzte Meldung: vor {} s
+canción: {} — {}	Titel: {} — {}
+celular: {} · {}	Handy: {} · {}
+escuchando	hört zu
+otra versión de la app de fábrica	andere Version der Werks-App
+la app de fábrica no respondió	die Werks-App hat nicht geantwortet
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	FYT-Tonquelle: {} · nach einem Hinweis zurückgegeben: {} · {}
+Microntek: botón {}	Microntek: Taste {}
+nFore: botón {}	nFore: Taste {}
+Goodocom: botón {}	Goodocom: Taste {}
+FYT: botón {}	FYT: Taste {}
+# 2.59: arreglos de casos reales
+Ocultar	Ausblenden
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	So werden sie wieder angezeigt: Einstellungen → Personalisierung → Einstellungen von Halo
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	Automatisch: Motordaten bei verbundenem OBD-Scanner, sonst die Daten deiner Fahrt
+La app no se abrió en una ventana	Die App wurde nicht in einem Fenster geöffnet
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	Sie wurde im Vollbild geöffnet. Dafür gibt es drei mögliche Gründe:\n\n• Sie war schon vorher geöffnet. Schließe sie unter „Zuletzt verwendet“ und versuche es noch einmal.\n• Freie Fenster sind ausgeschaltet. Du schaltest sie in den Entwickleroptionen ein und startest das Gerät danach neu.\n• Dein Gerät erlaubt sie nicht, auch wenn du sie einschaltest. Das hängt vom Hersteller ab, TN Launcher kann es nicht ändern.\n\nDu kannst weiter die TN Launcher-Karte auf dem Startbildschirm nutzen und die andere App im Vollbild öffnen.
+Ver cómo encenderlas	So schaltest du sie ein
+Dejar el mapa de TN Launcher	TN Launcher-Karte behalten
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	Es gibt eine Verbindung, aber das Gerät konnte nicht prüfen, ob sie sicher ist. Fast immer liegt das an einem falschen Datum. Dein Gerät zeigt: {}\n\nPrüfe Datum, Uhrzeit und Jahr in den Geräteeinstellungen und versuch es noch einmal. Du kannst dir auch die Lizenzdatei schicken lassen und sie per USB kopieren.
+No encontramos compras	Keine Käufe gefunden
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	Google Play findet mit dem Konto, das es gerade verwendet, keine gekauften Designs. Wenn du schon eines gekauft hast, prüfe das Konto, vor allem wenn du mehrere hast:\n\n1. Öffne den Play Store und tippe oben rechts auf dein Foto.\n2. Wähle das Konto, mit dem du gekauft hast. Es ist die E-Mail-Adresse, an die Google den Beleg geschickt hat.\n3. Geh zurück zu TN Launcher und tippe noch einmal auf „Käufe wiederherstellen“.\n\nWenn es immer noch nicht erscheint, starte das Gerät neu und versuche es noch einmal.
+Abrir Play Store	Play Store öffnen
+Volumen de Android: {} · fijo: {} · último toque: {}	Android-Lautstärke: {} · fest: {} · letztes Tippen: {}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	Sie wurde im Vollbild geöffnet, obwohl freie Fenster eingeschaltet sind. Versuche es in dieser Reihenfolge:\n\n1. Schalte den Bildschirm aus und wieder ein. Nach dem Einschalten der freien Fenster ist das einmal nötig.\n2. Schließe die App in „Letzte Apps“ und öffne sie erneut über TN Launcher.\n3. Versuche eine andere App: Manche lassen keine Fenster zu.\n\nWenn sich keine im Fenster öffnet, erlaubt dein Bildschirm es nicht. Das hängt vom Hersteller ab und TN Launcher kann es nicht ändern.
+¿Se ven las barras de Android?	Sind die Leisten von Android zu sehen?
+Al tener otra app en una ventana	Wenn eine andere App in einem Fenster ist
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	Solange eine andere App in einem Fenster ist, zeigt Android seine Leisten und TN Launcher kann sie nicht immer ausblenden. Wenn du das Fenster entfernst, verschwindet die obere (Uhrzeit und Benachrichtigungen) von selbst.\n\nDie Leiste mit Zurück, Start und Letzte Apps blendest du unter Einstellungen → System → „Systemleiste ausblenden“ aus. Bei manchen Bildschirmen bleibt sie fest.
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	Hinweis: Für andere Apps in den Karten brauchst du Android 9 oder neuer mit freien Fenstern, und manche Bildschirme erlauben sie nicht. Die Karte und die Videos von TN Launcher funktionieren überall.
+Llenar el círculo con el ícono	Kreis mit dem Symbol füllen
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	Der Hintergrund des Symbols reicht bis zum Rand des Kreises. Symbole ohne Hintergrund bleiben gleich
+Fuente del reproductor	Quelle des Players
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	Automatisch: was gerade läuft. Wenn du eine App wählst, zeigt die Karte den Titel dieser App, auch wenn das Handy über Bluetooth einen anderen sendet. Solange diese App keinen Titel hat, bleibt es automatisch
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	Hinweis: Android löscht diese Sicherung, wenn du TN Launcher deinstallierst. Nutze vorher „Sicherung speichern“ → „Anderen Ordner wählen…“
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	Hinweis: Android löscht diesen Ordner, wenn du TN Launcher deinstallierst. Falls du das vorhast, speichere eine weitere Sicherung mit „Anderen Ordner wählen…“ oder kopiere diese Datei an einen anderen Ort.
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	Wenn du sie vor der Neuinstallation von TN Launcher gespeichert hast, zeigt Android sie hier nicht an: Suche im Ordner TN Launcher des Speichers oder auf deinem USB-Stick
+Faltan temas por activar	Einige Themes müssen noch aktiviert werden
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	Deine Einstellungen sind wieder da. Noch zu aktivieren: {}.\n\nSie wurden mit der ID {1} aktiviert und dieser Bildschirm hat jetzt die ID {2}. Die ID ändert sich nach dem Zurücksetzen auf Werkseinstellungen oder wenn du die Sicherung auf einen anderen Bildschirm überträgst.\n\nSchreib uns über https://huuthitv95.github.io/TN-Launcher (Kontakt) mit beiden IDs und wir aktivieren sie kostenlos wieder.
+ID de esta pantalla	ID dieses Bildschirms
+Te lo pedimos si escribes por un tema que ya tenías	Wir fragen danach, wenn du wegen eines Themes schreibst, das du schon hattest
+# 2.61: datos propios del OBD (#152)
+Datos propios	Eigene Werte
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	Für Fortgeschrittene: Werte deiner Marke hinzufügen (Getriebe, Tank…) oder eine Torque-Pro-Liste importieren
+En pausa	Pausiert
+Volver a intentar	Erneut versuchen
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	Der Scanner hat beim Lesen deiner Werte zweimal die Verbindung verloren, daher hat TN Launcher sie pausiert. Alles andere funktioniert weiter
+Tus datos	Deine Werte
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	Sie erscheinen auch im Fahrzeugpanel, unter „Live-Daten“ und, wenn du sie auswählst, in der oberen Leiste. Damit einer dich warnt, tippe ihn an und wähle „Hinweise“
+Agregar un dato	Wert hinzufügen
+Con su cabecera, su PID y su fórmula	Mit Header, PID und Formel
+Importar una lista de Torque Pro	Torque-Pro-Liste importieren
+Un archivo .csv de la memoria o de una USB	Eine .csv-Datei aus dem Speicher oder von einem USB-Stick
+Agregar ejemplos	Beispiele hinzufügen
+Cuatro datos que contesta el auto simulado, para conocer la función	Vier Werte, die das simulierte Auto beantwortet, um die Funktion kennenzulernen
+Eliminar todos	Alle löschen
+Qué son y de dónde salen	Was sie sind und woher sie kommen
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher liest nur: Es ändert nie etwas am Auto
+Buscando listas…	Listen werden gesucht…
+No se encontró ninguna lista	Keine Liste gefunden
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Kopiere die .csv-Datei von Torque Pro in den Speicher des Geräts oder auf einen USB-Stick und versuche es erneut.
+Elige la lista	Liste auswählen
+Sin aviso	Kein Hinweis
+Quitar los avisos	Hinweise entfernen
+Revisa el dato	Wert prüfen
+Cabecera (computador)	Header (Steuergerät)
+General	Allgemein
+Fórmula	Formel
+Mínimo	Minimum
+Máximo	Maximum
+Leerlo	Auslesen
+Eliminar	Löschen
+Ya hay {} encendidos: apaga uno primero	Es sind schon {} eingeschaltet: Schalte zuerst einen aus
+PID (en hexadecimal)	PID (hexadezimal)
+Aceite de la caja	Getriebeöl
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = Motor · 7E1 = Getriebe · leer = allgemein
+21D9 o 221E1C	21D9 oder 221E1C
+El máximo tiene que ser mayor que el mínimo	Das Maximum muss größer als das Minimum sein
+Ya hay {} datos guardados: elimina alguno	Es sind schon {} Werte gespeichert: Lösche einige
+Quedó guardado, pero apagado: ya hay {} encendidos	Gespeichert, aber ausgeschaltet: Es sind schon {} eingeschaltet
+¿Eliminar este dato?	Diesen Wert löschen?
+¿Eliminar todos tus datos?	Alle deine Werte löschen?
+Se borran de esta pantalla. En el auto no cambia nada.	Sie werden von diesem Gerät entfernt. Am Auto ändert sich nichts.
+Preguntándole al auto…	Das Auto wird abgefragt…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	Der Wert liegt außerhalb des eingestellten Minimums und Maximums: Prüfe die Formel
+El auto contestó. Falta la fórmula	Das Auto hat geantwortet. Die Formel fehlt
+Respuesta	Antwort
+El auto contestó	Das Auto hat geantwortet
+No salió el dato	Kein Wert erhalten
+El escáner no contestó a tiempo. Vuelve a intentarlo	Der Scanner hat nicht rechtzeitig geantwortet. Versuche es erneut
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	Diese Datei ist keine Torque-Pro-Liste. Es muss eine .csv mit den Spalten Name, ModeAndPID und Equation sein.
+Datos agregados: {}	Hinzugefügte Werte: {}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	Sie sind ausgeschaltet: Schalte die gewünschten ein, bis zu {} gleichzeitig.
+No se agregaron porque pueden cambiar algo en el auto: {}	Nicht hinzugefügt, weil sie etwas am Auto ändern können: {}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	Nicht hinzugefügt, weil TN Launcher ihren Code oder ihre Formel nicht versteht: {}
+Ya los tenías: {}	Schon vorhanden: {}
+Lista de Torque Pro	Torque-Pro-Liste
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	Neben den Standardwerten liefern viele Autos weitere, die von Marke und Modell abhängen: Temperatur des Automatikgetriebes, Liter im Tank, Ladedruck…\n\nZum Auslesen brauchst du den Header (das Steuergerät), die PID und die Formel. Andere Besitzer veröffentlichen sie in Foren zu deinem Modell, fast immer als Listen für Torque Pro (.csv): Diese kannst du hier importieren.\n\n1. Füge den Wert hinzu oder importiere die Liste.\n2. Tippe ihn an und wähle bei laufendem Motor „Testen“.\n3. Vergleiche ihn mit einem anderen Scanner oder dem erwarteten Wert: Die Formel eines anderen Modells kann eine falsche Zahl ergeben.\n\nTN Launcher liest nur. Codes, die etwas am Auto ändern können, werden nicht gesendet.
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	Dieser Scanner erlaubt diesen Header nicht (kommt bei einigen sehr einfachen ELM327 vor)
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	Dieses Auto nutzt kein CAN: Hier lassen sich nur eigene Werte ohne Header lesen
+Este auto usa cabeceras de 29 bits, como 18DA10F1	Dieses Auto nutzt 29-Bit-Header wie 18DA10F1
+Este auto usa cabeceras de 3 cifras, como 7E0	Dieses Auto nutzt dreistellige Header wie 7E0
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	Dieser Scanner kehrt nach diesem Header nicht richtig zum normalen Lesen zurück, daher verwendet TN Launcher ihn nicht
+El escáner no volvió a la lectura normal	Der Scanner ist nicht zum normalen Lesen zurückgekehrt
+Se cortó la conexión con el escáner al pedir este dato	Die Verbindung zum Scanner brach beim Abfragen dieses Werts ab
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	Die PID ist hexadezimal: 4 Stellen (21D9) oder 6 (221E1C)
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	Dieser Code kann etwas am Auto ändern. TN Launcher liest nur und sendet ihn deshalb nicht
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	Der Header muss ein Diagnose-Header sein: 3 Stellen (7E1) oder bei 29-Bit-Autos 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	Das Auto hat diesen Wert nicht (abgelehnt)
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	Das Auto hat nicht geantwortet. Prüfe Header und PID und ob der Motor läuft
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	Ich verstehe die Formel nicht. Beispiel: A*256+B oder (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher versteht diese Torque-Funktion noch nicht: {}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	Die Formel verwendet {}, aber die Antwort des Autos hat nicht so viele Bytes
+La fórmula no da un número con esta respuesta	Die Formel ergibt mit dieser Antwort keine Zahl
+# 2.61: prueba gratis de temas y aviso en celulares
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	Nutze {} {1} Minuten lang kostenlos. Es wird nichts berechnet und du brauchst keine Karte anzugeben.
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	Jedes Design kann einmal getestet werden, und die Minuten zählen nur bei eingeschaltetem Bildschirm. Danach kommt dein jetziges Design zurück; während der Fahrt wechselt es erst, wenn das Auto steht.
+Si empiezas, se termina la prueba de {}.	Wenn du startest, endet der Test von {}.
+Empezar la prueba	Test starten
+¿Quieres probarlo antes?	Möchtest du es vorher testen?
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	Du hast {} auf diesem Gerät schon getestet. Der kostenlose Test gilt einmal pro Design.
+¿Vas a usar TN Launcher en tu carro?	Nutzt du TN Launcher in deinem Auto?
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher ist für den Android-Bildschirm im Auto gemacht. Auch ein Tablet oder ein altes Handy geht, quer am Armaturenbrett befestigt.\n\nHat dein Auto einen Android-Bildschirm, installiere es dort, um am meisten davon zu haben.
+Usarla en este equipo	Auf diesem Gerät nutzen
+Cómo instalarla en mi pantalla	So installiere ich es im Auto
+Instalar TN Launcher en la pantalla del carro	TN Launcher auf dem Autobildschirm installieren
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. Öffne auf dem Autobildschirm Google Play und suche nach „TN Launcher“.\n2. Installiere es und wähle es als Startbildschirm.\n3. Wenn du ein Design gekauft hast, melde dich dort mit demselben Google-Konto an und tippe auf „Käufe wiederherstellen“.\n\nDie vollständige Anleitung findest du auf https://huuthitv95.github.io/TN-Launcher.
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. Öffne auf dem Autobildschirm https://huuthitv95.github.io/TN-Launcher und lade TN Launcher herunter. Du kannst es auch hier herunterladen und die Datei per USB-Stick übertragen.\n2. Öffne die Datei, um es zu installieren. Es läuft ab Android 4.1.\n3. Wähle TN Launcher als Startbildschirm.
+Recorridos y puntos	Strecken und Punkte
+Agregar un archivo	Datei hinzufügen
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	GPX, KML, KMZ oder GeoJSON, vom Speicher oder USB-Stick: erscheint auf der Karte des Startbildschirms
+Puntos: {}	Punkte: {}
+El archivo no tiene recorridos ni puntos	Die Datei enthält weder Strecken noch Punkte
+El archivo es muy grande para esta pantalla	Die Datei ist zu groß für dieses Gerät
+Buscando recorridos…	Strecken werden gesucht…
+No se encontró ningún recorrido	Keine Strecken gefunden
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Kopiere die Datei (.gpx, .kml, .kmz oder .geojson) in den Gerätespeicher oder auf einen USB-Stick und versuche es erneut.
+Elige el recorrido	Strecke auswählen
+Ya hay {} archivos: quita uno primero	Es gibt schon {} Dateien: Entferne zuerst eine
+Ver en el mapa	Auf der Karte ansehen
+Mostrar en el mapa	Auf der Karte anzeigen
+Ir al inicio del recorrido	Zum Anfang der Strecke
+Ir a un punto…	Zu einem Punkt…
+Punto {}	Punkt {}
+Recorrido agregado: {}	Strecke hinzugefügt: {}
+Leyendo el archivo…	Datei wird gelesen…
+¿Quitar este recorrido?	Diese Strecke entfernen?
+Espera a que el mapa encuentre tu ubicación	Warte, bis die Karte deinen Standort findet
+Mostrar el saludo	Begrüßung anzeigen
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	„Guten Morgen“ und dein Name, oben auf dem Startbildschirm
+{} no muestra el saludo	{} zeigt keine Begrüßung an
+# 2.63
+Gigante	Riesig
+Ubicación por internet · aproximada	Standort per Internet · ungefähr
+Sin GPS	Kein GPS
+¿Dónde quieres ver la ruta?	Wo möchtest du die Route sehen?
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	Auf der TN Launcher-Karte erscheint die Route direkt hier. Eine andere App öffnet Google Maps, Waze oder Ähnliches.\n\nDu kannst es später unter Einstellungen → Karte und Wetter ändern.
+En otra app	In einer anderen App
+¿Qué no funciona?	Was funktioniert nicht?
+La música no aparece o los botones no responden	Die Musik erscheint nicht oder die Tasten reagieren nicht
+El mapa o la velocidad no funcionan	Karte oder Geschwindigkeit funktionieren nicht
+Otra cosa	Etwas anderes
+TN Launcher puede leer la canción de tus apps	TN Launcher kann den Titel deiner Apps lesen
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	TN Launcher darf den Titel nicht lesen. Tippe, um es zu erlauben
+Hay música sonando	Es läuft Musik
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	Keine Musik erkannt. Spiele einen Titel, wechsle ihn einmal und komm zurück
+La fuente del reproductor está en automática	Die Quelle des Players ist automatisch
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	Der Player ist auf eine App festgelegt. Tippe für automatisch
+TN Launcher tiene permiso de ubicación	TN Launcher hat die Standortberechtigung
+Falta el permiso de ubicación. Toca para darlo	Die Standortberechtigung fehlt. Tippe, um sie zu erteilen
+La ubicación de la pantalla está encendida	Der Standort des Radios ist eingeschaltet
+La ubicación de la pantalla está apagada. Toca para encenderla	Der Standort des Radios ist ausgeschaltet. Tippe zum Einschalten
+La ubicación por internet está encendida	Der Standort per Internet ist eingeschaltet
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	Der Standort per Internet ist ausgeschaltet. Tippe und wähle „Hohe Genauigkeit“, falls dein Radio es hat
+El GPS de la pantalla funciona	Das GPS des Radios funktioniert
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	Das GPS hat noch kein Signal. Stell das Auto 5 Minuten unter freien Himmel; bleibt es so, prüfe die GPS-Antenne
+El mapa en vivo está encendido	Die Live-Karte ist eingeschaltet
+El mapa en vivo está apagado. Toca para abrir sus ajustes	Die Live-Karte ist ausgeschaltet. Tippe, um ihre Einstellungen zu öffnen
+Revisa esto primero	Prüfe zuerst das
+Sigue sin funcionar	Funktioniert weiterhin nicht
+Ya funciona	Funktioniert jetzt
+Enviar el reporte desde tu celular	Bericht vom Handy senden
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	Speichere die Datei mit „Werkseitige Bluetooth-App exportieren“, fotografiere die Player-Diagnose und lade alles auf dieser Seite hoch:
+Toma fotos del diagnóstico y súbelas en esta página:	Fotografiere die Diagnose und lade die Fotos auf dieser Seite hoch:
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	An das TN Launcher-Team gesendet werden: die Diagnose, das Modell deines Radios und was du hier schreibst. Dein Standort, deine Kontakte und Daten deines Handys werden nicht gesendet.
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	Auch die werkseitigen Apps für Bluetooth, Musik und Radio, um sie lesen zu lernen
+¿Qué pasa? Marca y modelo del carro o la pantalla	Was passiert? Marke und Modell von Auto oder Radio
+Tu correo o usuario, para responderte (opcional)	Deine E-Mail oder dein Nutzername für die Antwort (optional)
+Enviar reporte	Bericht senden
+Enviar	Senden
+Enviando… no apagues la pantalla	Wird gesendet… Radio nicht ausschalten
+Enviando…	Wird gesendet…
+Ya enviaste varios reportes hoy. Inténtalo mañana	Du hast heute schon mehrere Berichte gesendet. Versuche es morgen
+No se pudo enviar. Revisa el internet de la pantalla	Senden fehlgeschlagen. Prüfe das Internet des Radios
+¡Gracias! Reporte enviado	Danke! Bericht gesendet
+Tu número de reporte es	Deine Berichtsnummer ist
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	Die Antwort findest du mit dieser Nummer auf https://huuthitv95.github.io/TN-Launcher/reporte.
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	Die Datei konnte nicht hochgeladen werden, aber die Diagnose ist angekommen.
+¿No aparece la música?	Musik erscheint nicht?
+Revisa qué falta y, si sigue igual, envía el reporte	Prüfe, was fehlt, und sende den Bericht, wenn es so bleibt
+¿El mapa o la velocidad no funcionan?	Karte oder Geschwindigkeit funktionieren nicht?
+Ayuda y reportes	Hilfe und Berichte
+Prueba: volver a aplicar sin código	Test: wieder ohne Code anwenden
+Prueba: desbloquear como en la versión normal	Test: freischalten wie in der normalen Version
+No encontramos temas comprados con esta cuenta de Google.	Mit diesem Google-Konto wurden keine Designs gekauft.
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Bei jeder Änderung wird eine Kopie im Ordner Download/TN-Launcher aktualisiert
+Datos (hasta 4)	Daten (bis zu 4)
 Policía	Polizei
 Cámara de velocidad	Blitzer
 Cámara de semáforo	Ampelkamera
@@ -2590,7 +2838,6 @@ Estrechamiento del arcén	Seitenstreifen verengt
 Puente estrecho	Enge Brücke
 Paso de peatones elevado	Erhöhter Fußgängerübergang
 Paso de peatones en vía rápida	Schnellstraßen-Fußgängerübergang
-
 Waze Mod	Waze Mod
 Datos de Waze Mod	Waze Mod data
 Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Shows the maneuver, speed limit and Waze Mod v14+ alerts on the screen
@@ -2636,7 +2883,6 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
-# Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Straßenname: {}
 Calles que cruzan: {}	Querstraßen: {}
 Calles que cruzan: internet	Querstraßen: Internet

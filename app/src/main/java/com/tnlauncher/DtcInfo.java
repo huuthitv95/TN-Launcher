@@ -202,7 +202,7 @@ public class DtcInfo {
             }
             final String ft = text, fe = err;
             ui.post(new Runnable() { public void run() { cb.on(ft, fe); } });
-        }}, "TNIA").start();
+        }}, "TN LauncherIA").start();
     }
 
     private static String prompt(Context c, String code) {
@@ -319,7 +319,7 @@ public class DtcInfo {
             catch (Throwable t) { err = t.getMessage() != null ? t.getMessage() : t.toString(); }
             final String ft = text, fe = err;
             ui.post(new Runnable() { public void run() { cb.on(ft, fe); } });
-        }}, "TNIA").start();
+        }}, "TN LauncherIA").start();
     }
 
     private static void auth(Context c, HttpURLConnection h) {

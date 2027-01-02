@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Android-4.1%2B-FE3211?labelColor=16181d&logo=android&logoColor=white" alt="Android 4.1+">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/huuthitv95/TN-Launcher?color=FE3211&labelColor=16181d&label=licencia" alt=""></a>
 <br><br>
-<b>Español</b> · <a href="README.en.md">English</a> · <a href="#português">Português</a> · <a href="#türkçe">Türkçe</a> &nbsp;|&nbsp; <b><a href="https://huuthitv95.github.io/TN-Launcher/">https://huuthitv95.github.io/TN-Launcher/</a></b>
+<b>Español</b> · <a href="README.en.md">English</a> · <a href="#português">Português</a> · <a href="#türkçe">Türkçe</a> &nbsp;|&nbsp; <b><a href="https://huuthitv95.github.io/TN-Launcher/">https://huuthitv95.github.io/TN-Launcher</a></b>
 </div>
 
 **TN Launcher** es una pantalla de inicio (launcher) **gratis, sin anuncios y de código abierto** para las pantallas Android de los carros. Se instala como una app más, **sin flashear ni tocar el sistema**: si no te gusta, la quitas y todo queda como estaba. Nació para revivir las radios que dicen *«Android 6»* pero por dentro corren Android 4, y también funciona en pantallas modernas.
@@ -20,7 +20,7 @@
 </table>
 
 > [!WARNING]
-> **TN Launcher es gratis y no se vende.** Las únicas fuentes oficiales son [Google Play](https://play.google.com/store/apps/details?id=com.tnlauncher), este repositorio y [https://huuthitv95.github.io/TN-Launcher/](https://huuthitv95.github.io/TN-Launcher/). **tnfastvn.com no es nuestro**, aunque diga ser el sitio oficial y cobre por un «TN Launcher Pro». Si te cobraron por TN Launcher, no fuimos nosotros: [avísanos](https://github.com/huuthitv95/TN-Launcher/issues).
+> **TN Launcher es gratis y no se vende.** Las únicas fuentes oficiales son [Google Play](https://play.google.com/store/apps/details?id=com.tnlauncher), este repositorio y [https://huuthitv95.github.io/TN-Launcher](https://huuthitv95.github.io/TN-Launcher/). **tnfastvn.com no es nuestro**, aunque diga ser el sitio oficial y cobre por un «TN Launcher Pro». Si te cobraron por TN Launcher, no fuimos nosotros: [avísanos](https://github.com/huuthitv95/TN-Launcher/issues).
 
 **Contenido:** [Qué trae](#-qué-trae) · [Temas](#-temas) · [TN Launcher Link](#-tnlauncher-link-tu-celular-en-la-pantalla-del-carro) · [Instalación](#-instalación) · [Compatibilidad](#-compatibilidad) · [Preguntas](#-preguntas-frecuentes) · [Apoya](#-apoya-el-proyecto)
 
@@ -40,7 +40,7 @@
 <tr><td width="30%">🌗 <b>Claro u oscuro</b></td><td>A mano, por horario, con el amanecer y el atardecer o según el sistema.</td></tr>
 <tr><td width="30%">📐 <b>Horizontal y vertical</b></td><td>Barra normal, compacta o lateral, y reproductor a la izquierda o a la derecha.</td></tr>
 <tr><td width="30%">💾 <b>Copia de seguridad</b></td><td>Tu configuración en un archivo, en la pantalla o en una USB. Sin nube.</td></tr>
-<tr><td width="30%">🌍 <b>14 idiomas</b></td><td>Vietnamita (principal), español, inglés, portugués, francés, italiano, alemán, malayo, árabe, turco, chino, húngaro, polaco y ruso.</td></tr>
+<tr><td width="30%">🌍 <b>14 idiomas</b></td><td>Español, inglés, portugués, francés, italiano, alemán, malayo, árabe, turco, chino, húngaro, polaco, ruso y japonés.</td></tr>
 </table>
 
 👉 Las novedades de cada versión están en [Releases](https://github.com/huuthitv95/TN-Launcher/releases).
@@ -55,6 +55,7 @@ Todos vienen en versión clara y oscura. Los de pago son opcionales: ayudan a so
 <tr><td width="50%" align="center"><img src="docs/readme/es/tema-faro.webp" alt="Faro"><br><b>Faro</b> · de pago<br><sub>Tu carro desde arriba, con los faros encendidos</sub></td><td width="50%" align="center"><img src="docs/readme/es/tema-carbono.webp" alt="Carbono"><br><b>Carbono</b> · de pago<br><sub>Tu carro en grande y tarjetas limpias</sub></td></tr>
 <tr><td width="50%" align="center"><img src="docs/readme/es/tema-cards.webp" alt="Premium Cards"><br><b>Premium Cards</b> · de pago<br><sub>Tarjetas sobrias y un reproductor que se esconde</sub></td><td width="50%" align="center"><img src="docs/readme/es/tema-cockpit.webp" alt="Sport Cockpit"><br><b>Sport Cockpit</b> · de pago<br><sub>Tablero deportivo con el mapa redondo</sub></td></tr>
 <tr><td width="50%" align="center"><img src="docs/readme/es/tema-mirage.webp" alt="Mirage Glass"><br><b>Mirage Glass</b> · de pago<br><sub>Tarjetas de vidrio y el celular al costado</sub></td><td width="50%" align="center"><img src="docs/readme/es/tema-cristal.webp" alt="Cristal"><br><b>Cristal</b> · de pago<br><sub>El mapa a pantalla completa bajo paneles de vidrio</sub></td></tr>
+<tr><td colspan="2" align="center"><img src="docs/readme/es/tema-halo.webp" alt="Halo" width="50%"><br><b>Halo</b> · de pago<br><sub>Velocímetro al centro y dos tarjetas para el mapa, videos o apps</sub></td></tr>
 </table>
 
 **Cómo desbloquear los de pago:** en **Google Play** se compran dentro de la app, uno por uno. En la **versión de GitHub**, con una donación en [Ko-fi](https://ko-fi.com/tnlauncher) o un aporte único en [GitHub Sponsors](https://github.com/sponsors/huuthitv95): 1 tema por 5 USD o 2 por 8 USD.
@@ -69,7 +70,10 @@ Lleva la pantalla de tu celular Android a la del carro **por Wi-Fi, sin cables y
 2. Conecta la pantalla del carro al punto de acceso Wi-Fi del celular.
 3. En TN Launcher Link desliza **Comenzar** y elige tu pantalla.
 
-**[⬇️ Descargar TN Launcher Link](https://github.com/huuthitv95/TN-Launcher/releases/latest/download/TN-Launcher-Link.apk)** · Muy pronto también en Google Play. Es gratis y sin anuncios; su código es cerrado (ver [`link/`](link/)). Mientras manejas, úsala solo para mapas, música y llamadas.
+<a href="https://play.google.com/store/apps/details?id=com.tnlauncher.link"><img src="docs/readme/google-play-es.svg" height="60" alt="Descargar TN Launcher Link en Google Play"></a>&nbsp;&nbsp;
+<a href="https://github.com/huuthitv95/TN-Launcher/releases/latest/download/TN Launcher-Link.apk"><img src="docs/readme/es/apk.png" height="60" alt="Descargar el APK de TN Launcher Link"></a>
+
+Es gratis y sin anuncios; su código es cerrado (ver [`link/`](link/)). Mientras manejas, úsala solo para mapas, música y llamadas.
 
 <sub>En la imagen, el tema de pago Mirage Glass. El panel del celular también funciona con los temas gratis.</sub>
 
@@ -82,11 +86,11 @@ Lleva la pantalla de tu celular Android a la del carro **por Wi-Fi, sin cables y
 | **Descarga** | [Abrir en Google Play](https://play.google.com/store/apps/details?id=com.tnlauncher) | [Última versión](https://github.com/huuthitv95/TN-Launcher/releases/latest) |
 
 **Con el APK:**
-1. Descarga **`TN-Launcher-x.y.z.apk`** y cópialo a la pantalla (si usas USB, pásalo primero a la memoria interna).
+1. Descarga **`TN Launcher-x.y.z.apk`** y cópialo a la pantalla (si usas USB, pásalo primero a la memoria interna).
 2. Activa **Ajustes → Seguridad → Orígenes desconocidos** e instálalo.
 3. Presiona **Inicio** y elige **TN Launcher → Siempre**. Un asistente te guía en lo demás.
 
-**¿Ya tenías la versión de GitHub?** Puedes pasarte a Google Play sin perder tus temas ni tus ajustes: no la desinstales y, cuando Play tenga una versión más nueva que la tuya, toca **Actualizar**. El paso a paso está en [https://huuthitv95.github.io/TN-Launcher/](https://huuthitv95.github.io/TN-Launcher/preguntas.html).
+**¿Ya tenías la versión de GitHub?** Puedes pasarte a Google Play sin perder tus temas ni tus ajustes: no la desinstales y, cuando Play tenga una versión más nueva que la tuya, toca **Actualizar**. El paso a paso está en [https://huuthitv95.github.io/TN-Launcher](https://huuthitv95.github.io/TN-Launcher/preguntas.html).
 
 **Android Auto en pantallas que no lo traen:** instala [Open Headunit](https://github.com/andreknieriem/headunit-revived/releases), conecta el celular por USB y toca **Android Auto**.
 
@@ -124,7 +128,7 @@ El mapa en vivo necesita internet; con el mapa sin conexión no. Si dice «Sin s
 En <b>Ajustes → Sistema</b> puedes volver al menú de fábrica o desinstalarlo. Si la pantalla quedara en negro, reiníciala (botón <b>RES</b> o apaga y enciende el carro).
 </details>
 
-Hay más respuestas y guías en [https://huuthitv95.github.io/TN-Launcher/](https://huuthitv95.github.io/TN-Launcher/preguntas.html).
+Hay más respuestas y guías en [https://huuthitv95.github.io/TN-Launcher](https://huuthitv95.github.io/TN-Launcher/preguntas.html).
 
 ## 🔒 Privacidad
 
@@ -146,6 +150,7 @@ TN Launcher lo creó y lo mantiene [huuthitv95](https://github.com/huuthitv95), 
 <tr><td align="center" width="25%"><a href="https://github.com/imccyu"><img src="https://avatars.githubusercontent.com/u/276526105?v=4&s=120" width="72" height="72" alt="imccyu"><br><b>imccyu</b></a><br><sub>Turco y control de idiomas</sub></td><td align="center" width="25%"><a href="https://github.com/iznDev"><img src="https://avatars.githubusercontent.com/u/121131018?v=4&s=120" width="72" height="72" alt="iznDev"><br><b>iznDev</b></a><br><sub>Carátulas en internet</sub></td><td align="center" width="25%"><a href="https://github.com/darlo-Pl"><img src="https://avatars.githubusercontent.com/u/357112707?v=4&s=120" width="72" height="72" alt="darlo-Pl"><br><b>darlo-Pl</b></a><br><sub>Polaco</sub></td><td align="center" width="25%"><a href="https://github.com/9M2PJU"><img src="https://avatars.githubusercontent.com/u/991353?v=4&s=120" width="72" height="72" alt="9M2PJU"><br><b>9M2PJU</b></a><br><sub>Malayo</sub></td></tr>
 <tr><td align="center" width="25%"><a href="https://github.com/MartinDean07"><img src="https://avatars.githubusercontent.com/u/81487973?v=4&s=120" width="72" height="72" alt="MartinDean07"><br><b>MartinDean07</b></a><br><sub>Árabe</sub></td><td align="center" width="25%"><a href="https://github.com/gugezhushou789-dotcom"><img src="https://avatars.githubusercontent.com/u/304327512?v=4&s=120" width="72" height="72" alt="gugezhushou789-dotcom"><br><b>gugezhushou789-dotcom</b></a><br><sub>Chino</sub></td><td align="center" width="25%"><a href="https://github.com/solovey1"><img src="https://github.com/solovey1.png?size=120" width="72" height="72" alt="solovey1"><br><b>solovey1</b></a><br><sub>Ruso</sub></td><td align="center" width="25%"><a href="https://github.com/jadjer"><img src="https://github.com/jadjer.png?size=120" width="72" height="72" alt="jadjer"><br><b>jadjer</b></a><br><sub>Ruso</sub></td></tr>
 <tr><td align="center" width="25%"><a href="https://github.com/vickoc911"><img src="https://github.com/vickoc911.png?size=120" width="72" height="72" alt="vickoc911"><br><b>vickoc911</b></a><br><sub>Mapa más quieto</sub></td><td align="center" width="25%"><a href="https://github.com/small2cats"><img src="https://github.com/small2cats.png?size=120" width="72" height="72" alt="small2cats"><br><b>small2cats</b></a><br><sub>Nombres del mapa</sub></td><td align="center" width="25%"><a href="https://github.com/wsx79"><img src="https://avatars.githubusercontent.com/u/68690475?v=4&s=120" width="72" height="72" alt="wsx79"><br><b>wsx79</b></a><br><sub>Pantalla completa y velocímetro</sub></td><td align="center" width="25%"><a href="https://github.com/marcellomazzini"><img src="https://github.com/marcellomazzini.png?size=120" width="72" height="72" alt="marcellomazzini"><br><b>marcellomazzini</b></a><br><sub>Boceto del tema Arco</sub></td></tr>
+<tr><td align="center" width="25%"><a href="https://github.com/4km0k"><img src="https://github.com/4km0k.png?size=120" width="72" height="72" alt="4km0k"><br><b>4km0k</b></a><br><sub>Japonés</sub></td><td align="center" width="25%"><a href="https://github.com/nisrulz"><img src="https://github.com/nisrulz.png?size=120" width="72" height="72" alt="nisrulz"><br><b>nisrulz</b></a><br><sub>Clima sin internet y automatización</sub></td><td align="center" width="25%"><a href="https://github.com/rhaulh"><img src="https://github.com/rhaulh.png?size=120" width="72" height="72" alt="rhaulh"><br><b>rhaulh</b></a><br><sub>Alertas del OBD con calor</sub></td><td align="center" width="25%"><a href="https://github.com/jaheaga"><img src="https://github.com/jaheaga.png?size=120" width="72" height="72" alt="jaheaga"><br><b>jaheaga</b></a><br><sub>Soporte de pantallas TW / Topway</sub></td></tr>
 </table>
 
 Gracias también a quienes reportan fallas y prueban cada versión en su carro.
@@ -167,7 +172,7 @@ O **TN Launcher** é um launcher grátis, sem anúncios e de código aberto para
 
 ### Türkçe
 
-**TN Launcher**, Android araç ekranları için ücretsiz, reklamsız ve açık kaynaklı bir başlatıcıdır (Android 4.1+, yaklaşık 3,5 MB). Herhangi bir uygulama gibi kurulur, flash gerektirmez. Canlı ve **çevrimdışı harita** (ülkenizi uygulamadan indirin), isteğe bağlı adım adım navigasyon, temalar (Klasik, Aurora, Cobalto, Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass ve Cristal), sesli uyarılar ve arıza kodlarıyla isteğe bağlı OBD-II tarayıcı paneli, Android Auto ve CarPlay düğmeleri, Bluetooth ve Android Auto için medya kartı, hız göstergesi, hava durumu, yağ değişimi hatırlatıcısı, özelleştirilebilir düzen (oynatıcı solda veya sağda, kompakt veya yan çubuk), açık/koyu temalar, dikey düzen, USB'ye ayar yedeği ve 13 dil. *Neden “TN Launcher”? Projenin adı: TN Launcher bir işletim sistemi değil, Android için bir başlatıcıdır.* [Site](https://huuthitv95.github.io/TN-Launcher/?lang=tr) · [Google Play](https://play.google.com/store/apps/details?id=com.tnlauncher) · [İndir](https://github.com/huuthitv95/TN-Launcher/releases/latest)
+**TN Launcher**, Android araç ekranları için ücretsiz, reklamsız ve açık kaynaklı bir başlatıcıdır (Android 4.1+, yaklaşık 3,5 MB). Herhangi bir uygulama gibi kurulur, flash gerektirmez. Canlı ve **çevrimdışı harita** (ülkenizi uygulamadan indirin), isteğe bağlı adım adım navigasyon, temalar (Klasik, Aurora, Cobalto, Faro, Carbono, Premium Cards, Sport Cockpit, Mirage Glass ve Cristal), sesli uyarılar ve arıza kodlarıyla isteğe bağlı OBD-II tarayıcı paneli, Android Auto ve CarPlay düğmeleri, Bluetooth ve Android Auto için medya kartı, hız göstergesi, hava durumu, yağ değişimi hatırlatıcısı, özelleştirilebilir düzen (oynatıcı solda veya sağda, kompakt veya yan çubuk), açık/koyu temalar, dikey düzen, USB'ye ayar yedeği ve 13 dil. *Neden “OS”? **Open Source** (açık kaynak) demek: TN Launcher bir işletim sistemi değil, başlatıcıdır; “TN Launcher” İtalyanca “yol” demektir.* [Site](https://huuthitv95.github.io/TN-Launcher/?lang=tr) · [Google Play](https://play.google.com/store/apps/details?id=com.tnlauncher) · [İndir](https://github.com/huuthitv95/TN-Launcher/releases/latest)
 </details>
 
 <br>

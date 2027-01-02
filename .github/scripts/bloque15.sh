@@ -91,12 +91,12 @@ go idioma:es 6
 go pref:auto_bright=false 4; go tema:oscuro 6; back
 setsys screen_brightness 200
 
-# ── #34: nombres de la lista de mapas (registro TNL-Mapas) ──
+# ── #34: nombres de la lista de mapas (registro TN LauncherMapas) ──
 adb logcat -c
 for L in es en ar; do
   go idioma:$L 6
   for c in africa asia australia-oceania central-america europe north-america south-america russia; do go mapa-nombres:$c/ 7; done
-  adb logcat -d -s TNL-Mapas:W | sed 's/^.*TNL-Mapas[^:]*: //' > "$OUT/mapas-$L.txt"; adb logcat -c
+  adb logcat -d -s TN LauncherMapas:W | sed 's/^.*TN LauncherMapas[^:]*: //' > "$OUT/mapas-$L.txt"; adb logcat -c
 done
 go idioma:es 6
 go mapa-lista:asia/ 12; shot e01-lista-asia

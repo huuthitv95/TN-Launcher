@@ -19,16 +19,16 @@ PY
     adb emu geo fix $(cat /tmp/fix) 2600 8 14 >/dev/null 2>&1; i=$((i+1)); sleep 1; done ) &
 GEO=$!
 video() { adb shell screenrecord --size 1158x540 --bit-rate 6000000 --time-limit $2 /data/local/tmp/v.mp4; adb pull /data/local/tmp/v.mp4 "$OUT/$1.mp4" >/dev/null 2>&1; }
-info() { adb logcat -c; go cristal:info 2; adb logcat -d -s TNL-Cristal:I | tr -d '\r' | grep -E "vidrio|Memoria|Vista|Proveedor|Teselas" | sed "s/^/$1 | /" | tee -a "$OUT/resumen.txt"; }
+info() { adb logcat -c; go cristal:info 2; adb logcat -d -s TN LauncherCristal:I | tr -d '\r' | grep -E "vidrio|Memoria|Vista|Proveedor|Teselas" | sed "s/^/$1 | /" | tee -a "$OUT/resumen.txt"; }
 adb install -r -g app-prueba.apk | tail -1
 adb logcat -c
 adb shell am start -n $A --es prueba saltar >/dev/null; sleep 10
 go idioma:es 3; go tema:oscuro 3; go pref:hide_navbar=true 2
 go tema-premium:cristal 1; go inicio 1; video 1-recien-instalado 45
-adb logcat -d -s TNL-Cristal:I | grep -c armar | sed 's/^/veces que se armó la pantalla al empezar: /' | tee -a "$OUT/resumen.txt"
+adb logcat -d -s TN LauncherCristal:I | grep -c armar | sed 's/^/veces que se armó la pantalla al empezar: /' | tee -a "$OUT/resumen.txt"
 info "1 recién instalado"
 # 16 dic. (S23 Ultra): con un archivo .map elegido que no abre, el mapa se apagaba y volvía cada 10 s
-rep() { adb logcat -c; go cristal:info 2; adb logcat -d -s TNL-Cristal:I | tr -d '\r' | grep -oE "repetidas: [0-9]+" | tail -1 | grep -oE "[0-9]+"; }
+rep() { adb logcat -c; go cristal:info 2; adb logcat -d -s TN LauncherCristal:I | tr -d '\r' | grep -oE "repetidas: [0-9]+" | tail -1 | grep -oE "[0-9]+"; }
 go mapa-archivo:/sdcard/no-existe.map 6; R0=$(rep); video 1b-archivo-que-no-abre 45; R1=$(rep)
 echo "archivo que no abre | teselas repetidas en 45 s: antes $R0, después $R1 $([ "${R1:-1}" = "${R0:-0}" ] && echo BIEN || echo FALLA)" | tee -a "$OUT/resumen.txt"
 info "1b archivo que no abre"

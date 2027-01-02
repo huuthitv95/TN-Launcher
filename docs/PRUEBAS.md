@@ -17,7 +17,7 @@ El script es `.github/scripts/smoke.sh`. La versión de prueba acepta `--es prue
 
 Cada push a `main` publica **«TN Launcher Prueba»** en el Release [`prueba`](https://github.com/huuthitv95/TN-Launcher/releases/tag/prueba):
 
-- Enlace fijo: https://github.com/huuthitv95/TN-Launcher/releases/download/prueba/TN-Launcher-prueba.apk
+- Enlace fijo: https://github.com/huuthitv95/TN-Launcher/releases/download/prueba/TN Launcher-prueba.apk
 - Se instala **junto a la normal** (paquete `com.tnlauncher.debug`), con el nombre «TN Launcher Prueba». No reemplaza ni toca la versión instalada.
 - Está firmada con la misma llave, así que cada prueba nueva **se instala encima** de la anterior sin desinstalar.
 - No avisa actualizaciones: para la siguiente prueba se vuelve a abrir el enlace.

@@ -1766,8 +1766,6 @@ Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	Что
 Desbloquear	Разблокировать
 Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Разблокируется пожертвованием. Все функции TN Launcher остаются бесплатными.
 Desbloqueado en esta pantalla. ¡Gracias por tu donación!	Разблокировано на этом головном устройстве. Спасибо за пожертвование!
-Prueba: volver a aplicar sin código	Тест: применить снова без кода
-Prueba: desbloquear como en la versión normal	Тест: разблокировать как в обычной версии
 1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. Пожертвуйте 5 USD в Ko-fi: отсканируйте код телефоном или перейдите по адресу {}.
 2. En el mensaje de la donación escribe el ID de esta pantalla:	2. В сообщении к пожертвованию напишите ID этого головного устройства:
 3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. Мы пришлём код TNL-XXXX-XXXX, обычно в тот же день. Введите его в разделе «У меня есть код».
@@ -1995,7 +1993,7 @@ Como la velocidad	Как скорость
 Reproducir al abrir	Запускать воспроизведение при открытии
 Le pide a la app que empiece a sonar. Casi todas las apps de música lo aceptan; algunas radios de fábrica no	Вы просите приложение начать воспроизведение. Большинство музыкальных приложений поддерживают эту функцию, а некоторые штатные автомобильные магнитолы — нет
 No elegiste ninguna imagen: el ícono queda como estaba. Toca Claro u Oscuro para elegir una	Вы не выбрали изображение; значок остался прежним. Нажмите «Светлый» или «Тёмный», чтобы сделать выбор
-# 2.41: предупреждение о поддельных страницах (https://huuthitv95.github.io/TN-Launcher/)
+# 2.41: предупреждение о поддельных страницах (tnfastvn.com)
 Cuidado con las estafas	Остерегайтесь мошенников
 TN Launcher es gratis y no se vende. tnfastvn.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	TN Launcher — бесплатный продукт, не предназначенный для продажи. Сайт tnfastvn.com и подобные ему ресурсы нам не принадлежат; не платите им и ничего с них не скачивайте. Единственные официальные источники — это:
 Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado TN Launcher.	Если когда-нибудь будет создана новая страница, мы объявим об этом здесь, а также везде, где мы обычно продвигали TN Launcher.
@@ -2125,7 +2123,6 @@ Restaurar compras	Восстановить покупки
 Pago pendiente	Оплата ожидается
 {} es tuyo. Gracias por apoyar TN Launcher.	{} теперь ваша. Спасибо за поддержку TN Launcher.
 Buscando tus compras en Google Play…	Ищем ваши покупки в Google Play…
-No encontramos temas comprados con esta cuenta de Google.	С этим аккаунтом Google не куплено ни одной темы.
 Listo: tienes 1 tema comprado.	Готово: у вас 1 купленная тема.
 Listo: tienes {} temas comprados.	Готово: купленных тем: {}.
 Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Эта тема пока не продаётся в Google Play. Попробуйте позже.
@@ -2140,7 +2137,7 @@ Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit�
 Ver la página	Открыть страницу
 Descárgala e instálala en esta pantalla.	Скачайте и установите его на это головное устройство.
 Guarda información de las apps de audio en la carpeta Download	Сохраняет сведения об аудиоприложениях в папку Download
-Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	При каждом изменении обновляется копия в папке Download/TN-Launcher
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	При каждом изменении обновляется копия в папке Download/TN Launcher
 Estado de la luz del motor y monitores	Состояние лампы двигателя и мониторов
 Estado del sistema de combustible	Состояние топливной системы
 Carga del motor (%)	Нагрузка двигателя (%)
@@ -2410,7 +2407,7 @@ Esperando datos del escáner	Ожидание данных сканера
 En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	На верхней панели любой темы. Нажмите, чтобы открыть панель автомобиля
 Botón en la barra	Кнопка на панели
 Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	Рядом с Wi-Fi: нажмите, чтобы показать или скрыть данные; удерживайте, чтобы открыть эту страницу
-Datos (hasta 4)	Данные (до 4)
+Datos (hasta 8)	Данные (до 8)
 Lugar {}	Место {}
 Ya hay {}: quita uno para elegir este	Уже выбрано {}: уберите один, чтобы выбрать этот
 Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	Показываются в порядке выбора. Если на вашем экране не помещаются все сразу, они сменяют друг друга каждые несколько секунд
@@ -2519,6 +2516,257 @@ Se cortó la conexión con el cable USB	Соединение с USB-кабеле
 El escáner no contesta: revisa que esté encendido y cerca	Сканер не отвечает: проверьте, что он включён и рядом
 No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	Не удалось подключиться к сканеру: проверьте, что магнитола в его сети Wi-Fi
 Se cortó la conexión con el escáner	Соединение со сканером прервалось
+# 2.56.1: música de fábrica NWD (diagnóstico)
+Música de fábrica NWD: {}	Заводская музыка NWD: {}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	события времени: {} · отправлено кнопок: {} · файл: {}
+avisos que no se pudieron leer: {}	события, которые не удалось прочитать: {}
+NWD: botón {} a la música de fábrica	NWD: кнопка «{}» в заводскую музыку
+NWD: error {}	NWD: ошибка {}
+con carátula	с обложкой
+sin carátula	без обложки
+no se pudo leer ({})	не удалось прочитать ({})
+Recorrido	Пробег
+En marcha	В пути
+Promedio	Средняя
+Altitud	Высота
+Tu viaje	Ваша поездка
+Tu viaje (GPS)	Ваша поездка (GPS)
+Motor (escáner OBD)	Двигатель (сканер OBD)
+Poner el viaje en cero	Сбросить поездку
+Datos del inicio	Данные на главном экране
+Ajustes de TN Launcher	Настройки TN Launcher
+Ajustes de la pantalla (Android)	Настройки магнитолы (Android)
+Ajustar	Изменить
+Según la hora	По времени суток
+Día	День
+Tarde	Вечер
+Noche	Ночь
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	По времени суток: день, вечер (и рассвет) и ночь. Если также выбрать Оформление → Режим → Авто, днём тема становится светлой
+Esconder las tarjetas	Скрытие карточек
+Hacia dónde se van	Куда они уходят
+Hacia abajo	Вниз
+Hacia arriba	Вверх
+¿Qué abrimos aquí?	Что открыть здесь?
+Mostrar u ocultar	Показать или скрыть
+Mostrar u ocultar las dos	Показать или скрыть обе
+Cambiar de lado	Поменять местами
+Una sobre otra	Одна над другой
+En esta pantalla no caben dos apps una sobre otra	На этом экране два приложения одно над другим не помещаются
+Con {} eliges desde la barra qué va en cada tarjeta	С темой {} вы выбираете на панели, что будет в каждой карточке
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	Чтобы открыть другое приложение в карточке, нужен Android 9 или новее. Здесь можно показать карту или видео TN Launcher
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	Чтобы его можно было перемещать и скрывать, закройте приложение в «Недавних» и откройте снова из TN Launcher
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	Два приложения одновременно, каждое в своей карточке: на панели вы выбираете, какое будет с каждой стороны, показываете их, скрываете, меняете местами или ставите одно над другим. В карточке также можно показать карту TN Launcher или видео из памяти. Без карточек остаётся чистая приборная панель: кольцевой спидометр с подсветкой вашего цвета, время из точек, данные поездки или двигателя, обслуживание и музыка на градиенте, который меняется днём, вечером и ночью. Для приложений в карточках нужен Android 9 или новее со свободными окнами; на других экранах карточки показывают карту и видео TN Launcher.
+Video	Видео
+Botón de navegación en la barra	Кнопка навигации на панели
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	Первая на панели. Без неё навигация через «Перейти к…» на карте
+Bluetooth de la pantalla ({}): {}	Bluetooth магнитолы ({}): {}
+avisos: {} · botones enviados: {}	уведомления: {} · отправлено кнопок: {}
+último aviso: hace {} s	последнее уведомление: {} с назад
+canción: {} — {}	трек: {} — {}
+celular: {} · {}	телефон: {} · {}
+escuchando	ожидание
+otra versión de la app de fábrica	другая версия заводского приложения
+la app de fábrica no respondió	заводское приложение не ответило
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	источник звука FYT: {} · возвращён после оповещения: {} · {}
+Microntek: botón {}	Microntek: кнопка {}
+nFore: botón {}	nFore: кнопка {}
+Goodocom: botón {}	Goodocom: кнопка {}
+FYT: botón {}	FYT: кнопка {}
+# 2.59: arreglos de casos reales
+Ocultar	Скрыть
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	Чтобы показать их снова: Настройки → Персонализация → Настройки Halo
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	Автоматически: данные двигателя, когда подключён сканер OBD; иначе данные поездки
+La app no se abrió en una ventana	Приложение не открылось в окне
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	Оно открылось на весь экран. Возможны три причины:\n\n• Оно уже было открыто. Закройте его в «Недавних» и попробуйте снова.\n• Свободные окна выключены. Их включают в настройках для разработчиков, а затем перезагружают магнитолу.\n• Ваша магнитола не разрешает их, даже если включить. Это зависит от производителя, и TN Launcher не может это изменить.\n\nМожно и дальше пользоваться картой TN Launcher на главном экране, а другое приложение открывать на весь экран.
+Ver cómo encenderlas	Как их включить
+Dejar el mapa de TN Launcher	Оставить карту TN Launcher
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	Соединение есть, но магнитола не смогла проверить, что оно безопасное. Почти всегда причина в неверной дате. На вашей магнитоле: {}\n\nПроверьте дату, время и год в настройках магнитолы и повторите попытку. Можно также запросить файл лицензии и передать его через USB.
+No encontramos compras	Покупки не найдены
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	В Google Play нет тем, купленных в аккаунте, который используется сейчас. Если вы уже покупали тему, проверьте аккаунт, особенно если их несколько:\n\n1. Откройте Play Маркет и нажмите на своё фото вверху справа.\n2. Выберите аккаунт, с которого была покупка. Это адрес почты, на который пришёл чек от Google.\n3. Вернитесь в TN Launcher и снова нажмите «Восстановить покупки».\n\nЕсли тема всё ещё не появилась, перезагрузите магнитолу и попробуйте ещё раз.
+Abrir Play Store	Открыть Play Маркет
+Volumen de Android: {} · fijo: {} · último toque: {}	Громкость Android: {} · фиксированная: {} · последнее нажатие: {}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	Приложение открылось на весь экран, хотя свободные окна включены. Попробуйте по порядку:\n\n1. Выключите и включите экран. После включения свободных окон это нужно сделать один раз.\n2. Закройте приложение в «Недавних» и снова откройте его из TN Launcher.\n3. Попробуйте другое приложение: некоторые не поддерживают окна.\n\nЕсли ни одно не открывается в окне, ваш экран этого не позволяет. Это зависит от производителя, и TN Launcher не может это изменить.
+¿Se ven las barras de Android?	Видны панели Android?
+Al tener otra app en una ventana	Когда другое приложение открыто в окне
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	Пока другое приложение открыто в окне, Android показывает свои панели, и TN Launcher не всегда может их скрыть. Когда вы уберёте окно, верхняя панель (время и уведомления) скроется сама.\n\nПанель с кнопками «Назад», «Домой» и «Недавние» скрывается в разделе Настройки → Система → «Скрыть системную панель». На некоторых экранах она закреплена.
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	Внимание: чтобы видеть другие приложения в карточках, нужен Android 9 или новее со свободными окнами, и некоторые экраны их не допускают. Карта и видео TN Launcher видны на всех экранах.
+Llenar el círculo con el ícono	Заполнить круг иконкой
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	Фон иконки доходит до края круга. Иконки без фона остаются прежними
+Fuente del reproductor	Источник плеера
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	Автоматически: то, что играет. Если выбрать приложение, карточка показывает его песню, даже если телефон передаёт другую по Bluetooth. Пока у этого приложения нет песни, остаётся автоматический режим
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	Внимание: Android удалит эту копию, если вы удалите TN Launcher. Перед удалением используйте «Сохранить копию» → «Выбрать другую папку…»
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	Внимание: Android удалит эту папку, если вы удалите TN Launcher. Если собираетесь его удалить, сохраните ещё одну копию через «Выбрать другую папку…» или скопируйте этот файл в другое место.
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	Если вы сохранили её до переустановки TN Launcher, Android не покажет её здесь: поищите в папке TN Launcher в памяти или на USB
+Faltan temas por activar	Есть темы, которые нужно активировать
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	Ваши настройки восстановлены. Осталось активировать: {}.\n\nОни были активированы с ID {1}, а у этого экрана теперь ID {2}. ID меняется после сброса до заводских настроек или при переносе копии на другой экран.\n\nНапишите нам через https://huuthitv95.github.io/TN-Launcher (Контакты), указав оба ID, и мы бесплатно активируем их снова.
+ID de esta pantalla	ID этого экрана
+Te lo pedimos si escribes por un tema que ya tenías	Мы попросим его, если вы напишете о теме, которая у вас уже была
+# 2.61: datos propios del OBD (#152)
+Datos propios	Свои данные
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	Для опытных: добавьте данные своей марки (коробка, бак…) или импортируйте список Torque Pro
+En pausa	На паузе
+Volver a intentar	Повторить
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	Сканер дважды отключился при чтении ваших данных, поэтому TN Launcher поставил их на паузу. Всё остальное продолжает работать
+Tus datos	Ваши данные
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	Они также отображаются на панели авто, в разделе «Данные в реальном времени» и, если вы их выберете, на верхней панели. Чтобы получать предупреждение, нажмите на значение и выберите «Уведомления»
+Agregar un dato	Добавить значение
+Con su cabecera, su PID y su fórmula	С заголовком, PID и формулой
+Importar una lista de Torque Pro	Импортировать список Torque Pro
+Un archivo .csv de la memoria o de una USB	Файл .csv из памяти или с USB
+Agregar ejemplos	Добавить примеры
+Cuatro datos que contesta el auto simulado, para conocer la función	Четыре значения, на которые отвечает симулированный автомобиль, чтобы познакомиться с функцией
+Eliminar todos	Удалить все
+Qué son y de dónde salen	Что это и откуда они берутся
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher только читает: он никогда ничего не меняет в автомобиле
+Buscando listas…	Поиск списков…
+No se encontró ninguna lista	Список не найден
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Скопируйте файл .csv из Torque Pro в память экрана или на USB и повторите попытку.
+Elige la lista	Выберите список
+Sin aviso	Без уведомления
+Quitar los avisos	Убрать уведомления
+Revisa el dato	Проверьте значение
+Cabecera (computador)	Заголовок (блок управления)
+General	Общий
+Fórmula	Формула
+Mínimo	Минимум
+Máximo	Максимум
+Leerlo	Считывать
+Eliminar	Удалить
+Ya hay {} encendidos: apaga uno primero	Уже включено {}: сначала отключите одно
+PID (en hexadecimal)	PID (в шестнадцатеричном виде)
+Aceite de la caja	Масло коробки
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = двигатель · 7E1 = коробка · пусто = общий
+21D9 o 221E1C	21D9 или 221E1C
+El máximo tiene que ser mayor que el mínimo	Максимум должен быть больше минимума
+Ya hay {} datos guardados: elimina alguno	Уже сохранено значений: {}. Удалите некоторые
+Quedó guardado, pero apagado: ya hay {} encendidos	Сохранено, но отключено: уже включено {}
+¿Eliminar este dato?	Удалить это значение?
+¿Eliminar todos tus datos?	Удалить все ваши данные?
+Se borran de esta pantalla. En el auto no cambia nada.	Они удаляются с этого экрана. В автомобиле ничего не меняется.
+Preguntándole al auto…	Запрос к автомобилю…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	Значение вне заданных минимума и максимума: проверьте формулу
+El auto contestó. Falta la fórmula	Автомобиль ответил. Не хватает формулы
+Respuesta	Ответ
+El auto contestó	Автомобиль ответил
+No salió el dato	Значение не получено
+El escáner no contestó a tiempo. Vuelve a intentarlo	Сканер не ответил вовремя. Повторите попытку
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	Этот файл не является списком Torque Pro. Нужен файл .csv со столбцами Name, ModeAndPID и Equation.
+Datos agregados: {}	Добавлено значений: {}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	Они отключены: включите те, которые хотите видеть, до {} одновременно.
+No se agregaron porque pueden cambiar algo en el auto: {}	Не добавлены, так как могут что-то изменить в автомобиле: {}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	Не добавлены, так как TN Launcher не понимает их код или формулу: {}
+Ya los tenías: {}	Уже были: {}
+Lista de Torque Pro	Список Torque Pro
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	Помимо стандартных данных многие автомобили передают другие, зависящие от марки и модели: температуру автоматической коробки, литры в баке, давление турбины…\n\nЧтобы прочитать такое значение, нужны его заголовок (блок управления), PID и формула. Другие владельцы публикуют их на форумах вашей модели, почти всегда в виде списков для Torque Pro (.csv): их можно импортировать здесь.\n\n1. Добавьте значение или импортируйте список.\n2. Нажмите на него и выберите «Проверить» при работающем двигателе.\n3. Сравните с другим сканером или с ожидаемым значением: формула от другой модели может дать неверное число.\n\nTN Launcher только читает. Коды, которые могут что-то изменить в автомобиле, не отправляются.
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	Этот сканер не позволяет использовать такой заголовок (бывает у очень простых ELM327)
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	Этот автомобиль не использует CAN: здесь можно читать только свои данные без заголовка
+Este auto usa cabeceras de 29 bits, como 18DA10F1	Этот автомобиль использует 29-битные заголовки, например 18DA10F1
+Este auto usa cabeceras de 3 cifras, como 7E0	Этот автомобиль использует трёхзначные заголовки, например 7E0
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	После этого заголовка сканер не возвращается к обычному чтению, поэтому TN Launcher его не использует
+El escáner no volvió a la lectura normal	Сканер не вернулся к обычному чтению
+Se cortó la conexión con el escáner al pedir este dato	Соединение со сканером прервалось при запросе этого значения
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	PID указывается в шестнадцатеричном виде: 4 знака (21D9) или 6 (221E1C)
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	Этот код может что-то изменить в автомобиле. TN Launcher только читает, поэтому не отправляет его
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	Заголовок должен быть диагностическим: 3 знака (7E1) или, для 29-битных автомобилей, 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	В автомобиле нет такого значения (запрос отклонён)
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	Автомобиль не ответил. Проверьте заголовок и PID и убедитесь, что двигатель работает
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	Не удалось понять формулу. Пример: A*256+B или (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher пока не понимает эту функцию Torque: {}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	В формуле используется {}, но в ответе автомобиля нет столько байтов
+La fórmula no da un número con esta respuesta	С этим ответом формула не даёт числа
+# 2.61: prueba gratis de temas y aviso en celulares
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	Пользуйтесь темой {} бесплатно {1} минут. Деньги не списываются, карту добавлять не нужно.
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	Каждую тему можно попробовать только один раз, минуты считаются только при включённом экране. После окончания вернётся ваша текущая тема; если вы едете, она сменится, когда машина остановится.
+Si empiezas, se termina la prueba de {}.	Если начать, пробный период {} закончится.
+Empezar la prueba	Начать пробный период
+¿Quieres probarlo antes?	Хотите сначала попробовать?
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	Вы уже пробовали {} на этом устройстве. Бесплатно попробовать каждую тему можно один раз.
+¿Vas a usar TN Launcher en tu carro?	Вы будете использовать TN Launcher в машине?
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher создана для Android-экрана автомобиля. Подойдёт и планшет или телефон, которым вы больше не пользуетесь, закреплённый горизонтально на панели.\n\nЕсли в машине есть экран на Android, установите её туда, чтобы получить максимум.
+Usarla en este equipo	Использовать на этом устройстве
+Cómo instalarla en mi pantalla	Как установить на мой экран
+Instalar TN Launcher en la pantalla del carro	Установка TN Launcher на экран автомобиля
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. На экране автомобиля откройте Google Play и найдите «TN Launcher».\n2. Установите её и выберите главным экраном.\n3. Если вы купили тему, войдите там в тот же аккаунт Google и нажмите «Восстановить покупки».\n\nПолная инструкция — на https://huuthitv95.github.io/TN-Launcher.
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. На экране автомобиля откройте https://huuthitv95.github.io/TN-Launcher и скачайте TN Launcher. Можно также скачать здесь и перенести файл на флешке.\n2. Откройте файл, чтобы установить. Работает на Android 4.1 и новее.\n3. Выберите TN Launcher главным экраном.
+Recorridos y puntos	Треки и точки
+Agregar un archivo	Добавить файл
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	GPX, KML, KMZ или GeoJSON из памяти или с USB-накопителя: показывается на карте главного экрана
+Puntos: {}	Точек: {}
+El archivo no tiene recorridos ni puntos	В файле нет ни треков, ни точек
+El archivo es muy grande para esta pantalla	Файл слишком большой для этого устройства
+Buscando recorridos…	Поиск треков…
+No se encontró ningún recorrido	Треки не найдены
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Скопируйте файл .gpx, .kml, .kmz или .geojson в память устройства или на USB-накопитель и попробуйте снова.
+Elige el recorrido	Выберите трек
+Ya hay {} archivos: quita uno primero	Файлов уже {}: сначала удалите один
+Ver en el mapa	Посмотреть на карте
+Mostrar en el mapa	Показать на карте
+Ir al inicio del recorrido	К началу трека
+Ir a un punto…	К точке…
+Punto {}	Точка {}
+Recorrido agregado: {}	Трек добавлен: {}
+Leyendo el archivo…	Чтение файла…
+¿Quitar este recorrido?	Удалить этот трек?
+Espera a que el mapa encuentre tu ubicación	Подождите, пока карта определит ваше местоположение
+Mostrar el saludo	Показывать приветствие
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	«Доброе утро» и ваше имя вверху главного экрана
+{} no muestra el saludo	{} не показывает приветствие
+# 2.63
+Gigante	Гигантский
+Ubicación por internet · aproximada	Местоположение по интернету · приблизительно
+Sin GPS	Нет GPS
+¿Dónde quieres ver la ruta?	Где показывать маршрут?
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	На карте TN Launcher маршрут виден прямо здесь. Другое приложение откроет Google Maps, Waze или похожее.\n\nЭто можно изменить позже: Настройки → Карта и погода.
+En otra app	В другом приложении
+¿Qué no funciona?	Что не работает?
+La música no aparece o los botones no responden	Музыка не отображается или кнопки не отвечают
+El mapa o la velocidad no funcionan	Не работает карта или скорость
+Otra cosa	Другое
+TN Launcher puede leer la canción de tus apps	TN Launcher может читать трек из ваших приложений
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	У TN Launcher нет разрешения читать трек. Нажмите, чтобы включить
+Hay música sonando	Музыка играет
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	Музыка не обнаружена. Включите трек, переключите его один раз и вернитесь сюда
+La fuente del reproductor está en automática	Источник плеера — автоматический
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	Плеер закреплён за одним приложением. Нажмите, чтобы сделать автоматическим
+TN Launcher tiene permiso de ubicación	У TN Launcher есть доступ к местоположению
+Falta el permiso de ubicación. Toca para darlo	Нет доступа к местоположению. Нажмите, чтобы разрешить
+La ubicación de la pantalla está encendida	Местоположение на магнитоле включено
+La ubicación de la pantalla está apagada. Toca para encenderla	Местоположение на магнитоле выключено. Нажмите, чтобы включить
+La ubicación por internet está encendida	Местоположение по интернету включено
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	Местоположение по интернету выключено. Нажмите и выберите «Высокая точность», если она есть
+El GPS de la pantalla funciona	GPS магнитолы работает
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	GPS пока без сигнала. Поставьте машину под открытое небо на 5 минут; если не поможет, проверьте антенну GPS
+El mapa en vivo está encendido	Живая карта включена
+El mapa en vivo está apagado. Toca para abrir sus ajustes	Живая карта выключена. Нажмите, чтобы открыть её настройки
+Revisa esto primero	Сначала проверьте это
+Sigue sin funcionar	Всё ещё не работает
+Ya funciona	Теперь работает
+Enviar el reporte desde tu celular	Отправить отчёт с телефона
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	Сохраните файл через «Экспорт заводского приложения Bluetooth», сфотографируйте диагностику плеера и загрузите всё на этой странице:
+Toma fotos del diagnóstico y súbelas en esta página:	Сфотографируйте диагностику и загрузите фото на этой странице:
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	Команде TN Launcher отправляются: диагностика, модель магнитолы и то, что вы напишете здесь. Ваше местоположение, контакты и данные телефона не отправляются.
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	Также заводские приложения Bluetooth, музыки и радио, чтобы научиться их читать
+¿Qué pasa? Marca y modelo del carro o la pantalla	Что происходит? Марка и модель машины или магнитолы
+Tu correo o usuario, para responderte (opcional)	Ваша почта или имя пользователя для ответа (необязательно)
+Enviar reporte	Отправить отчёт
+Enviar	Отправить
+Enviando… no apagues la pantalla	Отправка… не выключайте магнитолу
+Enviando…	Отправка…
+Ya enviaste varios reportes hoy. Inténtalo mañana	Сегодня вы уже отправили несколько отчётов. Попробуйте завтра
+No se pudo enviar. Revisa el internet de la pantalla	Не удалось отправить. Проверьте интернет на магнитоле
+¡Gracias! Reporte enviado	Спасибо! Отчёт отправлен
+Tu número de reporte es	Номер вашего отчёта
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	Ответ смотрите на https://huuthitv95.github.io/TN-Launcher/reporte по этому номеру.
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	Файл не загрузился, но диагностика дошла.
+¿No aparece la música?	Музыка не отображается?
+Revisa qué falta y, si sigue igual, envía el reporte	Проверьте, чего не хватает, и, если не поможет, отправьте отчёт
+¿El mapa o la velocidad no funcionan?	Не работает карта или скорость?
+Ayuda y reportes	Помощь и отчёты
+Prueba: volver a aplicar sin código	Тест: применить снова без кода
+Prueba: desbloquear como en la versión normal	Тест: разблокировать как в обычной версии
+No encontramos temas comprados con esta cuenta de Google.	С этим аккаунтом Google не куплено ни одной темы.
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	При каждом изменении обновляется копия в папке Download/TN-Launcher
+Datos (hasta 4)	Данные (до 4)
 Policía	Полиция
 Cámara de velocidad	Камера скорости
 Cámara de semáforo	Камера на светофоре
@@ -2591,7 +2839,6 @@ Estrechamiento del arcén	Сужение обочины
 Puente estrecho	Узкий мост
 Paso de peatones elevado	Приподнятый пешеходный переход
 Paso de peatones en vía rápida	Пешеходный переход на скоростной дороге
-
 Waze Mod	Waze Mod
 Datos de Waze Mod	Waze Mod data
 Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Shows the maneuver, speed limit and Waze Mod v14+ alerts on the screen
@@ -2637,7 +2884,6 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
-# Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Название улицы: {}
 Calles que cruzan: {}	Пересекаемые улицы: {}
 Calles que cruzan: internet	Пересекаемые улицы: интернет

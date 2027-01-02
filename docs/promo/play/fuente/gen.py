@@ -8,14 +8,14 @@ C=R+"/docs/play/ficha-2026-12/cap"; S=R+"/site/img"; FOTO=R+"/docs/play/ficha-20
 SZ={"land":(1600,900,1.25),"port":(1080,1350,4/3),"story":(1080,1920,1)}
 T={"es":dict(h1="TN Launcher ya está en Google Play",p1="Tu pantalla Android de carro, como nueva. Gratis, sin anuncios y de código abierto.",r1="Android 6 o más nuevo",
   h2="Elige cómo se ve tu pantalla",p2="10 temas, en claro y oscuro: 4 gratis y 6 de pago, opcionales. Todo lo demás es gratis.",pago="de pago",gratis="gratis",
-  h3="Dos formas de instalarlo",a3="Google Play",a3p="Pantallas con Android 6 o más nuevo y Play Store. Las actualizaciones llegan por la tienda.",b3="APK",b3p="Cualquier pantalla, desde Android 4.1. En https://huuthitv95.github.io/TN-Launcher/ y en GitHub.",w3="Cuidado: tnfastvn.com no es nuestra. TN Launcher es gratis y no se vende.",
+  h3="Dos formas de instalarlo",a3="Google Play",a3p="Pantallas con Android 6 o más nuevo y Play Store. Las actualizaciones llegan por la tienda.",b3="APK",b3p="Cualquier pantalla, desde Android 4.1. En https://huuthitv95.github.io/TN-Launcher y en GitHub.",w3="Cuidado: tnfastvn.com no es nuestra. TN Launcher es gratis y no se vende.",
   h4="Regalamos el tema Carbono",p4="Para algunas personas que comenten con una foto de su pantalla usando TN Launcher y el país desde donde publican.",
   t4="Escogemos las 20 fotos que más nos gusten de esta publicación. Comenta hasta el 27 de diciembre, 8 p. m. (hora de Colombia). ",
   c4="Un código por persona. Sirve la foto con cualquier versión de TN Launcher, con el carro quieto. El código es para la versión de Google Play (Android 6 o más nuevo) y vence el 31 de enero de 2027.",
   g="Google Play y el logotipo de Google Play son marcas comerciales de Google LLC."),
  "en":dict(h1="TN Launcher is now on Google Play",p1="Your Android car screen, like new. Free, no ads, open source.",r1="Android 6 or newer",
   h2="Choose how your screen looks",p2="10 themes, light and dark: 4 free and 6 paid, all optional. Everything else is free.",pago="paid",gratis="free",
-  h3="Two ways to install it",a3="Google Play",a3p="Screens with Android 6 or newer and the Play Store. Updates come through the store.",b3="APK",b3p="Any screen, from Android 4.1. On https://huuthitv95.github.io/TN-Launcher/ and GitHub.",w3="Careful: tnfastvn.com isn't ours. TN Launcher is free and not for sale.",
+  h3="Two ways to install it",a3="Google Play",a3p="Screens with Android 6 or newer and the Play Store. Updates come through the store.",b3="APK",b3p="Any screen, from Android 4.1. On https://huuthitv95.github.io/TN-Launcher and GitHub.",w3="Careful: tnfastvn.com isn't ours. TN Launcher is free and not for sale.",
   h4="We're giving away the Carbono theme",p4="For some of the people who comment with a photo of their screen running TN Launcher and the country they're posting from.",
   t4="We'll pick our 20 favorite photos from this post. Comment by December 27, 8 PM Colombia time (UTC-5). ",
   c4="One code per person. Any version of TN Launcher counts for the photo. Take it while parked. The code is for the Google Play version (Android 6 or newer) and expires January 31, 2027.",
@@ -65,7 +65,7 @@ def p2(L,f,t,n):
 def p3(L,f,t,n):
     l=f=="land"; s=f=="story"; fs=30 if l else 40 if s else 36
     ck=lambda a,p,x:f'<div class="k" style="flex:1"><b style="font-size:{fs+12}px;font-weight:900;letter-spacing:-.02em">{a}</b><p style="font-size:{fs-2}px;color:#d5d8dd;margin:12px 0 24px">{p}</p><div style="margin-top:auto">{x}</div></div>'
-    c=(ck(t["a3"],t["a3p"],play(L,76))+ck(t["b3"],t["b3p"],f'<div style="height:76px;border-radius:38px;background:#FE3211;display:flex;align-items:center;padding:0 34px;font-size:32px;font-weight:700">https://huuthitv95.github.io/TN-Launcher/</div>'))
+    c=(ck(t["a3"],t["a3p"],play(L,76))+ck(t["b3"],t["b3p"],f'<div style="height:76px;border-radius:38px;background:#FE3211;display:flex;align-items:center;padding:0 34px;font-size:32px;font-weight:700">https://huuthitv95.github.io/TN-Launcher</div>'))
     av=f'<p style="font-size:{fs-3}px;font-weight:500;color:#FFB4A3">{t["w3"]}</p>'
     if l: return f'<div class="t" style="left:70px;right:70px;top:66px">{marca(58)}<h1 style="font-size:84px;margin:34px 0 40px">{t["h3"]}</h1><div style="display:flex;gap:28px;width:100%;height:380px;margin-bottom:34px">{c}</div>{av}</div><div class="lg" style="left:70px;bottom:30px;font-size:14px">{t["g"]}</div>'
     return f'<div class="t" style="left:64px;right:64px;top:{170 if s else 64}px">{marca(70)}<h1 style="font-size:{104 if s else 98}px;margin:28px 0 {44 if s else 36}px">{t["h3"]}</h1><div style="display:flex;flex-direction:column;gap:26px;width:100%;margin-bottom:34px">{c}</div>{av}</div><div class="lg" style="left:64px;bottom:{330 if s else 26}px">{t["g"]}</div>'

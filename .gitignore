@@ -20,7 +20,4 @@ keystore.properties
 .DS_Store
 Thumbs.db
 
-# Temporales de QA (capturas, logs, cachés de verificación, claves de firma de pruebas)
-.tmp-qa/
 __pycache__/
-*.pyc

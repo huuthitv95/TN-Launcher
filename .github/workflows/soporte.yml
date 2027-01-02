@@ -33,7 +33,7 @@ jobs:
           a = 'try { openDrawer0(); } finally { s = keep; }'
           assert s.count(a) == 1
           s = s.replace(a, 'final long t0 = SystemClock.elapsedRealtime(); ' + a + ' final long t1 = SystemClock.elapsedRealtime(); '
-              'h.post(new Runnable() { public void run() { android.util.Log.i("TNL-Mide", "caja creada en " + (t1 - t0) + " ms, en pantalla en " + (SystemClock.elapsedRealtime() - t0) + " ms"); } });')
+              'h.post(new Runnable() { public void run() { android.util.Log.i("TN LauncherMide", "caja creada en " + (t1 - t0) + " ms, en pantalla en " + (SystemClock.elapsedRealtime() - t0) + " ms"); } });')
           open(p, 'w', encoding='utf-8').write(s)
           PY
           python3 /tmp/mide.py ../antes; python3 /tmp/mide.py .

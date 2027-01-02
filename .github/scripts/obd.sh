@@ -65,6 +65,6 @@ go idioma:es 6
 go obd-off 4; go inicio 3; shot v30-apagado-de-nuevo
 kill $GEO 2>/dev/null
 adb logcat -d | grep -E "FATAL EXCEPTION|AndroidRuntime: (java|Caused|\tat com.tnlauncher)" | tail -60 > $OUT/logcat.txt
-adb logcat -d | grep -iE "TNL-OBD|Obd" | tail -40 > $OUT/logcat-obd.txt
+adb logcat -d | grep -iE "TN LauncherOBD|Obd" | tail -40 > $OUT/logcat-obd.txt
 if grep -q "com.tnlauncher" $OUT/logcat.txt; then echo "CIERRE" > $OUT/CIERRES.txt; fi
 ls -l $OUT

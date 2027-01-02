@@ -27,7 +27,7 @@ for t in 1 2 3; do
   echo "instalación $t: $r"; echo "$r" | grep -q Success && break
   adb kill-server; sleep 5; adb wait-for-device; sleep 20
 done
-adb logcat -v time 'TNL-OBD:I' '*:S' > $OUT/logcat-obd.txt 2>&1 &
+adb logcat -v time 'TN LauncherOBD:I' '*:S' > $OUT/logcat-obd.txt 2>&1 &
 LC=$!
 shot() {
   rm -f /tmp/shot.png; rm -rf /tmp/emushot; mkdir -p /tmp/emushot

@@ -36,8 +36,9 @@ HOME = {'es': P + '/', 'en': P + '/?lang=en', 'fr': P + '/?lang=fr', 'it': P + '
 FALLBACK = ['en', 'es']
 
 # orden de las guías en el índice /guias/
-GUIDES = ['pantalla-android-real', 'android-4', 'tipos-de-pantalla', 'musica-bluetooth', 'escaner-obd2',
-          'android-auto-carplay', 'mapa-sin-conexion', 'tn-launcher-link', 'temas', 'mantenimientos']
+GUIDES = ['pantallas-revisadas', 'pantalla-android-real', 'error-al-instalar-apk', 'cambiar-pantalla-de-inicio', 'tipos-de-pantalla',
+          'bluetooth-por-fabricante', 'musica-bluetooth', 'sonido-y-volumen', 'escaner-obd2', 'obd2-datos-falsos', 'android-4',
+          'android-auto-carplay', 'mapa-sin-conexion', 'tnlauncher-link', 'temas', 'mantenimientos']
 
 UI = {
     'es': dict(home='Inicio', download='Descargar', guides='Guías', faq='Preguntas', news='Novedades', about='Acerca de',
@@ -46,7 +47,7 @@ UI = {
                c_comm='Comunidad', langs='Idiomas', read='Leer la guía', updated='Actualizado',
                g_title='Guías de TN Launcher', g_desc='Artículos prácticos sobre pantallas Android de carro: cómo saber qué tiene la tuya, música, OBD-II, mapas, Android Auto y más, escritos a partir del soporte real a usuarios.',
                g_lead='Artículos prácticos escritos a partir de lo que más nos consultan en GitHub, Reddit y Facebook. Cada uno explica el porqué, no solo los pasos, para que puedas resolverlo en tu propia pantalla.',
-               also='Esta página también está en', free='TN Launcher es gratis, de código abierto (GPL-3.0) y no se vende. Descárgalo solo desde https://huuthitv95.github.io/TN-Launcher/, Google Play o GitHub. Hecho en Colombia 🇨🇴.',
+               also='Esta página también está en', free='TN Launcher es gratis, de código abierto (GPL-3.0) y no se vende. Descárgalo solo desde https://huuthitv95.github.io/TN-Launcher, Google Play o GitHub. Hecho en Colombia 🇨🇴.',
                legal='Proyecto independiente, no afiliado a Google, Apple ni a ningún fabricante de vehículos o pantallas. Android Auto es marca de Google LLC y CarPlay, de Apple Inc. No manipules la pantalla mientras conduces.',
                more='Más guías'),
     'en': dict(home='Home', download='Download', guides='Guides', faq='FAQ', news="What's new", about='About',
@@ -55,7 +56,7 @@ UI = {
                c_comm='Community', langs='Languages', read='Read the guide', updated='Updated',
                g_title='TN Launcher guides', g_desc='Practical articles about Android car screens: how to tell what yours really runs, music, OBD-II, maps, Android Auto and more, written from real user support.',
                g_lead='Practical articles written from what people ask us most on GitHub, Reddit and Facebook. Each one explains the why, not just the steps, so you can solve it on your own screen.',
-               also='This page is also available in', free='TN Launcher is free, open source (GPL-3.0) and not for sale. Only download it from https://huuthitv95.github.io/TN-Launcher/, Google Play or GitHub. Made in Colombia 🇨🇴.',
+               also='This page is also available in', free='TN Launcher is free, open source (GPL-3.0) and not for sale. Only download it from https://huuthitv95.github.io/TN-Launcher, Google Play or GitHub. Made in Colombia 🇨🇴.',
                legal='Independent project, not affiliated with Google, Apple or any vehicle or screen maker. Android Auto is a trademark of Google LLC and CarPlay of Apple Inc. Don\'t operate the screen while driving.',
                more='More guides'),
     'fr': dict(home='Accueil', download='Télécharger', guides='Guides', faq='FAQ', news='Nouveautés', about='À propos',
@@ -64,7 +65,7 @@ UI = {
                c_comm='Communauté', langs='Langues', read='Lire le guide', updated='Mis à jour',
                g_title='Guides TN Launcher', g_desc="Articles pratiques sur les écrans Android de voiture : savoir ce que le vôtre exécute vraiment, musique, OBD-II, cartes, Android Auto et plus, écrits à partir du support réel aux utilisateurs.",
                g_lead="Des articles pratiques écrits à partir des questions qu'on nous pose le plus sur GitHub, Reddit et Facebook. Chacun explique le pourquoi, pas seulement les étapes, pour que vous puissiez résoudre le problème sur votre propre écran.",
-               also='Cette page existe aussi en', free="TN Launcher est gratuit, open source (GPL-3.0) et n'est pas à vendre. Téléchargez-le uniquement sur https://huuthitv95.github.io/TN-Launcher/, Google Play ou GitHub. Fait en Colombie 🇨🇴.",
+               also='Cette page existe aussi en', free="TN Launcher est gratuit, open source (GPL-3.0) et n'est pas à vendre. Téléchargez-le uniquement sur https://huuthitv95.github.io/TN-Launcher, Google Play ou GitHub. Fait en Colombie 🇨🇴.",
                legal="Projet indépendant, non affilié à Google, Apple ni à aucun fabricant de véhicules ou d'écrans. Android Auto est une marque de Google LLC et CarPlay, d'Apple Inc. Ne manipulez pas l'écran en conduisant.",
                more="Plus de guides"),
     'it': dict(home='Home', download='Scarica', guides='Guide', faq='Domande', news='Novità', about='Chi siamo',
@@ -73,7 +74,7 @@ UI = {
                c_comm='Comunità', langs='Lingue', read='Leggi la guida', updated='Aggiornato',
                g_title='Guide di TN Launcher', g_desc="Articoli pratici sugli schermi Android per auto: come capire cosa esegue davvero il tuo, musica, OBD-II, mappe, Android Auto e altro, scritti a partire dal supporto reale agli utenti.",
                g_lead="Articoli pratici scritti a partire da ciò che ci chiedono di più su GitHub, Reddit e Facebook. Ognuno spiega il perché, non solo i passaggi, così puoi risolvere il problema sul tuo schermo.",
-               also='Questa pagina è disponibile anche in', free="TN Launcher è gratuito, open source (GPL-3.0) e non si vende. Scaricalo solo da https://huuthitv95.github.io/TN-Launcher/, Google Play o GitHub. Fatto in Colombia 🇨🇴.",
+               also='Questa pagina è disponibile anche in', free="TN Launcher è gratuito, open source (GPL-3.0) e non si vende. Scaricalo solo da https://huuthitv95.github.io/TN-Launcher, Google Play o GitHub. Fatto in Colombia 🇨🇴.",
                legal="Progetto indipendente, non affiliato a Google, Apple né ad alcun produttore di veicoli o schermi. Android Auto è un marchio di Google LLC e CarPlay di Apple Inc. Non usare lo schermo mentre guidi.",
                more='Altre guide'),
     'pt': dict(home='Início', download='Baixar', guides='Guias', faq='Perguntas', news='Novidades', about='Sobre',
@@ -82,7 +83,7 @@ UI = {
                c_comm='Comunidade', langs='Idiomas', read='Ler o guia', updated='Atualizado',
                g_title='Guias do TN Launcher', g_desc="Artigos práticos sobre centrais multimídia Android: como saber o que a sua roda de verdade, música, OBD-II, mapas, Android Auto e mais, escritos a partir do suporte real aos usuários.",
                g_lead="Artigos práticos escritos a partir do que mais nos perguntam no GitHub, Reddit e Facebook. Cada um explica o porquê, não só os passos, para você resolver na sua própria tela.",
-               also='Esta página também está em', free="O TN Launcher é gratuito, de código aberto (GPL-3.0) e não é vendido. Baixe-o só em https://huuthitv95.github.io/TN-Launcher/, no Google Play ou no GitHub. Feito na Colômbia 🇨🇴.",
+               also='Esta página também está em', free="O TN Launcher é gratuito, de código aberto (GPL-3.0) e não é vendido. Baixe-o só em https://huuthitv95.github.io/TN-Launcher, no Google Play ou no GitHub. Feito na Colômbia 🇨🇴.",
                legal="Projeto independente, sem vínculo com Google, Apple ou qualquer fabricante de veículos ou de telas. Android Auto é marca da Google LLC e CarPlay, da Apple Inc. Não mexa na tela enquanto dirige.",
                more='Mais guias'),
     'ar': dict(home='الرئيسية', download='تنزيل', guides='الأدلة', faq='الأسئلة الشائعة', news='الجديد', about='حول',
@@ -91,7 +92,7 @@ UI = {
                c_comm='المجتمع', langs='اللغات', read='اقرأ الدليل', updated='آخر تحديث',
                g_title='أدلة TN Launcher', g_desc='مقالات عملية عن شاشات أندرويد في السيارات: كيف تعرف ما الذي تعمل به شاشتك فعلاً، والموسيقى، وOBD-II، والخرائط، وAndroid Auto وغيرها، مكتوبة من الدعم الفعلي للمستخدمين.',
                g_lead='مقالات عملية كتبناها من أكثر ما يسألنا عنه الناس على GitHub وReddit وFacebook. كل مقال يشرح السبب، لا الخطوات فقط، لكي تحلّ المشكلة على شاشتك بنفسك.',
-               also='هذه الصفحة متاحة أيضاً بـ', free='TN Launcher مجاني ومفتوح المصدر (GPL-3.0) ولا يُباع. نزّله فقط من https://huuthitv95.github.io/TN-Launcher/ أو Google Play أو GitHub. صُنع في كولومبيا 🇨🇴.',
+               also='هذه الصفحة متاحة أيضاً بـ', free='TN Launcher مجاني ومفتوح المصدر (GPL-3.0) ولا يُباع. نزّله فقط من https://huuthitv95.github.io/TN-Launcher أو Google Play أو GitHub. صُنع في كولومبيا 🇨🇴.',
                legal='مشروع مستقل، غير تابع لـ Google أو Apple أو أي مصنّع سيارات أو شاشات. Android Auto علامة تجارية لـ Google LLC وCarPlay لـ Apple Inc. لا تستخدم الشاشة أثناء القيادة.',
                more='أدلة أخرى'),
 }
@@ -128,10 +129,18 @@ PORTADA = {
     'guias/mapa-sin-conexion.html': ('vivo', 'aurora', 'solomapa', None),
     'guias/tn-launcher-link.html': ('vivo', 'mirage', 'celular', None),
     'guias/temas.html': ('tienda',),
+    'guias/pantallas-revisadas.html': ('fotos',),
+    'guias/obd2-datos-falsos.html': ('obd',),
+    'guias/bluetooth-por-fabricante.html': ('vivo', 'aurora', 'musica', None),
+    'guias/sonido-y-volumen.html': ('vivo', 'arco', 'musica', None),
+    'guias/cambiar-pantalla-de-inicio.html': ('vivo', 'clasico', 'inicio', None),
     'guias/mantenimientos.html': ('vivo', 'arco', 'mantes', None),
     'descargar.html': ('gira',), 'guia.html': ('vivo', 'faro', None, None), 'novedades.html': ('vivo', 'cockpit', None, None),
 }
-MINI = {'tipos-de-pantalla': '/TN-Launcher/img/comunidad/carro-tata-nexon.webp'}  # las demás miniaturas: img/guias/<guía>-<es|en>.webp
+MINI = {'tipos-de-pantalla': '/img/comunidad/carro-tata-nexon.webp', 'pantallas-revisadas': '/img/comunidad/carro-winca.webp',
+        'error-al-instalar-apk': '/img/comunidad/carro-lada-granta.webp', 'cambiar-pantalla-de-inicio': '/img/comunidad/carro-toyota-camry.webp',
+        'bluetooth-por-fabricante': '/img/comunidad/carro-buick.webp', 'sonido-y-volumen': '/img/comunidad/carro-polonia.webp',
+        'obd2-datos-falsos': '/img/obd-panel-en.webp'}  # las demás miniaturas: img/guias/<guía>-<es|en>.webp
 
 AD = '<div class="ad-slot" aria-hidden="true"></div>'
 

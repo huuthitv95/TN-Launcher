@@ -25,7 +25,7 @@ shot() {
 go() { adb shell am start -n $ACT --es prueba "$1" >/dev/null; sleep "${2:-5}"; }
 vistas() {  # $1 nombre, $2.. puntos x,y
   n=$1; shift
-  for p in "$@"; do adb logcat -c; go "vistas-en:$p" 2; echo "== $p" >> "$OUT/$n-vistas.txt"; adb logcat -d -s TNL-Vistas:I | grep TNL-Vistas >> "$OUT/$n-vistas.txt"; done
+  for p in "$@"; do adb logcat -c; go "vistas-en:$p" 2; echo "== $p" >> "$OUT/$n-vistas.txt"; adb logcat -d -s TN LauncherVistas:I | grep TN LauncherVistas >> "$OUT/$n-vistas.txt"; done
 }
 adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 25
 go idioma:es 6; go tema:oscuro 6; go tema-premium:cards 8; go inicio 4

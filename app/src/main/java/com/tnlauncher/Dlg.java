@@ -48,7 +48,6 @@ class Dlg extends AlertDialog {
         setCancelable(p.cancelable);
         if (p.cancelable) setCanceledOnTouchOutside(true);
         if (p.onCancel != null) setOnCancelListener(p.onCancel);
-        if (p.onDismiss != null) setOnDismissListener(p.onDismiss);
     }
 
     @Override

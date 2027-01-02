@@ -2,7 +2,7 @@
 # Prueba de regresión: recorre TODAS las pantallas, subpáginas y diálogos que tienen gancho de prueba, en orden,
 # y anota en qué paso se cierra la app (el proceso cambia de número) además del registro de cierres de Android.
 # Se lanza a mano antes de entregar una Prueba y antes de publicar (regresion.yml), partida en 3 trabajos por Android
-# que corren en paralelo. Uso: regresion.sh API APK CARPETA [PARTE: 1, 2, 3 o all]
+# que corren en paralelo, más la parte «casos» (2.59). Uso: regresion.sh API APK CARPETA [PARTE: 1, 2, 3, casos o all]
 API=$1; APK=$2; OUT=$3; PART=${4:-all}; mkdir -p $OUT
 part() { [ "$PART" = all ] || [ "$PART" = "$1" ]; }
 PKG=com.tnlauncher.debug
@@ -20,6 +20,8 @@ for t in 1 2 3; do
   echo "instalación $t: $r"; echo "$r" | grep -q Success && break
   adb kill-server; sleep 5; adb wait-for-device; sleep 20
 done
+# «casos» cambia la fecha de la pantalla: necesita root, y «adb root» corta el registro si se pide después
+[ "$PART" = casos ] && { adb root >/dev/null 2>&1; sleep 5; adb wait-for-device; sleep 2; }
 adb logcat -v brief '*:E' 'dalvikvm:I' 'DEBUG:I' 'AndroidRuntime:I' 'TNL-I18n:W' > $OUT/cierres-raw.txt 2>&1 &
 CR=$!
 ( while true; do adb emu geo fix -74.0836 4.6533 >/dev/null 2>&1; sleep 2; done ) &
@@ -212,7 +214,7 @@ if part 1; then
   step premium-arco-vel0 arco-vel:0 3
   step premium-arco-cabina arco:0 3
   # ── 2.42: Ajustes según el tema (opciones atenuadas) y Personalización con pestañas ──
-  for t in aurora cobalto arco faro carbono cards cockpit mirage cristal; do
+  for t in aurora cobalto arco faro carbono cards cockpit mirage cristal halo; do
     step "tema-$t" "tema-premium:$t" 6
     step "ajustes-inicio-$t" ajustes:3 4
     scroll; scroll; shot "$(printf %03d $N)-ajustes-inicio-$t-medio"
@@ -293,7 +295,7 @@ if part 1; then
   # ── 2.47.2 (#124, #104): «Abajo» también sin ruta (3D, flecha acostada) ──
   step mapa-3d-abajo-sin-ruta calle-demo:Avenida_Carrera_68 4
   step mapa-3d-centro carro:centro 2
-  for t in faro carbono cards cockpit arco mirage cristal aurora cobalto; do step "mapa-3d-$t" "tema-premium:$t" 6; done
+  for t in faro carbono cards cockpit arco mirage cristal halo aurora cobalto; do step "mapa-3d-$t" "tema-premium:$t" 6; done
   step mapa-3d-arco-mapa tema-premium:arco 6; step mapa-3d-arco-abierto arco:1 4; step mapa-3d-arco-cierra arco:0 3
   step mapa-3d-cockpit-mapa cabina:1 4
   step mapa-3d-cockpit-cabina cabina:0 3
@@ -325,7 +327,7 @@ if part 1; then
   step cruces-centro carro:centro 2
   step cruces-2d mapa-3d:0 3
   step cruces-norte rumbo:0 3
-  for t in faro carbono cards cockpit arco mirage cristal; do step "cruces-$t" "tema-premium:$t" 6; step "cruces-$t-inicio" inicio 3; done
+  for t in faro carbono cards cockpit arco mirage cristal halo; do step "cruces-$t" "tema-premium:$t" 6; step "cruces-$t-inicio" inicio 3; done
   step cruces-sin-premium tema-premium: 6
   step cruces-demo-fin cruces-demo:0 2
   step cruces-calle-fin calle-demo: 2
@@ -415,7 +417,7 @@ if part 1; then
   adb shell input swipe 330 200 700 200 250; sleep 3
   shot "$(printf %03d $N)-deslizar-mapa"
   # el carrusel en cada tema (página del video y del mapa)
-  for t in tema-premium:aurora tema-premium:cobalto tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium:arco tema-premium:mirage tema-premium:cristal tema-premium: ; do
+  for t in tema-premium:aurora tema-premium:cobalto tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium:arco tema-premium:mirage tema-premium:cristal tema-premium:halo tema-premium: ; do
     n=${t#tema-premium:}; [ -z "$n" ] && n=clasico
     step "centro-$n" "$t" 6
     step "centro-$n-video" centro:video 6
@@ -604,6 +606,75 @@ if part 2; then
     adb uninstall com.nwd.bt.music >/dev/null 2>&1; adb uninstall com.bt.bc03 >/dev/null 2>&1; sleep 2
     adb logcat -d -s NWDFALSO:I >> $NT 2>&1
     step nwd-fin inicio 3
+    # ── 2.56.1 (Jeffer, NWD K2401): música USB de la app de fábrica com.nwd.android.music.ui (app falsa, mismos avisos).
+    # SOPORTE A UNA PANTALLA: (0) la misma clase de avisos en una pantalla SIN esa app: igual que siempre (Android 6 los
+    # pierde; Android 13+ sí los abre); (1) «ANTES» (nwd-musica:0): se pierden; (2) ARREGLO: canción, botones 0 1 2, el
+    # Bluetooth no la tapa mientras suena, al pausar pasa al Bluetooth que acaba de avisar, y en pausa no se lo quita ──
+    MN=$OUT/nwd-musica.txt
+    { bash .github/scripts/nwd-musica-falsa/build.sh /tmp/nwdm-otra.apk com.falso.nwdotra && adb install -r /tmp/nwdm-otra.apk \
+      && bash .github/scripts/nwd-musica-falsa/build.sh /tmp/nwdm.apk; adb push .github/scripts/nwd-musica-falsa/prueba.mp3 /sdcard/Download/nwd-prueba.mp3; } > $MN 2>&1
+    nm_avisa() { local q=$1; shift; adb shell am broadcast -f 32 -n $q/com.visualframe.nwdmusic.Mando "$@" >/dev/null 2>&1; sleep 2; }
+    nm_tiempo() { adb shell am broadcast -a com.nwd.ACTION_REFRESH_WIDGETPLAYTIME --el extra_widgetcurtime $1 --el extra_widgettotaltime 200000 >/dev/null 2>&1; }
+    nm_suena() { rm -f /tmp/nm-para; ( s=30000; while [ ! -f /tmp/nm-para ]; do nm_tiempo $s; s=$((s+1000)); sleep 0.7; done ) & NML=$!; sleep 2; }
+    nm_calla() { touch /tmp/nm-para; wait $NML 2>/dev/null; }
+    # ¿la tarjeta muestra $1? $2 = si | no (lo que debe pasar; «dato» = solo anotar), $3 = descripción. Se le pregunta a la
+    # propia TN Launcher (gancho pista-visible): «uiautomator» no puede leer la pantalla mientras el tiempo avanza cada segundo
+    nm_ve() {
+      local r=no v=BIEN l
+      NMK=$((${NMK:-0}+1)); adb shell log -p i -t TN LauncherPista "== mira $NMK =="
+      adb shell am start -n $ACT --es prueba pista-visible >/dev/null 2>&1; sleep 2
+      l=$(adb logcat -d -s TN LauncherPista:I | tr -d '\r' | awk -v m="== mira $NMK ==" 'index($0,m){f=1;next} f' | head -1 | sed 's/^.*TN LauncherPista[^:]*: //')
+      [ -z "$l" ] && r=sin-lectura
+      echo "$l" | grep -q "$1" && r=si
+      if [ "$2" = dato ]; then v=DATO; elif [ "$r" != "$2" ]; then v=FALLA; fi
+      echo "$v | $3: «$1»: $r (debe ser: $2) | tarjeta: $l" >> $MN
+    }
+    LAZY=no; [ "$API" -ge 33 ] && LAZY=si
+    step nwdm-otra-inicio musica-reiniciar 4
+    nm_avisa com.falso.nwdotra --es titulo Cancion_OTRA --es artista Artista_OTRA --ei suena 1
+    step nwdm-otra inicio 3; nm_ve Cancion_OTRA $LAZY "(0) pantalla sin la app, igual que en la 2.56.0"
+    adb uninstall com.falso.nwdotra >/dev/null 2>&1
+    adb install -r /tmp/nwdm.apk >> $MN 2>&1
+    step nwdm-antes nwd-musica:0 4
+    nm_avisa com.nwd.android.music.ui --es titulo Cancion_ANTES --es artista Artista_ANTES --ei suena 1
+    step nwdm-antes-inicio inicio 3; nm_ve Cancion_ANTES dato "(1) ANTES (2.56.0)"
+    step nwdm-arreglo nwd-musica:1 4
+    # el primer aviso de la app al arrancar (sin nada sonando) y luego la canción de verdad
+    nm_avisa com.nwd.android.music.ui --es titulo "1.Vieja.mp3" --ei suena 0 --ei vacio 1
+    nm_avisa com.nwd.android.music.ui --es titulo Cancion_USB.mp3 --es artista Artista_USB --ei suena 1
+    nm_suena
+    step nwdm-suena inicio 3; nm_ve Cancion_USB si "(2) ARREGLO, canción"; nm_ve Artista_USB si "(2) ARREGLO, artista"
+    nm_ve "Cancion_USB.mp3" no "(2) sin la extensión del archivo"
+    adb shell log -p i -t NWDMFALSO "== nwdm botones =="
+    step nwdm-siguiente boton-musica:1 3
+    step nwdm-anterior boton-musica:-1 3
+    step nwdm-play boton-musica:0 3
+    L=$(adb logcat -d -s NWDMFALSO:I | tr -d '\r' | awk -v m="== nwdm botones ==" 'index($0,m){f=1;next} f' | grep -oE "boton -?[0-9]+" | sed 's/boton //' | tr '\n' ' ' | sed 's/ $//')
+    v=FALLA; [ "$L" = "0 1 2" ] && v=BIEN
+    echo "$v | (2) ARREGLO, botones: ${L:-nada} (debe ser 0 1 2)" >> $MN
+    nwd_id3; step nwdm-bt-no-tapa inicio 3; nm_ve Cancion_USB si "(2) suena la USB: el Bluetooth no la tapa"
+    step nwdm-diag diag-reproductor 5 1
+    # etiquetas y carátula del archivo
+    nm_avisa com.nwd.android.music.ui --es titulo "01_archivo.mp3" --es ruta /sdcard/Download/nwd-prueba.mp3 --ei suena 1
+    step nwdm-etiquetas inicio 3; nm_ve "Titulo Etiqueta" si "(2) título de las etiquetas del archivo"
+    nm_ve "Artista Etiqueta" si "(2) artista de las etiquetas del archivo"
+    step nwdm-etiquetas-diag diag-reproductor 5 1
+    # el Bluetooth avisa y la USB se pausa: el usuario se está pasando al Bluetooth
+    nwd_id3; nm_calla
+    nm_avisa com.nwd.android.music.ui --es titulo Cancion_USB.mp3 --es artista Artista_USB --ei suena 0
+    step nwdm-pasa-bt inicio 3; nm_ve Cancion_NWD si "(2) al pausar la USB pasa al Bluetooth que acaba de avisar"
+    nm_avisa com.nwd.android.music.ui --es titulo Cancion_USB.mp3 --es artista Artista_USB --ei suena 0
+    step nwdm-pausa-no-quita inicio 3; nm_ve Cancion_NWD si "(2) la USB en pausa no le quita la tarjeta al Bluetooth"
+    adb shell am broadcast -a com.bt.ACTION_AVRCP_RELEASE >/dev/null 2>&1; sleep 1
+    # sin avisos de tiempo durante 4 s: se marca en pausa; y al cerrarse la app se borra
+    nm_avisa com.nwd.android.music.ui --es titulo Cancion_FIN --es artista Artista_FIN --ei suena 1
+    nm_tiempo 5000; sleep 6
+    step nwdm-sin-tiempo inicio 3; nm_ve Cancion_FIN si "(2) sin avisos de tiempo queda la canción, en pausa"
+    adb shell am broadcast -a com.nwd.action.MEDIA_SERVICE_DIED >/dev/null 2>&1; sleep 1
+    step nwdm-cerrada inicio 3; nm_ve Cancion_FIN no "(2) la app de fábrica se cerró"
+    adb uninstall com.nwd.android.music.ui >/dev/null 2>&1; adb shell rm -f /sdcard/Download/nwd-prueba.mp3; sleep 1
+    step nwdm-fin musica-reiniciar 4
+    adb logcat -d -s NWDMFALSO:I >> $MN 2>&1
   fi
   # ── 2.54 r2: Z-Link con la sesión multimedia VACÍA (app falsa com.falso.zlink, como la de Javier): el reproductor dice
   # «CarPlay · Z-Link» / «Música del celular» mientras suene; los botones siguen yendo por la tecla multimedia ──
@@ -686,6 +757,20 @@ if part 2; then
       adb logcat -d -s TWFALSO:I ZLINKFALSO:I | tr -d '\r' | awk -v m="$1" 'index($0,m){f=1;next} f' \
         | sed -nE 's/.*com\.tw\.service\.xt: boton ([0-9]+).*/tw:\1/p; s/.*com\.falso\.pantalla: control ([a-z]+).*/app:\1/p; s/.*com\.falso\.pantalla: ignora ([a-z]+).*/ignora:\1/p; s/.*com\.falso\.pantalla: tecla ([0-9]+).*/tecla:\1/p' | tr '\n' ' ' | sed 's/ $//'
     }
+    # ── 2.56.1 (#162, jaheaga): com.tw.bt repite cada 90 s la última canción del celular y tapaba la de la app que suena.
+    # ANTES (tw-tapa:0): se ve la vieja; ARREGLO: sigue la de la app; con el Bluetooth TW sonando de verdad, entra como siempre
+    # (volver al frente refresca la tarjeta con la app que suena: por eso se mira sin «inicio», como si el usuario no tocara nada)
+    step tw-tapa-antes tw-tapa:0 4
+    tw_id3 5000; sleep 1; tw_id3 5000; sleep 1; shot "$(printf %03d $N)-tw-tapa-antes-quieto"
+    nm_ve Cancion_TW dato "#162 ANTES (2.56.0)"
+    step tw-tapa-arreglo tw-tapa:1 4
+    tw_id3 5000; sleep 1; tw_id3 5000; sleep 1; shot "$(printf %03d $N)-tw-tapa-arreglo-quieto"
+    nm_ve "Cancion de la pantalla" si "#162 ARREGLO: sigue la canción de la app que suena"
+    step tw-tapa-diag diag-reproductor 5 1
+    ( for s in 40000 41000 42000 43000 44000 45000 46000 47000 48000 49000 50000 51000 52000 53000 54000; do tw_id3 $s; sleep 1; done ) &
+    TWL=$!; sleep 4; shot "$(printf %03d $N)-tw-tapa-suena-bt"; nm_ve Cancion_TW si "#162 el Bluetooth TW suena de verdad: entra como siempre"
+    wait $TWL 2>/dev/null; sleep 4
+    step tw-tapa-vuelve musica-reiniciar 6
     # (1) arreglo: el Bluetooth TW manda su canción sin avanzar (como los avisos de la TW de Phil) → tarjeta «Bluetooth»
     tw_id3 5000; sleep 4
     step tw-app-inicio inicio 3
@@ -735,14 +820,56 @@ if part 2; then
     adb shell am start -n com.falso.pantalla/com.falso.zlink.Z --es ignora 0 >/dev/null 2>&1; sleep 2
     step tw-recuerda-play boton-musica:0 3
     # (3) como la 2.55.1: el fallo de Phil
+    step tw-antes-tapa tw-tapa:0 2
     step tw-antes tw-app:0 3
     tw_id3 5000; sleep 2
     adb shell log -p i -t TWFALSO "== tw antes =="
     step tw-antes-siguiente boton-musica:1 3
     L=$(tw_llego "== tw antes =="); echo "ANTES (2.55.1): ${L:-nada} (sin el arreglo se va al servicio TW: tw:25)" >> $TT
     step tw-antes-fin tw-app:1 3
+    step tw-antes-tapa-fin tw-tapa:1 2
     adb shell am broadcast -a com.unisound.intent.action.SEND_ID3_INFO --ei musicProgress 0 >/dev/null 2>&1
     adb shell am start -n com.falso.pantalla/com.falso.zlink.Z --es fin 1 >/dev/null 2>&1; sleep 3
+    # ── 2.62 (#187, #170): TW de antes (com.tw.bt de 2021): no contesta GET_ID3_INFO; avisa con com.tw.btmusic.info y, al abrir,
+    # la canción se le pregunta al servicio del equipo. (#172): si el volumen de Android no se mueve, − y + van al servicio.
+    adb uninstall com.falso.pantalla >/dev/null 2>&1
+    tw_abre() { adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 18; }
+    tw_viejo() { adb shell am broadcast -a com.tw.btmusic.info --es musicTitle $1 --es musicaArtist Artista_TW >/dev/null 2>&1; sleep 2; }
+    tw_suena() { adb shell am broadcast -a com.unisound.intent.action.BT_MUSIC_PLAYING_STATE --ei mPlayState $1 >/dev/null 2>&1; sleep 2; }
+    tw_debe() { local v=FALLA; [ "$2" = "$3" ] && v=BIEN; echo "$v | 2.62 $1: ${2:-nada} (debe ser: ${3:-nada})" >> $TT; }
+    tw_abre; nm_ve Cancion_que_ya_sonaba si "2.62 #187 la canción que ya sonaba al abrir"
+    step tw-viejo-antes tw-viejo:0 6; tw_viejo Cancion_vieja_0; nm_ve Cancion_vieja_0 no "2.62 #187 ANTES (2.61)"
+    step tw-viejo-arreglo tw-viejo:1 8; tw_suena 10; tw_viejo Cancion_vieja_1; nm_ve Cancion_vieja_1 si "2.62 #187 ARREGLO, canción nueva"
+    adb shell log -p i -t TWFALSO "== tw de antes =="
+    step tw-viejo-inicio inicio 2; step tw-viejo-pausa boton-musica:0 3; tw_suena 11; step tw-viejo-en-pausa inicio 2; step tw-viejo-siguiente boton-musica:1 3; step tw-viejo-anterior boton-musica:-1 3
+    tw_debe "#187 botones" "$(tw_llego "== tw de antes ==")" "tw:23 tw:25 tw:24"
+    step tw-viejo-diag diag-reproductor 5 1
+    # r2 (SirLentas, 31 dic.): la sesión del Bluetooth de Android se queda con un «en pausa» viejo mientras suena. La pausa debe ir a
+    # esa sesión (no al servicio, que en su pantalla no hace nada) y solo si la pantalla no avisa el cambio se prueba el servicio
+    # el toque tarda 1-2 s en llegar: se espera a verlo en la app falsa antes de seguir (si no, el aviso de la pantalla se le adelanta)
+    tw_van() { adb logcat -d -s ZLINKFALSO:I | grep -c 'com.falso.pantalla: control'; }
+    tw_toca() { local n=$(tw_van) k; adb shell am start -n $ACT --es prueba boton-musica:$1 >/dev/null 2>&1; for k in $(seq 1 20); do [ "$(tw_van)" -gt "$n" ] && break; sleep 0.4; done; }
+    adb install -r /tmp/pantalla.apk >/dev/null 2>&1; step tw-sesion tw-sesion:com.falso.pantalla 2
+    adb shell am start -n com.falso.pantalla/com.falso.zlink.Z --es estado pausa >/dev/null 2>&1; sleep 4
+    step tw-sesion-inicio inicio 2; tw_suena 10; tw_viejo Cancion_vieja_1
+    adb shell log -p i -t TWFALSO "== tw r2 =="
+    tw_toca 0; tw_suena 11; sleep 2; tw_toca 0; tw_suena 10; sleep 2; tw_toca 1; tw_toca -1; sleep 3
+    tw_debe "#187 r2, sesión con un «en pausa» viejo" "$(tw_llego "== tw r2 ==")" "app:pausa app:play app:siguiente app:anterior"
+    adb shell log -p i -t TWFALSO "== tw r2 callada =="; tw_toca 0; sleep 4
+    tw_debe "#187 r2, la pantalla no avisa el cambio" "$(tw_llego "== tw r2 callada ==")" "app:pausa tw:23"
+    step tw-sesion-diag diag-reproductor 5 1
+    adb shell am start -n com.falso.pantalla/com.falso.zlink.Z --es fin 1 >/dev/null 2>&1; sleep 2
+    step tw-sesion-fin tw-sesion: 2; adb uninstall com.falso.pantalla >/dev/null 2>&1; sleep 2; tw_viejo Cancion_vieja_1
+    adb shell am broadcast -a com.android.bt.disconnected >/dev/null 2>&1; sleep 2; nm_ve Cancion_vieja_1 no "2.62 #187 el celular se desconecta"
+    # volumen: normal, el de Android se mueve y al servicio no le llega nada; quieto (como en el #172), le llega
+    step tw-vol-tema tema-premium:arco 7; adb shell log -p i -t TWFALSO "== tw volumen normal =="
+    step tw-vol-normal volumen:-1 3; step tw-vol-normal-2 volumen:1 3; tw_debe "#172 normal, el volumen de Android sí se mueve" "$(tw_llego "== tw volumen normal ==")" ""
+    step tw-vol-quieto volumen-quieto:1 2; adb shell log -p i -t TWFALSO "== tw volumen quieto =="
+    step tw-vol-baja volumen:-1 3; step tw-vol-sube volumen:1 3; step tw-vol-sube-2 volumen:1 3; tw_debe "#172 ARREGLO, el de Android está quieto" "$(tw_llego "== tw volumen quieto ==")" "tw:41 tw:40 tw:40"
+    step tw-vol-diag diag-reproductor 5 1; step tw-vol-fin volumen-quieto:0 2; step tw-vol-tema-fin tema-premium: 6
+    # la TW de siempre (contesta SEND_ID3_INFO) no usa nada de lo anterior
+    tw_abre; tw_id3 5000; sleep 2; tw_viejo Cancion_que_no_va; nm_ve Cancion_que_no_va no "2.62 la TW de siempre no usa los avisos de las de antes"
+    adb uninstall com.tw.bt >/dev/null 2>&1; adb uninstall com.tw.service.xt >/dev/null 2>&1; tw_abre
     for P in com.falso.pantalla com.tw.bt com.tw.service.xt; do adb uninstall $P >/dev/null 2>&1; done; sleep 2
     step tw-app-fin musica-reiniciar 5
     adb logcat -d -s TWFALSO:I >> $TT 2>&1
@@ -835,7 +962,7 @@ if part 3; then
   step obd-vel-off obd-vel-demo:0 3
   # ── 2.52 (#105, #115): datos del motor en la barra de arriba de cada tema, su página, el botón y las unidades ──
   step obd-barra obd-barra:1 4
-  for t in aurora cobalto arco faro carbono cards cockpit mirage cristal; do step "obd-barra-$t" "tema-premium:$t" 7; done
+  for t in aurora cobalto arco faro carbono cards cockpit mirage cristal halo; do step "obd-barra-$t" "tema-premium:$t" 7; done
   step obd-barra-sin-premium tema-premium: 6
   step obd-barra-clasico tema-gratis:1 6
   step obd-barra-ajustes obd-ajustes:obd_bar 5; scroll; scroll
@@ -1030,6 +1157,56 @@ if part 3; then
   step ventana-ajustes-clasico tema-premium: 6
   step ventana-ajustes-mapa ajustes:7 4
   step ventana-inicio inicio 3
+  # ── 2.57: Halo (sin tarjetas, con el mapa en una, la lista de apps, los fondos por hora en oscuro y claro, vertical y el
+  # engranaje, que abre los ajustes de TN Launcher). Las dos ventanas de verdad se prueban en halo.yml ──
+  step premium-halo tema-premium:halo 8
+  step premium-halo-pista pista-demo:Night_Drive 3
+  step premium-halo-rueda halo:rueda 3
+  step premium-halo-rueda-tarjeta halo:rueda-menu 3 1
+  step premium-halo-mapa halo:a=map 6
+  # el video de prueba también en esta parte (los de arriba solo se copian en la parte 1)
+  adb shell mkdir -p /sdcard/Movies >/dev/null 2>&1; adb push "$(dirname "$0")/prueba-video.mp4" /sdcard/Movies/prueba-tnlauncher.mp4 >/dev/null 2>&1
+  step premium-halo-video-quieto video-vel:0 2
+  step premium-halo-video halo:b=video 10
+  step premium-halo-video-controles video-controles 2
+  step premium-halo-video-solo video-modo:1 5
+  step premium-halo-video-completo video-modo:2 5
+  step premium-halo-video-vuelve video-modo:0 4
+  step premium-halo-video-andando video-vel:40 4
+  step premium-halo-video-esconder halo:ver=1 5
+  step premium-halo-esconder halo:ver=0 5
+  step premium-halo-dos halo:dos 5
+  step premium-halo-lado halo:lado 5
+  step premium-halo-lado-vuelve halo:lado 5
+  step premium-halo-elegir halo:elegir=1 5
+  step premium-halo-cerrar halo:cerrar 3
+  step premium-halo-limpio halo:dos 5
+  for b in dia tarde noche auto; do step "premium-halo-fondo-$b" "pref:hl_bg=$b" 5; done
+  step premium-halo-claro tema:claro 6
+  for b in dia tarde noche auto; do step "premium-halo-claro-$b" "pref:hl_bg=$b" 5; done
+  step premium-halo-oscuro tema:oscuro 6
+  step premium-halo-sin-barra pref:dock_mode=s:none 5
+  step premium-halo-con-barra pref:dock_mode= 5
+  step premium-halo-diez pref:dock_count=10 5
+  step premium-halo-siete pref:dock_count= 5
+  step premium-halo-sin-rep pref:show_player=false 5
+  step premium-halo-con-rep pref:show_player=true 5
+  step premium-halo-sin-vel pref:car_speed=false 5
+  step premium-halo-con-vel pref:car_speed=true 5
+  step premium-halo-motor pref:hl_data=motor 5
+  step premium-halo-viaje pref:hl_data= 5
+  step premium-halo-letra pref:font_size=3 5
+  step premium-halo-letra-normal pref:font_size= 5
+  step premium-halo-ancha sim:5 6
+  step premium-halo-vertical sim:6 7
+  step premium-halo-vertical-mapa halo:ver=0 5
+  step premium-halo-vertical-limpio halo:ver=0 5
+  step premium-halo-horizontal sim:0 7
+  step premium-halo-ajustes ajustes:11 4
+  step premium-halo-galeria pestana-temas:1:halo 4
+  scroll; scroll; scroll; scroll; scroll; shot "$(printf %03d $N)-premium-halo-galeria-abajo"
+  step premium-halo-fin tema-premium: 6
+  step premium-halo-inicio inicio 3
   # ── temas de pago: desbloqueo, código y paquete ──
   step lic-prueba lic-prueba:1 3
   step desbloquear desbloquear:faro 5 1
@@ -1052,6 +1229,25 @@ if part 3; then
   step probar-fin probar-fin 6 1
   step probar-hoy probar-hoy:faro 4 1
   step probar-off probar-off 3
+  # ── 2.61: prueba gratis sin anuncio (una vez por tema), oferta al cancelar una compra y aviso en celulares ──
+  step gratis-quieto video-vel:0 2
+  step gratis-lista gratis-lista:1 2
+  step gratis-galeria pestana-temas:1 4
+  scroll; scroll; shot "$(printf %03d $N)-gratis-galeria-abajo"
+  adb shell input keyevent 4; sleep 2
+  for t in faro cristal halo; do step "gratis-pregunta-$t" "probar:$t" 4 1; done
+  step gratis-cancela gratis-cancela:mirage 4 1
+  step gratis-empezar gratis-empezar:carbono 7
+  step gratis-pregunta-otra probar:faro 4 1
+  step gratis-galeria-activa pestana-temas:1 4
+  adb shell input keyevent 4; sleep 2
+  step gratis-fin probar-fin 6 1
+  step gratis-ya-usada probar:carbono 4 1
+  step celular celular 4 1
+  step celular-como celular-como 4 1
+  for l in ar de ja; do step "gratis-$l" "idioma:$l" 6; step "gratis-$l-pregunta" probar:halo 4 1; step "celular-$l" celular 4 1; step "celular-$l-como" celular-como 4 1; done
+  step gratis-es idioma:es 6
+  step gratis-vel-real video-vel:x 2
   step lic-prueba-off lic-prueba:0 3
   # ── P4 (solo la versión de Google Play): cobro de Google para los temas de pago. El emulador no tiene Play Store:
   #    la compra debe avisar «Google Play no está disponible», sin cerrarse; lo comprado se simula con play_owned ──
@@ -1070,6 +1266,18 @@ if part 3; then
     step play-pendiente desbloquear:faro 4 1
     for e in 3 4 5 6; do step "play-error-$e" "play-error:$e" 3 1; done
     step play-limpio "pref:play_pending=" 2
+    # 2.61: lo compra durante la prueba gratis → la prueba se olvida y el tema se queda puesto
+    step play-gratis-quieto video-vel:0 2
+    step play-gratis gratis-lista:1 2
+    step play-gratis-empezar gratis-empezar:faro 7
+    step play-gratis-compra pref:play_owned=faro 2
+    step play-gratis-aviso probar-aviso 4
+    step play-gratis-info gratis-info:faro 3
+    adb logcat -d -s TN LauncherCaso:I | tr -d '\r' | grep "gratis faro" | tail -1 | tee $OUT/play-gratis.txt
+    grep -q "enprueba=null .*tema=faro activo=true" $OUT/play-gratis.txt || echo "FALLA | comprar durante la prueba gratis: $(cat $OUT/play-gratis.txt)" | tee -a $OUT/CIERRES.txt
+    step play-gratis-inicio inicio 4
+    step play-gratis-limpio "pref:play_owned=" 2
+    step play-gratis-vel video-vel:x 2
     step play-quitar tema-premium: 5
     step play-lic-off lic-prueba:0 3
   fi
@@ -1217,6 +1425,668 @@ if part 3; then
   done
   step hora-fin hora-demo: 2; step hora-normal pref:clock= 4; step hora-sin-premium tema-premium: 6
   cat $AT
+fi
+# ════ 2.58: Bluetooth de fábrica Microntek (#167), nFore (#169) y Goodocom (#132), y FYT TS18 (#127, #129) ════
+# SOPORTE A UNA PANTALLA, con apps falsas que usan los mismos avisos y números que las de verdad (bt-falso). En cada una:
+# «ANTES» (bt-fabrica:0) no sale la canción; ARREGLO: canción, siguiente/anterior/pausa/play, canción nueva y desconexión.
+# Otra versión de nFore (con otros números) no debe recibir NADA. En las pantallas sin esas apps no se conecta nada.
+if part 2 || [ "$PART" = bt ]; then   # «bt» = solo este bloque (regresion.yml con solo=bt, para corregir rápido)
+  BF=$OUT/bt-fabrica.txt; : > $BF
+  bf_mando() { local p=$1; shift; adb shell am broadcast -f 32 -n $p/com.falso.bt.Mando "$@" >/dev/null 2>&1; sleep 2; }
+  bf_marca() { adb shell log -p i -t BTFALSO "== $1 =="; }
+  bf_desde() { adb logcat -d -s BTFALSO:I | tr -d '\r' | awk -v m="== $1 ==" 'index($0,m){f=1;next} f' | sed -E 's/^.*BTFALSO[^:]*: //' | grep -E "$2" | tr '\n' ' ' | sed 's/ $//'; }
+  bf_debe() { local v=FALLA; [ "$2" = "$3" ] && v=BIEN; echo "$v | $1: ${2:-nada} (debe ser: ${3:-nada})" | tee -a $BF; }
+  bf_ve() {   # ¿la tarjeta muestra $1? $2 = si | no, $3 = descripción
+    local r=no v=BIEN l; BFK=$((${BFK:-0}+1)); adb shell log -p i -t TN LauncherPista "== bf $BFK =="
+    adb shell am start -n $ACT --es prueba pista-visible >/dev/null 2>&1; sleep 2
+    l=$(adb logcat -d -s TN LauncherPista:I | tr -d '\r' | awk -v m="== bf $BFK ==" 'index($0,m){f=1;next} f' | head -1 | sed 's/^.*TN LauncherPista[^:]*: //')
+    [ -z "$l" ] && r=sin-lectura; echo "$l" | grep -q "$1" && r=si
+    [ "$r" != "$2" ] && v=FALLA
+    echo "$v | $3: «$1»: $r (debe ser: $2) | tarjeta: $l" | tee -a $BF
+  }
+  step bf-limpio musica-reiniciar 4
+  step bf-sin-apps diag-reproductor 5 1
+  for m in nfore:com.nforetek.bt goc:com.goodocom.gocsdkfinal mtc:android.microntek.mtcser cars:com.car.service; do
+    k=${m%%:*}; p=${m#*:}; T="Cancion_$(echo $p | tr . _)"
+    # la Microntek de verdad es Android 6; en Android 14 el sistema congela la app falsa y sus avisos no salen
+    [ $k = mtc ] && [ "$API" -ge 26 ] && continue
+    { bash .github/scripts/bt-falso/build.sh /tmp/bf-$k.apk $p && adb install -r /tmp/bf-$k.apk; } >> $BF 2>&1
+    [ $k = mtc ] && { bash .github/scripts/bt-falso/build.sh /tmp/bf-mtc2.apk com.microntek.btmusic && adb install -r /tmp/bf-mtc2.apk; } >> $BF 2>&1
+    [ $k = cars ] && { bash .github/scripts/bt-falso/build.sh /tmp/bf-cars2.apk com.car.bt && adb install -r /tmp/bf-cars2.apk; } >> $BF 2>&1   # 2.62 (#179)
+    adb shell am start -n $p/com.falso.bt.Z >/dev/null 2>&1; sleep 3
+    step bf-$k-antes bt-fabrica:0 5
+    step bf-$k-antes-inicio inicio 3; bf_ve "$T" no "$k ANTES (2.57.0)"
+    step bf-$k-arreglo bt-fabrica:1 12
+    step bf-$k-inicio inicio 3; bf_ve "$T" si "$k ARREGLO, canción que ya sonaba"
+    bf_marca $k
+    step bf-$k-siguiente boton-musica:1 3
+    step bf-$k-anterior boton-musica:-1 3
+    step bf-$k-pausa boton-musica:0 4
+    step bf-$k-play boton-musica:0 4
+    case $k in nfore) Q="boton 14 boton 15 boton 13 boton 11";; goc) Q="boton 12 boton 11 boton 9 boton 10";; mtc) Q="boton next boton btprev boton btplaypause boton btplaypause";; cars) Q="boton bt.btavNext boton bt.btavPrev boton bt.btavPlayPause boton bt.btavPlayPause";; esac
+    bf_debe "$k, botones" "$(bf_desde $k 'boton|ORDEN')" "$Q"
+    bf_mando $p --es titulo Otra_$k; bf_ve Otra_$k si "$k, canción nueva"
+    step bf-$k-diag diag-reproductor 5 1
+    bf_mando $p --ei conecta 0; bf_ve Otra_$k no "$k, el celular se desconecta"
+    bf_mando $p --ei conecta 1; bf_mando $p --es titulo Vuelve_$k; bf_ve Vuelve_$k si "$k, se vuelve a conectar"
+    adb uninstall $p >/dev/null 2>&1; [ $k = mtc ] && adb uninstall com.microntek.btmusic >/dev/null 2>&1; [ $k = cars ] && adb uninstall com.car.bt >/dev/null 2>&1; sleep 3
+    step bf-$k-fin musica-reiniciar 4
+  done
+  # otra versión de fábrica de nFore: ni oyente ni botones
+  { bash .github/scripts/bt-falso/build.sh /tmp/bf-otra.apk com.nforetek.bt otra && adb install -r /tmp/bf-otra.apk; } >> $BF 2>&1
+  adb shell am start -n com.nforetek.bt/com.falso.bt.Z >/dev/null 2>&1; sleep 2
+  # Android 4 recuerda la app de antes mientras TN Launcher siga abierta (en una pantalla real no se reinstala sola)
+  adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 12
+  bf_marca otra; step bf-otra musica-reiniciar 8; step bf-otra-siguiente boton-musica:1 3
+  bf_ve Cancion_com_nforetek_bt no "nFore de otra versión: no se usa"; bf_debe "nFore de otra versión, botones" "$(bf_desde otra 'boton')" ""
+  step bf-otra-diag diag-reproductor 5 1
+  adb uninstall com.nforetek.bt >/dev/null 2>&1; sleep 2
+  # ── FYT TS18 ── (la detección FYT se hace una vez: hay que abrir TN Launcher de nuevo)
+  { bash .github/scripts/bt-falso/build.sh /tmp/bf-ms.apk com.syu.ms && adb install -r /tmp/bf-ms.apk \
+    && bash .github/scripts/bt-falso/build.sh /tmp/bf-sbt.apk com.syu.bt && adb install -r /tmp/bf-sbt.apk; } >> $BF 2>&1
+  adb shell am start -n com.syu.ms/com.falso.bt.Z >/dev/null 2>&1; sleep 2
+  adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 15
+  bf_mando com.syu.ms --ei fuente 1
+  # #129: con la radio (1) suena un pitido y la pantalla cambia de fuente. Se espera a que TN Launcher anote el pitido (el gancho
+  # tarda un par de segundos) y se mira qué fuente queda al final, que es lo que oye el usuario
+  bf_pita() {   # $1 = fuente que sonaba, $2 = fuente a la que cambia la pantalla durante el pitido, $3 = la que debe quedar, $4 = qué es
+    bf_mando com.syu.ms --ei fuente $1
+    local n=$(adb logcat -d -s TN LauncherFyt:I | grep -c "aviso con la fuente") k
+    adb shell am start -n $ACT --es prueba pitido:0 >/dev/null 2>&1
+    for k in $(seq 1 25); do [ "$(adb logcat -d -s TN LauncherFyt:I | grep -c 'aviso con la fuente')" -gt "$n" ] && break; sleep 0.2; done
+    bf_mando com.syu.ms --ei fuente $2; sleep 5
+    bf_debe "#129 $4, fuente al final" "$(adb logcat -d -s TN LauncherFyt:I | tr -d '\r' | grep -oE ': fuente [0-9]+' | tail -1 | grep -oE '[0-9]+')" "$3"
+  }
+  bf_pita 1 10 1 "pitido con la radio: vuelve la radio"
+  bf_pita 3 10 3 "pitido con el Bluetooth: vuelve el Bluetooth"
+  bf_pita 1 2 2 "entra una llamada durante el pitido: no se toca"
+  bf_pita 10 10 10 "suena una app de Android: no se toca"
+  # #127: la canción llega por el launcher y los botones van a los servicios de com.syu.bt
+  adb shell am startservice -n $PKG/com.tnlauncher.FytMusicService -a com.syu.widget.BtavService --es btav Cancion_FYT --es btav_art Artista_FYT --es btav_playpause 1 >/dev/null 2>&1; sleep 2
+  step bf-fyt-inicio inicio 3; bf_ve Cancion_FYT si "#127 canción por el launcher"
+  bf_marca fytantes; step bf-fyt-antes fyt-botones:0 2; step bf-fyt-antes-siguiente boton-musica:1 3
+  echo "DATO | #127 ANTES (2.57.0): $(bf_desde fytantes 'boton|orden 2') (la orden va al módulo 2, que en esa pantalla no contesta)" | tee -a $BF
+  step bf-fyt-arreglo fyt-botones:1 2; bf_marca fyt
+  step bf-fyt-siguiente boton-musica:1 3
+  step bf-fyt-anterior boton-musica:-1 3
+  step bf-fyt-play boton-musica:0 3
+  # nFore y Goodocom son pantallas con Android 4.4: la versión de Google Play (Android 6+) no los trae a propósito
+  adb shell dumpsys package $PKG | grep -q 'targetSdk=36' && sed -i -E 's/^FALLA \| (nfore|goc)/NO VA EN PLAY | \1/' $BF
+  bf_debe "#127 ARREGLO, botones" "$(bf_desde fyt 'boton|orden 2')" "boton Next boton Prev boton PlayPause"
+  step bf-fyt-diag diag-reproductor 5 1
+  adb logcat -d -s BTFALSO:I TN LauncherBt:I TN LauncherFyt:I >> $BF 2>&1
+  adb uninstall com.syu.bt >/dev/null 2>&1; adb uninstall com.syu.ms >/dev/null 2>&1
+  adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 12
+  # ── #164: Cristal sin el botón de navegación, y #160 el clima sin red no se repite a cada rato ──
+  step cristal-sin-nav-tema tema-premium:cristal 7
+  step cristal-sin-nav pref:cr_nav=false 5
+  step cristal-sin-nav-sin-barra pref:dock_mode=s:none 5
+  step cristal-sin-nav-vertical sim:6 7
+  step cristal-sin-nav-horizontal sim:0 7
+  step cristal-sin-nav-con-barra pref:dock_mode= 5
+  step cristal-con-nav pref:cr_nav= 5
+  step cristal-sin-nav-fin tema-premium: 6
+  # ── japonés (PR #168) ──
+  step japones idioma:ja 7
+  step japones-ajustes ajustes:1 5 1
+  step japones-fin idioma:es 6
+  grep -c '^FALLA' $BF | sed 's/^/fallas de bt-fabrica: /'; grep '^FALLA' $BF
+  adb logcat -d -s TN LauncherFyt:I | tail -40
+fi
+# ════ Casos reales de la 2.59 ════ (parte propia «casos»; con solo=casos corre sola). Cada caso va con el «normal» que no
+# debe cambiar. Lo que no salga como debe queda en CIERRES.txt y la regresión falla.
+if part casos; then
+  CA=$OUT/casos.txt; : > $CA
+  # El registro se va guardando en un archivo y se cuentan los renglones: con el cambio de fecha Android los desordena y
+  # «logcat -c» a veces no borra, así que no se puede confiar en «el último».
+  CL=$OUT/casos-registro.txt; : > $CL
+  oye() { adb logcat -v brief -s TN LauncherCaso:I TN LauncherVentana:I TN LauncherPista:I >> $CL 2>/dev/null & LC=$!; sleep 1; }
+  oye
+  van() { tr -d '\r' < $CL | grep -cE "$1"; }
+  bien() { echo "BIEN  | $1 | $2" | tee -a $CA; }
+  mal() { echo "FALLA | $1 | $2" | tee -a $CA $OUT/CIERRES.txt; }
+  # caso «qué es» «renglón que debe salir» paso gancho [espera] [segundos de más que se aguantan]
+  caso() {
+    local q=$1 pat=$2 n0=$(van "$2") k; step "caso-$3" "$4" ${5:-3}
+    for k in $(seq 1 ${6:-40}); do [ "$(van "$pat")" -gt "$n0" ] && { bien "$q" "$(tr -d '\r' < $CL | grep -E "$pat" | tail -1)"; return; }; sleep 1; done
+    mal "$q" "no salió «$pat»; lo último: $(tail -1 $CL | tr -d '\r')"
+  }
+  hay() { adb shell run-as $PKG cat shared_prefs/launcher.xml 2>/dev/null | grep -q "name=\"$1\"" && echo sí || echo no; }
+  # pref «qué es» clave sí|no: espera hasta 30 s a que quede así
+  pref() { local k; for k in $(seq 1 15); do [ "$(hay $2)" = "$3" ] && { bien "$1" "$2: $3"; return; }; sleep 2; done; mal "$1" "$2 debía quedar en «$3»"; }
+  datos() { caso "Halo: $2" "halo datos=$3 " "halo-$1" halo:datos; }
+  atras() { adb shell input keyevent 4; sleep 2; }
+  # ════ 2.60 ════ (agregado con el permiso de Andrés, 28 dic. 2026). Toda falla queda en el informe: aquí no se borra ninguna.
+  # ── copia de seguridad y temas de Ko-fi. Licencia de prueba del repo: ID P0ZQ-SX0M, tema Faro ──
+  LICF=/tmp/lic-prueba.txt; curl -sS -f --retry 3 -o $LICF https://raw.githubusercontent.com/huuthitv95/TN-Launcher/licencias/l/d6712d203ce2cee861b532b10263bfc6.txt || mal "bajar la licencia de prueba" "sin ella no se puede probar la copia"
+  idve() { tr -d '\r' < $CL | grep -oE "ID [0-9A-Z]{4}-[0-9A-Z]{4} faro" | tail -1 | cut -d' ' -f2; }
+  instala() { if [ "$API" -ge 23 ]; then adb install -r -g "$APK" 2>&1 | tail -1; else adb install -r "$APK" 2>&1 | tail -1; fi; }
+  # desinstalar e instalar de nuevo, como lo haría un usuario (se borran los ajustes y las licencias)
+  reinstala() { adb uninstall $PKG >/dev/null 2>&1; echo "reinstalación $1: $(instala)" | tee -a $OUT/pasos.txt; adb shell am start -n $ACT --es prueba saltar >/dev/null 2>&1; sleep 25; step "c260-$1-idioma" idioma:es 6; step "c260-$1-lic" lic-prueba:1 3; }
+  MEM=/sdcard; [ "$API" -le 18 ] && MEM=/mnt/sdcard
+  python3 - $LICF <<'PY'
+import json, sys, time
+lic = open(sys.argv[1], encoding='utf-8').read().replace('\r', '').strip()
+def copia(ruta, con, idioma='es'):
+    prefs = {'user_name': {'t': 's', 'v': 'Prueba'}, 'lang': {'t': 's', 'v': idioma}}
+    if con: prefs['lic_records'] = {'t': 's', 'v': lic}
+    json.dump({'app': 'TN Launcher', 'format': 1, 'version': '2.59.0', 'created': int(time.time() * 1000), 'device': 'Otra pantalla', 'prefs': prefs}, open(ruta, 'w'))
+copia('/tmp/copia-otra.json', True); copia('/tmp/copia-sin.json', False)
+for l in ('de', 'ar', 'ja'): copia('/tmp/copia-%s.json' % l, True, l)
+PY
+  adb shell mkdir -p $MEM/Download >/dev/null 2>&1
+  for f in otra sin de ar ja; do adb push /tmp/copia-$f.json $MEM/Download/copia-$f.json >/dev/null 2>&1; done
+  step c260-id lic-id 4; ID1=$(idve)
+  caso "copia con un tema de otro ID: se avisa cuál falta" "temas de otro ID: Faro" copia-otro-id copia-abrir:$MEM/Download/copia-otra.json 8
+  scroll; shot "$(printf %03d $N)-c260-copia-otro-id-abajo"; atras
+  step c260-acerca ajustes:10 5; scroll; shot "$(printf %03d $N)-c260-acerca-abajo"
+  for l in de ar ja; do step "c260-$l" idioma:$l 6; caso "aviso de temas en «$l»: trae los dos ID" "aviso de temas en $l: los dos ID=true" "copia-$l" copia-abrir:$MEM/Download/copia-$l.json 7; atras; caso "prueba de temas en «$l»: nombre y minutos" "textos en $l: marcas=true" "marcas-$l" textos-marcas; done; step c260-es idioma:es 6
+  # ¿dónde queda la copia? Android 10 o más nuevo la deja en la carpeta que se borra al desinstalar: hay que decirlo
+  FB=false; [ "$API" -ge 29 ] && FB=true
+  caso "copia a mano: carpeta que se borra al desinstalar=$FB" "copia hecha en .* frágil=$FB" copia-hecha copia-hacer:TN-Launcher-backup-caso.json 6; atras
+  step c260-copia-auto-on pref:backup_auto=true 4
+  caso "copia automática: carpeta que se borra al desinstalar=$FB" "copia automática frágil=$FB" copia-auto copia-auto 8
+  step c260-sistema ajustes:9 5; for k in 1 2 3; do scroll; shot "$(printf %03d $N)-c260-sistema-$k"; done; step c260-copia-auto-fin pref:backup_auto= 4
+  # el ID no cambia al desinstalar y volver a instalar en la misma pantalla (por eso los temas pueden volver con la copia)
+  reinstala reinstalada; step c260-id2 lic-id 4; ID2=$(idve)
+  [ -n "$ID1" ] && [ "$ID1" = "$ID2" ] && bien "el ID es el mismo después de reinstalar" "sí" || mal "el ID es el mismo después de reinstalar" "antes «$ID1», después «$ID2»"
+  if [ "$API" = 23 ]; then
+    # de punta a punta: código → copia → desinstalar → instalar → restaurar
+    AID=$(adb shell settings get secure android_id | tr -d '\r'); adb shell settings put secure android_id a1b2c3d4e5f60718; reinstala punta
+    step c260-punta-codigo lic-codigo:TNL-X3KM-H3GD 15 1
+    caso "el código desbloquea Faro" "ID P0ZQ-SX0M faro=true" punta-id lic-id
+    step c260-punta-copia copia-hacer:TN-Launcher-backup-punta.json 6 1
+    caso "restaurar una copia sin temas no quita el que ya tenía" "copia abierta: bien faro=true" punta-sin copia-abrir:$MEM/Download/copia-sin.json 6
+    reinstala punta-otra-vez
+    caso "recién reinstalada, todavía sin el tema" "ID P0ZQ-SX0M faro=false" punta-limpia lic-id
+    caso "al restaurar la copia vuelve Faro" "copia abierta: bien faro=true" punta-vuelve copia-abrir:$MEM/TN Launcher/TN-Launcher-backup-punta.json 6
+    adb shell settings put secure android_id $AID; reinstala punta-fin
+  fi
+  step c260-lic-fin lic-prueba:0 3
+  # ── íconos que llenan el círculo: primero como siempre y después con la opción (se revisan en las capturas) ──
+  step c260-iconos-1 pref:dock_style=apps 3; step c260-iconos-2 pref:dock_0=app:com.android.settings/com.android.settings.Settings 3
+  step c260-iconos-antes-tema tema-premium: 6; step c260-iconos-antes inicio 5
+  step c260-iconos-3 pref:dock_fill=true 3; step c260-iconos-lleno-tema tema-premium: 6; step c260-iconos-lleno inicio 5
+  step c260-iconos-ajuste ajustes:4 5
+  step c260-iconos-4 pref:dock_fill= 3; step c260-iconos-5 pref:dock_0= 3; step c260-iconos-6 pref:dock_style= 3; step c260-iconos-fin tema-premium: 7
+  # ── la nota de Halo antes de comprarlo ──
+  step c260-halo-nota desbloquear:halo 5; scroll; shot "$(printf %03d $N)-c260-halo-nota-abajo"; atras
+  # ── fuente del reproductor: suena una app de la pantalla y el celular manda otra canción por Bluetooth ──
+  if [ "$API" -ge 21 ]; then
+    { bash .github/scripts/zlink-falso/build.sh /tmp/pantalla.apk com.falso.pantalla && adb install -r /tmp/pantalla.apk; } > $OUT/c260-fuente.txt 2>&1
+    LSN=$PKG/com.tnlauncher.MediaListener
+    if [ "$API" -ge 27 ]; then adb shell cmd notification allow_listener $LSN; else adb shell settings put secure enabled_notification_listeners $LSN; fi
+    falsa() { adb shell am start -n com.falso.pantalla/com.falso.zlink.Z --es $1 $2 >/dev/null 2>&1; sleep 5; }
+    celu() { step "c260-$1-celular" avrcp-sim:Video_del_celular,Celular,3,5,200 3; }
+    sleep 4; falsa estado sonando; step c260-fuente-reinicio musica-reiniciar 6
+    celu auto; caso "fuente automática, como siempre: entra lo del celular" "TN LauncherPista.*«Video del celular»" fuente-auto pista-visible 2
+    step c260-fuente-elegir fuente-elegir 5 1
+    caso "app elegida: la tarjeta pasa a su canción" "fuente elegida=com.falso.pantalla tarjeta=ms .*«Cancion de la pantalla" fuente-si fuente:com.falso.pantalla 4
+    celu si; caso "app elegida: lo del celular no la quita" "TN LauncherPista.*«Cancion de la pantalla.* ms /" fuente-si-queda pista-visible 2
+    adb shell log -p i -t ZLINKFALSO "== c260 =="; step c260-fuente-siguiente boton-musica:1 5
+    adb logcat -d -s ZLINKFALSO:I | tr -d '\r' | awk 'index($0,"== c260 =="){f=1;next} f' | grep -q "com.falso.pantalla: control siguiente" && bien "app elegida: «siguiente» le llega a ella" "sí" || mal "app elegida: «siguiente» le llega a ella" "no le llegó"
+    step c260-fuente-pausa boton-musica:0 5
+    celu pausa; caso "app elegida en pausa: sigue en la tarjeta" "TN LauncherPista.*«Cancion de la pantalla.* ms /.*pausa" fuente-pausa pista-visible 2
+    step c260-fuente-diag diag-reproductor 5 1; step c260-fuente-ajuste ajustes:8 5
+    falsa fin 1; celu cerrada; caso "app elegida cerrada: sigue en automática y entra lo del celular" "TN LauncherPista.*«Video del celular»" fuente-cerrada pista-visible 2
+    falsa estado sonando; step c260-fuente-vuelve-inicio inicio 5
+    caso "app elegida: al abrirla otra vez recupera la tarjeta" "TN LauncherPista.*«Cancion de la pantalla.* ms /" fuente-vuelve pista-visible 2
+    step c260-fuente-fin fuente: 4; celu fin; caso "otra vez automática: entra lo del celular" "TN LauncherPista.*«Video del celular»" fuente-auto-fin pista-visible 2
+    falsa fin 1; adb uninstall com.falso.pantalla >/dev/null 2>&1
+    if [ "$API" -ge 27 ]; then adb shell cmd notification disallow_listener $LSN; else adb shell settings delete secure enabled_notification_listeners; fi
+    sleep 2; step c260-fuente-limpia musica-reiniciar 5
+  fi
+  # ── GPS: apagarlo y encenderlo seguido. En Android 14, con el orden de antes, el sistema se trababa y se reiniciaba a los 65 s ──
+  gpsv() { caso "GPS: vuelve la señal $1" "gps encendido=true .*señal hace 1?[0-9] s" "gps-$2" gps-estado 3 12; }
+  ss() { adb shell ps -A 2>/dev/null | tr -d '\r' | awk '$NF=="system_server" {print $2}' | head -1; }
+  step c260-gps-inicio inicio 8; gpsv "al abrir" abrir
+  step c260-gps-ciclo gps-ciclo:3 18; gpsv "después de apagarlo y encenderlo 3 veces" ciclo
+  # 2.62: el sistema tarda 6 s en contestar (como en los bloqueos de Play Console): la pantalla sigue viva y la señal vuelve
+  step c262-gps-lento gps-lento:6000 2; adb shell am start -n $ACT --es prueba gps-ciclo:2 >/dev/null 2>&1; sleep 1
+  caso "2.62 GPS lento: la pantalla responde mientras tanto" "recorridos [0-9]+ tramos" gps-lento-vivo recorrido:estado 1 4
+  sleep 22; step c262-gps-normal gps-lento:0 2; gpsv "con el sistema lento, encendido y apagado seguido" lento
+  # ── 2.62: TN Launcher Prueba ya no abre los temas de pago. Quien tenía uno puesto y actualiza vuelve a su inicio normal, sin cierres ──
+  step c262-pago-puesto tema-premium:halo 7
+  caso "Prueba: tema de pago puesto (emulador, abierto)" "tema=halo activo=true" pago-puesto gratis-info:halo
+  step c262-pago-bloquea lic-prueba:1 2; adb shell am force-stop $PKG; sleep 1; step c262-pago-bloqueado inicio 12
+  caso "Prueba: bloqueado como en la versión normal" "tema=halo activo=false" pago-bloqueado gratis-info:halo
+  step c262-pago-aurora tema-premium:aurora 6; caso "Prueba: Aurora sigue gratis" "tema=aurora activo=true" pago-aurora gratis-info:aurora
+  step c262-pago-fin lic-prueba:0 2; step c262-pago-fin-tema tema-premium: 6
+  # ── 2.62 (#102): recorridos y puntos de un archivo ──
+  python3 - <<'PY'
+import math, zipfile
+P = [(4.6533 + 0.02 * math.sin(i / 400.0), -74.0836 + (i - 6000) * 5e-6) for i in range(12000)]
+g = '<?xml version="1.0"?><gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1"><metadata><name>Vuelta de prueba</name></metadata><wpt lat="4.6560" lon="-74.0800"><name>Taller &amp; café</name></wpt><wpt lat="4.6500" lon="-74.0870"><name>Mirador</name></wpt><trk><trkseg>'
+g += ''.join('<trkpt lat="%.6f" lon="%.6f"/>' % p for p in P) + '</trkseg></trk></gpx>'
+open('/tmp/r.gpx', 'w', encoding='utf-8').write(g)
+open('/tmp/r-cortado.gpx', 'w', encoding='utf-8').write(g[:len(g) // 2])
+k = '<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Mapa KMZ</name><Placemark><name>Linea</name><LineString><coordinates>-74.09,4.65,0 -74.07,4.66,0 -73.5,5.5,0</coordinates></LineString></Placemark><Placemark><Point><coordinates>-74.08,4.65</coordinates></Point><name>Punto KMZ</name></Placemark></Document></kml>'
+with zipfile.ZipFile('/tmp/r.kmz', 'w', zipfile.ZIP_DEFLATED) as z: z.writestr('doc.kml', k)
+open('/tmp/r.geojson', 'w').write('{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"GJ"},"geometry":{"type":"LineString","coordinates":[[-74.1,4.6],[-74.0,4.7]]}},{"type":"Feature","properties":{"name":"PGJ"},"geometry":{"type":"Point","coordinates":[-74.08,4.65]}}]}')
+open('/tmp/r-malo.gpx', 'w').write('<html><body>no es</body></html>')
+PY
+  rec_baja() { local k; for k in 1 2 3 4 5 6 7 8; do adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1; adb shell cat /data/local/tmp/u.xml 2>/dev/null | grep -q "Mapa KMZ" && break; adb shell input swipe 600 450 600 200 500; sleep 1; done; N=$((N+1)); shot "$(printf %03d $N)-c262-rec-seccion"; }
+  RD=$MEM/Download; [ "$API" -ge 29 ] && RD=/data/local/tmp
+  adb shell mkdir -p $RD >/dev/null 2>&1; for f in r.gpx r-cortado.gpx r.kmz r.geojson r-malo.gpx; do adb push /tmp/$f $RD/$f >/dev/null 2>&1; adb shell chmod 644 $RD/$f >/dev/null 2>&1; done
+  step c262-rec-mapa inicio 6
+  caso "#102 sin archivos no se dibuja nada" "recorridos 0 tramos 0 puntos 0" rec-nada recorrido:estado
+  caso "#102 GPX de 12.000 puntos" "recorrido ok: Vuelta de prueba . .*2 . vertices [0-9]+" rec-gpx "recorrido:$RD/r.gpx" 4 60
+  step c262-rec-inicio inicio 6; caso "#102 se dibuja alrededor del carro" "recorridos 1 tramos [1-9][0-9]*" rec-dibuja recorrido:estado
+  step c262-rec-ver recorrido:ver 7; caso "#102 «Ver en el mapa»: todo a la vista, con sus puntos" "recorridos 1 tramos [1-9][0-9]* puntos 2" rec-todo recorrido:estado
+  step c262-rec-inicio-2 inicio 5; step c262-rec-3d mapa-3d:1 6; step c262-rec-rumbo pref:map_heading=true 6; step c262-rec-3d-fin mapa-3d:0 4; step c262-rec-rumbo-fin pref:map_heading= 4
+  caso "#102 GPX cortado a la mitad: sirve lo que alcanzó" "recorrido ok: Vuelta de prueba" rec-cortado "recorrido:$RD/r-cortado.gpx" 3 60
+  caso "#102 KMZ" "recorrido ok: Mapa KMZ .* vertices 3" rec-kmz "recorrido:$RD/r.kmz" 3
+  caso "#102 GeoJSON" "recorrido ok: r . .*1 . vertices 2" rec-geojson "recorrido:$RD/r.geojson" 3
+  caso "#102 un archivo que no es: lo explica" "recorrido error: El archivo no tiene recorridos ni puntos" rec-malo "recorrido:$RD/r-malo.gpx" 3; atras
+  caso "#102 cuatro guardados" "recorridos 4 tramos" rec-cuatro recorrido:estado
+  step c262-rec-ajustes ajustes:7 5; rec_baja; ui_tap "Mapa KMZ"; sleep 2; N=$((N+1)); shot "$(printf %03d $N)-c262-rec-opciones"; atras
+  for l in ar de; do step "c262-rec-$l" "idioma:$l" 6; step "c262-rec-$l-ajustes" ajustes:7 5; rec_baja; ui_tap "Mapa KMZ"; sleep 2; N=$((N+1)); shot "$(printf %03d $N)-c262-rec-$l-opciones"; atras; done; step c262-rec-es idioma:es 6
+  adb shell am force-stop $PKG; sleep 1; step c262-rec-reabre inicio 16
+  caso "#102 al volver a abrir siguen ahí" "recorridos 4 tramos [1-9]" rec-siguen recorrido:estado
+  step c262-rec-quitar recorrido:quitar 3; step c262-rec-quitados inicio 4
+  caso "#102 quitados: no queda ninguno" "recorridos 0 tramos 0" rec-sin recorrido:estado
+  adb shell input keyevent 3; sleep 9; step c260-gps-salir inicio 8; gpsv "al salir de TN Launcher y volver" salir
+  if [ "$API" = 34 ]; then
+    S1=$(ss); step c260-gps-14 gps-ciclo:14 72; sleep 75; S2=$(ss)
+    [ -n "$S1" ] && [ "$S1" = "$S2" ] && bien "Android 14: 14 veces seguidas y el sistema no se reinicia" "sí" || mal "Android 14: 14 veces seguidas y el sistema no se reinicia" "system_server «$S1» → «$S2»"
+    gpsv "después de 14 veces" catorce
+  fi
+  # ── (1) Halo sin el escáner conectado ──
+  step caso-halo tema-premium:halo 8
+  datos sin-escaner "escáner apagado: el viaje, como siempre" viaje
+  step caso-autostart pref:obd_autostart=false 4
+  step caso-escaner obd-demo 22; step caso-escaner-inicio inicio 4
+  datos conectado "normal, con el escáner conectado: el motor" motor
+  step caso-escaner-se-corta obd-matar 3
+  datos corte-corto "corte de pocos segundos: sigue el motor, sin parpadeo" motor
+  sleep 14; datos desconectado "12 s sin conexión: el viaje" viaje
+  step caso-motor-a-mano pref:hl_data=motor 5
+  datos a-mano "«Motor» elegido a mano no cambia" motor
+  step caso-datos-auto pref:hl_data= 5
+  step caso-escaner-malo obd-addr:tcp:10.0.2.2:1 18; step caso-escaner-malo-inicio inicio 4
+  datos no-responde "el escáner elegido no responde: el viaje" viaje
+  step caso-escaner-vuelve obd-addr:demo 16; step caso-escaner-vuelve-inicio inicio 6
+  datos vuelve "al conectar vuelve el motor" motor
+  step caso-datos-menu halo:datos-menu 3 1
+  step caso-ocultar pref:hl_data=nada 5
+  datos ocultos "«Ocultar»" ocultos
+  step caso-ocultar-vertical sim:6 7; step caso-ocultar-horizontal sim:0 7
+  step caso-halo-ajustes ajustes:11 4; scroll; scroll; shot "$(printf %03d $N)-caso-halo-ajustes-abajo"
+  step caso-mostrar pref:hl_data= 5
+  step caso-escaner-fin obd-off 4; step caso-autostart-fin pref:obd_autostart= 4
+  datos fin "escáner apagado otra vez" viaje
+  # ── (2) licencias: conexión segura, sin internet y código que no existe ──
+  step caso-lic-ssl lic-aviso:4 4 1
+  step caso-lic-sin-red lic-aviso:2 4 1
+  caso "licencia, fecha buena y código que no existe: «no encontramos ese código»" "licencia r=1$" lic-normal lic-codigo:TNL-AAAA-AAAA 10; atras
+  adb shell svc wifi disable >/dev/null 2>&1; adb shell svc data disable >/dev/null 2>&1; sleep 6
+  caso "licencia sin internet de verdad: «no hay internet»" "licencia r=2$" lic-sin-internet lic-codigo:TNL-AAAA-AAAA 10; atras
+  adb shell svc wifi enable >/dev/null 2>&1; adb shell svc data enable >/dev/null 2>&1; sleep 6
+  # ── (3) «Restaurar compras» sin resultados (la ventana es la misma en las dos versiones) ──
+  step caso-play-sin-compras play-sin-compras 4; scroll; shot "$(printf %03d $N)-caso-play-sin-compras-abajo"; adb shell input keyevent 4; sleep 2
+  # ── (5) volumen: solo el diagnóstico (el arreglo espera los datos del #172) ──
+  step caso-arco tema-premium:arco 7
+  caso "volumen: el toque queda en el diagnóstico" "último toque: − [0-9]+ → [0-9]+" volumen-menos volumen:-1
+  step caso-volumen-mas volumen:1 3
+  step caso-volumen-diag diag-reproductor 5 1
+  # los avisos nuevos en otros idiomas (textos largos y de derecha a izquierda)
+  for l in de ar ja; do
+    step "caso-$l" "idioma:$l" 6
+    step "caso-$l-lic" lic-aviso:4 4 1; step "caso-$l-play" play-sin-compras 4 1
+  done
+  step caso-es idioma:es 6
+  # ── #174: la barra de datos del OBD en árabe (de derecha a izquierda), en todos los temas. En español no debe cambiar ──
+  step caso-obd-sin-panel pref:obd_panel_auto=false 4      # si no, el panel se abre solo y tapa la barra en las capturas
+  adb shell am force-stop $PKG; sleep 1; step caso-obd-inicio inicio 14
+  step caso-obd-demo obd-demo 20; step caso-obd-demo-inicio inicio 4; step caso-obd-barra obd-barra:1 4
+  # Mirage sin la barra en árabe no debe cambiar (la hora sigue a la derecha)
+  temas="aurora cobalto arco faro carbono cards cockpit mirage cristal"
+  for t in $temas; do step "caso-barra-es-$t" "tema-premium:$t" 7; caso "barra del OBD en español, $t" "barra obd se ve" "barra-es-$t-info" obd-barra-info 2 25; done
+  step caso-barra-ar idioma:ar 6; step caso-barra-ar-inicio inicio 4
+  step caso-barra-ar-mirage-sin tema-premium:mirage 7; step caso-barra-ar-mirage-sin-2 obd-barra:0 7; step caso-barra-ar-mirage-con obd-barra:1 7
+  step caso-barra-ar-antes obd-barra-medida:0 2; step caso-barra-ar-antes-faro tema-premium:faro 7
+  echo "DATO  | #174 como la 2.58 (faro): $(adb shell am start -n $ACT --es prueba obd-barra-info >/dev/null 2>&1; sleep 4; tail -1 $CL | tr -d '\r')" | tee -a $CA
+  step caso-barra-ar-arreglo obd-barra-medida:1 2
+  for t in $temas; do step "caso-barra-ar-$t" "tema-premium:$t" 7; caso "#174 barra del OBD en árabe, $t" "barra obd se ve" "barra-ar-$t-info" obd-barra-info 2 25; done
+  step caso-barra-ar-sin-tema tema-premium: 6; caso "#174 barra del OBD en árabe, sin tema de pago" "barra obd se ve" barra-ar-clasico-info obd-barra-info 2 8
+  step caso-barra-ar-vertical sim:6 7; step caso-barra-ar-horizontal sim:0 7
+  step caso-barra-es idioma:es 6; step caso-barra-off obd-barra:0 3; step caso-obd-off obd-off 4; step caso-obd-panel-fin pref:obd_panel_auto= 4
+  # ════ 2.61 ════ datos propios del OBD (#152), aviso de voltaje y consumo (#180) y Topway (#181)
+  adb shell am force-stop $PKG; sleep 1; step c261-inicio inicio 14
+  step c261-sin-panel pref:obd_panel_auto=false 4; step c261-limpio propio-borrar 2
+  step c261-demo obd-demo 20
+  # normal: sin datos propios la barra y los ajustes no cambian
+  caso "#152 sin datos propios no hay ninguno y el motor se lee" "propio info · guardados=0 pausa=false rpm=[0-9].*estado=vivo" sin-propios propio-info
+  step c261-pagina-vacia obd-ajustes:obd_own 4; scroll; shot "$(printf %03d $N)-c261-pagina-vacia-abajo"
+  caso "#152 los cuatro ejemplos entran" "propio importar ok=4 escriben=0 malos=0 repetidos=0 encendidos=true" ejemplos propio-ejemplos; atras
+  sleep 12
+  caso "#152 los cuatro contestan" "propio info · ATF=[0-9]+ [^ ]*C[!0-9]* · TC=[0-9]+ [^ ]*C[!0-9]* · Fuel=[0-9.,]+ L[!0-9]* · AdjAmb=1[34] [^ ]*C.*rpm=[0-9].*estado=vivo" cuatro propio-info 3 25
+  step c261-pagina obd-ajustes:obd_own 4; scroll; shot "$(printf %03d $N)-c261-pagina-abajo"
+  caso "#152 importarlos otra vez no los repite" "propio importar ok=0 escriben=0 malos=0 repetidos=4" repetidos propio-ejemplos; atras
+  step c261-editar propio-editar:0 4 1; step c261-nuevo propio-nuevo 4 1; step c261-ayuda propio-ayuda 4; scroll; shot "$(printf %03d $N)-c261-ayuda-abajo"; atras
+  caso "#152 probar uno: responde con su valor" "propio probar 7E1 21D9 = Prueba: [0-9]+" probar "propio-probar:7E1:21D9:E-40"; shot "$(printf %03d $N)-c261-probar"; atras; atras
+  caso "#152 probar uno que no existe: lo explica" "propio probar 7E1 21FF = " probar-no "propio-probar:7E1:21FF:A"; atras; atras
+  n0=$(van "propio probar 7C0 3BAC40"); step c261-escribe "propio-probar:7C0:3BAC40:A" 6; [ "$(van "propio probar 7C0 3BAC40")" = "$n0" ] && bien "#152 un código que cambia algo en el auto no se envía" "no se pidió" || mal "#152 un código que cambia algo en el auto no se envía" "se pidió"; atras; atras
+  # archivo de Torque Pro con de todo: 2 buenos, 1 que escribe, 1 con una función que no se entiende, 1 repetido
+  printf 'Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header\n"Caja, prueba",C,21d9,E-41,-40,215,C,0x7E1\nTanque,T,0x2129,A/2+1,0,130,L,7C0\nPitido,P,3BAC40,A,0,1,,7C0\nRaro,R,2101,VAL{X},0,1,,7E0\nATF otra vez,A,21D9,e - 40,-40,215,C,7E1\n' > /tmp/torque.csv
+  if [ "$API" -lt 34 ]; then
+    adb push /tmp/torque.csv $MEM/Download/torque-prueba.csv >/dev/null 2>&1 || { adb shell mkdir -p $MEM/Download; adb push /tmp/torque.csv $MEM/Download/torque-prueba.csv >/dev/null 2>&1; }
+    caso "#152 archivo de Torque Pro: entran los de lectura y se descartan los demás" "propio importar ok=2 escriben=1 malos=1 repetidos=1 encendidos=true" csv "propio-csv:$MEM/Download/torque-prueba.csv"; shot "$(printf %03d $N)-c261-csv"; atras
+    step c261-buscar propio-buscar 9 1
+  fi
+  # en el panel, los datos en vivo, los avisos y la barra de cada tema
+  step c261-panel obd-panel 5 1; step c261-vivo obd-ajustes:obd_live 4; scroll; scroll; step c261-avisos obd-ajustes:obd_alerts 4; scroll; scroll; scroll
+  OWN=$(adb shell run-as $PKG cat shared_prefs/launcher.xml 2>/dev/null | tr -d '\r' | grep -oE 'id&quot;:&quot;[0-9a-z]+' | sed 's/.*&quot;//' | head -4)
+  O1=$(echo "$OWN" | sed -n 1p); O3=$(echo "$OWN" | sed -n 3p); O4=$(echo "$OWN" | sed -n 4p)
+  step c261-barra-items "pref:obd_bar_items=volt,own_$O1,own_$O3,own_$O4" 4; step c261-barra obd-barra:1 4
+  caso "#152 en la barra de arriba" "barra=\[volt, own_$O1, own_$O3, own_$O4\]" en-barra propio-info
+  for t in aurora faro cards cockpit mirage cristal halo; do step "c261-barra-$t" "tema-premium:$t" 6; step "c261-barra-$t-inicio" inicio 4; done; step c261-barra-sin tema-premium: 6
+  step c261-barra-ajustes obd-ajustes:obd_bar 4; scroll; scroll
+  # un aviso puesto por el usuario
+  step c261-aviso "propio-aviso:$O1:20" 14
+  caso "#152 avisa cuando pasa el límite que puso el usuario" "propio viaje .*alertas=\[.*own_$O1" aviso propio-viaje 6 20
+  step c261-panel-aviso obd-panel 4 1
+  # la copia de seguridad los guarda (y no deja entrar uno que escriba)
+  step c261-pausa propio-pausa 3; step c261-pausa-ver obd-ajustes:obd_own 14
+  caso "#152 en pausa: no queda un valor viejo y el monitor sigue" "propio info · ATF=— · TC=—.*pausa=true rpm=[0-9].*estado=vivo" pausa propio-info
+  for l in ar de ja; do step "c261-$l" "idioma:$l" 6; step "c261-$l-pagina" obd-ajustes:obd_own 4; step "c261-$l-nuevo" propio-nuevo 4 1; step "c261-$l-panel" obd-panel 4 1; done; step c261-es idioma:es 6
+  step c261-vertical sim:6 7; step c261-vertical-pagina obd-ajustes:obd_own 4; step c261-vertical-panel obd-panel 4 1; step c261-horizontal sim:0 7
+  # ── contra el ELM327 simulado, que respeta la cabecera y el filtro ──
+  echo multi > /tmp/elm-mode; python3 .github/scripts/elm327sim.py > $OUT/elm-sim.txt 2>&1 & SIMP=$!; sleep 2
+  step c261-despausa propio-reintentar 2
+  step c261-elm obd-addr:tcp:10.0.2.2:35000 26
+  caso "#152 con un ELM327 (simulado): los cuatro contestan y la lectura normal sigue" "propio info · ATF=[0-9]+ [^ ]*C[!0-9]* · TC=[0-9]+ [^ ]*C[!0-9]* · Fuel=[0-9.,]+ L[!0-9]* · AdjAmb=1[34] [^ ]*C.*rpm=[0-9].*estado=vivo" elm propio-info 3 30
+  [ "$(grep -cE '"c": "(3B|2E|2F|04|14|31|10|11|27)' /tmp/elm-log.jsonl)" = 0 ] && bien "#152 al escáner solo le llegaron pedidos de lectura" "0 de escritura" || mal "#152 al escáner solo le llegaron pedidos de lectura" "$(grep -E '"c": "(3B|2E|2F|04|14|31)' /tmp/elm-log.jsonl | head -1)"
+  echo "DATO  | consultas en 20 s: $(python3 - <<'PY'
+import json
+r=[json.loads(l) for l in open('/tmp/elm-log.jsonl')]; t=r[-1]['t']; w=[x['c'] for x in r if x['t']>t-20]
+print('modo 01:',sum(c.startswith('01') for c in w),'· propias:',sum(c[:2] in('21','22') for c in w))
+PY
+)" | tee -a $CA
+  echo dropown > /tmp/elm-mode; sleep 40
+  caso "#152 un escáner que se corta con los datos propios: quedan en pausa y el monitor vuelve" "pausa=true rpm=[0-9].*estado=vivo" se-corta propio-info 3 60
+  echo nofilter > /tmp/elm-mode; step c261-reintenta propio-reintentar 14
+  caso "#152 un clon muy básico: los de 7E1 salen y los demás lo explican" "propio info · ATF=[0-9]+ [^ ]*C.*Fuel=—.*estado=vivo" basico propio-info 3 40; step c261-basico-pagina obd-ajustes:obd_own 4
+  cp /tmp/elm-log.jsonl $OUT/elm-log.jsonl; kill $SIMP 2>/dev/null
+  # ── #180: con 0 V no avisa y con el motor apagado no suma gasolina ──
+  step c261-borra propio-borrar 2; step c261-volt-0 propio-volt:0 2; step c261-demo-2 obd-demo 45
+  caso "#180 0,0 V no es batería baja" "propio viaje .*volt=0[.,]0 alertas=\[[^v]*\]" volt propio-viaje
+  step c261-volt-bajo propio-volt:11.2 40
+  caso "#180 normal: 11,2 V con el motor andando sí avisa" "propio viaje .*volt=11[.,]2 alertas=\[.*volt" volt-bajo propio-viaje 3 30
+  step c261-volt-fin propio-volt: 2; step c261-apaga propio-motor:0 6
+  litros() { local n=$(van "propio viaje"); adb shell am start -n $ACT --es prueba propio-viaje >/dev/null 2>&1; for _ in 1 2 3 4 5 6 7 8 9 10; do sleep 2; [ "$(van "propio viaje")" != "$n" ] && break; done; tr -d '\r' < $CL | grep -oE "litros=[0-9.]+" | tail -1 | cut -d= -f2; }
+  L1=$(litros); sleep 12; L2=$(litros); [ -n "$L1" ] && [ "$L1" = "$L2" ] && bien "#180 motor apagado: no suma gasolina" "$L1 → $L2" || mal "#180 motor apagado: no suma gasolina" "$L1 → $L2"
+  step c261-prende propio-motor:1 8; L3=$(litros); python3 -c "import sys; sys.exit(0 if float('${L3:-0}')>float('${L2:-0}') else 1)" && bien "#180 normal: con el motor andando sí suma" "$L2 → $L3" || mal "#180 normal: con el motor andando sí suma" "$L2 → $L3"
+  # ── 2.62 (#152, ELYES): unidad «C°», nombres cortos en vez del mismo termómetro, y hasta 8 datos ──
+  if [ "$API" -lt 34 ]; then
+    printf 'Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header\nATF tem,A,21D9,E-40,-40,215,C°,7E1\nAT Conv,B,21D9,((G*256)+H)/256-40,-40,215,°C,7E1\nCombustible del tanque,T,2129,A*500/3785*3.785,0,127.5,L,7C0\n' > /tmp/c262.csv
+    adb push /tmp/c262.csv $MEM/Download/c262.csv >/dev/null 2>&1
+    caso "#152 lista con «C°»" "propio importar ok=3" elyes "propio-csv:$MEM/Download/c262.csv"; atras
+    caso "#152 «C°» es °C (sin decimal, como las demás)" "propio info · ATF tem=[0-9]+ [^ ]*C[!0-9]* · AT Conv=[0-9]+ [^ ]*C[!0-9]* · " elyes-unidad propio-info 3 25
+    OWN=$(adb shell run-as $PKG cat shared_prefs/launcher.xml 2>/dev/null | tr -d '\r' | grep -oE 'id&quot;:&quot;[0-9a-z]+' | sed 's/.*&quot;//' | head -3)
+    E1=$(echo "$OWN" | sed -n 1p); E2=$(echo "$OWN" | sed -n 2p); E3=$(echo "$OWN" | sed -n 3p)
+    step c262-barra-4 "pref:obd_bar_items=coolant,volt,own_$E1,own_$E2" 4; step c262-barra-on obd-barra:1 5; step c262-barra-4-antes obd-nombres:0 4; step c262-barra-4-arreglo obd-nombres:1 4
+    step c262-barra-8 "pref:obd_bar_items=coolant,volt,own_$E1,own_$E2,own_$E3,rpm,speed,load" 5
+    caso "#152 ocho datos en la barra" "barra=\[coolant, volt, own_$E1, own_$E2, own_$E3, rpm, speed, load\]" elyes-ocho propio-info
+    for t in cobalto aurora arco faro carbono cards cockpit mirage cristal halo; do step "c262-barra-8-$t" "tema-premium:$t" 6; step "c262-barra-8-$t-inicio" inicio 5; done; step c262-barra-8-sin tema-premium: 6; step c262-barra-8-sin-inicio inicio 4
+    step c262-barra-8-vertical sim:6 7; step c262-barra-8-horizontal sim:0 7; step c262-barra-8-ajustes obd-ajustes:obd_bar 4; scroll; scroll; shot "$(printf %03d $N)-c262-barra-8-ajustes-abajo"
+    step c262-borra propio-borrar 2
+  fi
+  step c261-obd-off obd-off 4; step c261-barra-off obd-barra:0 3; step c261-items-fin pref:obd_bar_items= 3; step c261-panel-fin pref:obd_panel_auto= 3
+  # ── #181: Topway. «Desconocido»/«Unavailable» de com.tw.bt no es una canción; de otra app, sí (no cambia) ──
+  if [ "$API" -ge 23 ]; then
+    { bash .github/scripts/zlink-falso/build.sh /tmp/twses.apk com.tw.bt && bash .github/scripts/zlink-falso/build.sh /tmp/otra.apk com.falso.otra; } > $OUT/tw-181.txt 2>&1
+    if [ "$API" -ge 27 ]; then adb shell cmd notification allow_listener $PKG/com.tnlauncher.MediaListener; else adb shell settings put secure enabled_notification_listeners $PKG/com.tnlauncher.MediaListener; fi; sleep 2
+    prueba181() {   # paquete, patrón que debe salir, qué es
+      adb install -r $4 >> $OUT/tw-181.txt 2>&1; adb shell am start -n $1/com.falso.zlink.Z --es estado pausa --es titulo Desconocido --es artista Unavailable >/dev/null 2>&1; sleep 4
+      step "c261-$1" musica-reiniciar 6; step "c261-$1-inicio" inicio 4; caso "$3" "$2" "pista-$1" pista-visible 3 15
+      adb shell am start -n $1/com.falso.zlink.Z --es fin 1 >/dev/null 2>&1; sleep 2; adb uninstall $1 >/dev/null 2>&1; sleep 2
+    }
+    prueba181 com.falso.otra "«Desconocido» — «Unavailable»" "#181 normal: en otra app se muestra como siempre" /tmp/otra.apk
+    prueba181 com.tw.bt "«null» — «null»" "#181 en com.tw.bt no es una canción" /tmp/twses.apk
+    step c261-musica-fin musica-reiniciar 5
+  fi
+  # ── 2.61: prueba gratis de los temas de pago, sin anuncio: 20 minutos, una vez por tema ──
+  gi() { caso "$1" "gratis $2 $3" "gratis-info-$2" "gratis-info:$2" 2 25; }
+  step c261-gratis-quieto video-vel:0 2; step c261-gratis gratis-lista:1 3; step c261-gratis-sin tema-premium: 6
+  gi "prueba gratis: se ofrece" carbono "oferta=1 usada=false enprueba=null"
+  step c261-gratis-empieza gratis-empezar:carbono 8
+  gi "prueba gratis: 20 minutos y el tema puesto" carbono "oferta=0 usada=true enprueba=carbono min=20 tema=carbono activo=true"
+  adb shell am force-stop $PKG; sleep 1; step c261-gratis-reabre inicio 14
+  gi "prueba gratis: sigue al cerrar y abrir" carbono "oferta=0 usada=true enprueba=carbono min=(19|20) tema=carbono activo=true"
+  gi "prueba gratis: otro tema se sigue ofreciendo" faro "oferta=1 usada=false"
+  step c261-gratis-andando video-vel:40 2; step c261-gratis-fin probar-fin 9
+  gi "prueba gratis: se acabó con el carro andando y el tema sigue" carbono "oferta=0 usada=true enprueba=carbono min=0 tema=carbono activo=true"
+  step c261-gratis-andando-otro gratis-empezar:mirage 4
+  gi "prueba gratis: andando no se empieza otra" mirage "oferta=1 usada=false enprueba=carbono"
+  step c261-gratis-para video-vel:0 9 1
+  gi "prueba gratis: al terminar vuelve el tema de antes" carbono "oferta=0 usada=true enprueba=null min=0 tema= activo=false"
+  step c261-gratis-otra-vez gratis-empezar:carbono 5
+  gi "prueba gratis: no se repite" carbono "oferta=0 usada=true enprueba=null"
+  step c261-gratis-apagada gratis-remoto:0 2
+  gi "prueba gratis: apagada a distancia no se ofrece" faro "oferta=0 usada=false"
+  step c261-gratis-prendida gratis-remoto:1 2
+  for t in cristal halo; do step "c261-gratis-$t" "gratis-empezar:$t" 9; gi "prueba gratis de $t" $t "oferta=0 usada=true enprueba=$t min=20 tema=$t activo=true"; step "c261-gratis-$t-inicio" inicio 4; step "c261-gratis-$t-fin" probar-fin 7 1; gi "al terminar la de $t" $t "oferta=0 usada=true enprueba=null min=0 tema= activo=false"; done
+  step c261-gratis-lista-fin gratis-lista:0 3; step c261-gratis-vel video-vel:x 2
+  # ── 2.61: bloqueos de Play Console. Cada nombre tarda 300 ms y el Wi-Fi contesta a los 4 s: la pantalla no espera ──
+  caso "nombres de las apps: normal, como siempre" "nombres apps=[0-9]+ ms=[0-9]+ aparte=false" nombres-normal nombres:0:1 3 20
+  caso "nombres lentos la primera vez: la pantalla espera menos de 3 s" "nombres apps=[0-9]+ ms=[12][0-9][0-9][0-9] aparte=true" nombres-lentos nombres:300:1 10 40
+  sleep 15; step c261-nombres-inicio inicio 5
+  caso "nombres lentos: al final salen todos" "nombres listos=([0-9]+)/\1 aparte=false" nombres-todos nombres-info 3 30
+  caso "nombres guardados: al encender otra vez no espera" "nombres apps=[0-9]+ ms=[0-9]{1,3} aparte=false" nombres-guardados nombres:300:0 4 20
+  step c261-caja cajon 6; step c261-caja-fin inicio 3; step c261-nombres-fin nombres:0:0 3
+  caso "Wi-Fi lento: la pantalla no espera" "wifi estado=-?[0-9]+ ms=[0-9]{1,3}$" wifi-lento wifi-lento:4000 6 20
+  step c261-wifi-fin wifi-lento:0 6
+  # ── (4) Cristal y Halo: «Probar de todas formas» en una pantalla sin ventanas libres (Android 9+) ──
+  if [ "$API" -ge 28 ]; then
+    AJ=com.android.settings
+    vuelve() { adb shell am force-stop $AJ; adb shell am start -n $ACT >/dev/null 2>&1; sleep 6; }
+    adb shell am force-stop $PKG; sleep 1; step caso-ventana-limpio inicio 14     # sin ningún aviso abierto de antes
+    adb shell settings put global enable_freeform_support 0
+    step caso-cristal tema-premium:cristal 8
+    step caso-ventana-ayuda "ventana:app=$AJ" 4 1        # normal: sin marca, sale la ayuda de siempre
+    step caso-ventana-forzar pref:map_win_force=true 4
+    caso "Cristal forzado: se abrió a pantalla completa y se da por fallido" "forzada: no funcionó" ventana-falla "ventana:app=$AJ" 12
+    vuelve; pref "la marca se quitó (la ayuda vuelve a salir)" map_win_force no; pref "la explicación ya salió" map_win_failed no
+    sleep 2; N=$((N+1)); shot "$(printf %03d $N)-caso-ventana-explica"
+    ui_tap "ver cómo encenderlas"; sleep 2; shot "$(printf %03d $N)-caso-ventana-ayuda-otra-vez"; adb shell input keyevent 4; sleep 2
+    step caso-ventana-ajustes ajustes:7 4; step caso-ventana-ajustes-fin inicio 3
+    # normal: donde la ventana ya funcionó una vez, un fallo suelto no quita nada
+    step caso-ventana-probada pref:map_win_proved=true 4; step caso-ventana-probada-2 pref:map_win_force=true 4
+    n0=$(van "forzada: no funcionó"); step caso-ventana-fallo-suelto "ventana:app=$AJ" 20
+    pref "pantalla donde ya funcionaba: no se quita la marca" map_win_force sí
+    [ "$(van "forzada: no funcionó")" = "$n0" ] && bien "y no se da por fallida" "sin aviso" || mal "y no se da por fallida" "salió el aviso"
+    vuelve; step caso-ventana-sin-app ventana:app= 5
+    step caso-ventana-limpia pref:map_win_proved= 4
+    # Halo usa la misma marca
+    adb shell am force-stop $PKG; sleep 1; step caso-halo-limpio inicio 14
+    step caso-halo-ventana tema-premium:halo 8; step caso-halo-forzar pref:map_win_force=true 4
+    caso "Halo forzado: se da por fallido" "forzada: no funcionó" halo-falla "halo:b=$AJ" 10
+    vuelve; pref "Halo: la marca se quitó" map_win_force no; pref "Halo: la explicación ya salió" map_win_failed no
+    sleep 2; N=$((N+1)); shot "$(printf %03d $N)-caso-halo-explica"; atras
+    # y donde sí funciona: ventanas libres encendidas, pero la pantalla no las declara («soporta=0»)
+    adb shell settings put global enable_freeform_support 1; adb shell settings put global force_resizable_activities 1
+    # 2.60: ventanas libres recién encendidas, sin reiniciar la pantalla: se explica (antes solo salía un aviso corto)
+    adb shell am force-stop $PKG; sleep 1; step c260-ventana-limpio inicio 14
+    step c260-ventana-cristal tema-premium:cristal 8
+    if [ "$API" = 28 ]; then
+      # Android 9 no las enciende hasta reiniciar: la app sale a pantalla completa y se explica al primer intento
+      caso "ventanas encendidas sin reiniciar: se explica al primer intento" "encendida y nunca ha funcionado" ventana-nunca "ventana:app=$AJ" 14
+      vuelve; pref "la explicación ya salió" map_win_tip no
+    else
+      # Android 14 las enciende de una vez: la ventana sale y no hay nada que explicar
+      step c260-ventana-directa "ventana:app=$AJ" 20
+      pref "ventanas encendidas sin reiniciar: en este Android la ventana sale" map_win_ok sí
+      [ "$(van "encendida y nunca ha funcionado")" = 0 ] && bien "y no sale la explicación" "sin aviso" || mal "y no sale la explicación" "salió"
+    fi
+    sleep 2; N=$((N+1)); shot "$(printf %03d $N)-c260-ventana-explica"; atras
+    # normal: donde ya se vio una ventana, un fallo suelto sigue con el aviso corto de siempre
+    step c260-ventana-ya pref:map_win_ok=true 4; n0=$(van "encendida y nunca ha funcionado"); step c260-ventana-ya-falla "ventana:app=$AJ" 20
+    [ "$(van "encendida y nunca ha funcionado")" = "$n0" ] && bien "donde ya funcionó no sale la explicación" "sin aviso" || mal "donde ya funcionó no sale la explicación" "salió"
+    vuelve; step c260-ventana-ya-fin pref:map_win_ok= 4
+    step c260-ventana-ajustes ajustes:7 5; ui_tap "¿se ven las barras de android\\?"; sleep 2; shot "$(printf %03d $N)-c260-barras"; adb shell input keyevent 4; sleep 2; step c260-ventana-sin ventana:app= 5
+    # una app que no se haya abierto: si ya estaba a pantalla completa, Android no la pasa a ventana
+    for a in com.android.deskclock com.android.calendar com.android.contacts com.android.calculator2; do
+      adb shell cmd package resolve-activity --brief -c android.intent.category.LAUNCHER $a 2>/dev/null | grep -q "$a/" && { AJ=$a; break; }
+    done
+    echo "app de la ventana: $AJ" | tee -a $CA
+    sleep 8; kill $CR $LC 2>/dev/null; adb reboot; sleep 10; adb wait-for-device
+    for i in $(seq 1 100); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done; sleep 15
+    adb shell input keyevent 82
+    adb logcat -v brief '*:E' 'AndroidRuntime:I' 'TNL-I18n:W' >> $OUT/cierres-raw.txt 2>&1 &
+    CR=$!
+    oye
+    adb shell am start -n $ACT --es prueba inicio >/dev/null; sleep 20
+    step caso-ventana-si-tema tema-premium:cristal 8; step caso-ventana-si-soporta ventana:soporta=0 3
+    step caso-ventana-si-forzar pref:map_win_force=true 5
+    caso "Cristal forzado en una pantalla que sí puede: queda probado" "forzada: funciona" ventana-si "ventana:app=$AJ" 20
+    pref "y la marca sigue" map_win_force sí; pref "y queda anotado que funciona" map_win_proved sí
+    pref "2.60: en esta pantalla sí se ha visto una ventana" map_win_ok sí
+    caso "Cristal con otra app en el mapa: el cajón sigue abierto" "a los 8 s el cajón está abierto" cajon-sigue cajon-vigila 10
+    step c260-cajon-fin inicio 5
+    step caso-ventana-si-fin ventana:app= 5
+  fi
+  step caso-fin tema-premium: 6
+  # ── (2) otra vez: licencia con la fecha de la pantalla mal. Va al final porque el cambio de fecha desordena el registro.
+  # TN Launcher se abre ya con la fecha mala, como al encender el carro: Android 4 recuerda las conexiones buenas de antes ──
+  [ "$API" -ge 28 ] && { adb root >/dev/null 2>&1; sleep 5; adb wait-for-device; oye; }     # después de reiniciar se pierde
+  adb shell settings put global auto_time 0 >/dev/null 2>&1
+  adb shell am force-stop $PKG; sleep 1
+  adb shell date 011512002015 >/dev/null 2>&1; [ "$(adb shell date +%Y | tr -d '\r')" = 2015 ] || adb shell date -s 20150115.120000 >/dev/null 2>&1
+  echo "fecha de la pantalla: $(adb shell date | tr -d '\r')" | tee -a $CA
+  adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 14
+  caso "licencia con la pantalla en 2015: pide revisar la fecha" "licencia r=4$" lic-fecha-mala lic-codigo:TNL-AAAA-AAAA 10; atras
+  adb shell date $(date -u +%m%d%H%M%Y) >/dev/null 2>&1; [ "$(adb shell date +%Y | tr -d '\r')" = "$(date -u +%Y)" ] || adb shell date -s $(date -u +%Y%m%d.%H%M%S) >/dev/null 2>&1
+  caso "licencia después de corregir la fecha" "licencia r=1$" lic-fecha-buena lic-codigo:TNL-AAAA-AAAA 10; atras
+  kill $LC 2>/dev/null
+  grep -c '^FALLA' $CA | sed 's/^/fallas de casos: /'
+fi
+# ════ 2.63 ════ parte propia «c263» (con solo=c263 corre sola): GPS, música y radio de fábrica, sonido TW, tamaños y ayuda.
+# Cada arreglo va con su ANTES (como la 2.62) y con el «normal» que no debe cambiar.
+if part c263; then
+  CA=$OUT/casos263.txt; : > $CA; CL=$OUT/casos263-registro.txt; : > $CL
+  adb logcat -v brief -s TN LauncherCaso:I TN LauncherPista:I EQFALSO:I TWFALSO:I >> $CL 2>/dev/null & LC=$!; sleep 1
+  van() { tr -d '\r' < $CL | grep -cE "$1"; }
+  bien() { echo "BIEN  | $1 | $2" | tee -a $CA; }
+  mal() { echo "FALLA | $1 | $2" | tee -a $CA $OUT/CIERRES.txt; }
+  caso() {
+    local q=$1 pat=$2 n0=$(van "$2") k; step "c263-$3" "$4" ${5:-3}
+    for k in $(seq 1 ${6:-40}); do [ "$(van "$pat")" -gt "$n0" ] && { bien "$q" "$(tr -d '\r' < $CL | grep -E "$pat" | tail -1)"; return; }; sleep 1; done
+    mal "$q" "no salió «$pat»; lo último: $(tail -1 $CL | tr -d '\r')"
+  }
+  av() { adb shell am broadcast "$@" >/dev/null 2>&1; }
+  # ve «qué es» TEXTO si|no: lo que dice la tarjeta (se mira sin volver al inicio, que la refresca)
+  ve() {
+    local l r=no; echo "== mira ==" >> $CL; adb shell am start -n $ACT --es prueba pista-visible >/dev/null 2>&1; sleep 3
+    l=$(tr -d '\r' < $CL | awk '/== mira ==/{x="";next} /TN LauncherPista/{x=$0} END{print x}' | sed 's/^.*TN LauncherPista[^:]*: //')
+    echo "$l" | grep -qE "$2" && r=si; [ "$r" = "$3" ] && bien "$1" "$l" || mal "$1" "«$2» debía ser $3; tarjeta: $l"
+  }
+  # boton «qué es» número «renglón que debe salir en la app falsa»
+  boton() { local n0=$(van "$3") k; adb shell am start -n $ACT --es prueba boton-musica:$2 >/dev/null 2>&1; for k in $(seq 1 15); do [ "$(van "$3")" -gt "$n0" ] && { bien "$1" "$3"; return; }; sleep 1; done; mal "$1" "no llegó «$3»"; }
+  # ── GPS ──
+  step c263-262 gps-262:1 3
+  caso "GPS que no da la velocidad: ANTES salía 0" "gps-ruta 0 velocidad=0 " ruta-antes gps-ruta:0 12
+  step c263-262-fin gps-262:0 3
+  caso "GPS que no da la velocidad: se calcula" "gps-ruta 0 velocidad=50 .*calculada" ruta-sin gps-ruta:0 12
+  caso "GPS que siempre dice 0: se calcula" "gps-ruta 1 velocidad=[45]0 .*calculada" ruta-cero gps-ruta:1 12
+  caso "GPS normal: se respeta la suya (36, no 50)" "gps-ruta 2 velocidad=40 \(36\) la del GPS" ruta-bien gps-ruta:2 12
+  caso "quieto y sin velocidad: 0" "gps-ruta 3 velocidad=0 " ruta-quieto gps-ruta:3 12
+  step c263-sin-antes gps-262:1 3; step c263-sin-antes-2 gps-sin-antena:1 4
+  caso "#195 sin receptor GPS, ANTES: no se pedía la ubicación por internet" "internet: pedida=false" sin-antes-3 gps-internet
+  step c263-sin-fin gps-262:0 4
+  caso "#195 sin receptor GPS: se pide la ubicación por internet" "internet: pedida=true" sin-arreglo gps-internet
+  if [ "$API" -ge 31 ]; then
+    adb shell appops set com.android.shell android:mock_location allow >/dev/null 2>&1
+    adb shell cmd location providers add-test-provider network >> $CA 2>&1; adb shell cmd location providers set-test-provider-enabled network true >> $CA 2>&1
+    step c263-red gps-sin-antena:1 3
+    for k in 1 2 3; do adb shell cmd location providers set-test-provider-location network --location 10.4631,-73.2532 --accuracy 40 >> $CA 2>&1; sleep 4; done
+    caso "#195 la ubicación por internet mueve el mapa" "internet: pedida=true hace [0-9]+ s de network .*mapa=true" red-llega gps-internet
+    step c263-red-inicio inicio 3; step c263-red-diag diag-mapa 4 1
+    adb shell cmd location providers remove-test-provider network >/dev/null 2>&1
+  fi
+  step c263-gps-normal gps-sin-antena:0 8
+  # ── el reporte no lleva la ubicación ──
+  step c263-reporte-texto reporte-texto 4
+  [ "$(van 'reporte\| Posición: ')" -gt 0 ] && bien "el reporte trae el diagnóstico del mapa" sí || mal "el reporte trae el diagnóstico del mapa" "no salió"
+  [ "$(van 'reporte\| .*(4\.6[0-9]{2}|74\.0[0-9]{2}|10\.463)')" = 0 ] && bien "el reporte NO lleva la posición" sí || mal "el reporte NO lleva la posición" "$(tr -d '\r' < $CL | grep -E 'reporte\| .*(4\.6[0-9]{2}|74\.0[0-9]{2}|10\.463)' | head -2)"
+  # ── música y radio de fábrica (API 17+: la tarjeta se lee igual en todos) ──
+  falsa() { bash .github/scripts/equipo-falso/build.sh /tmp/eq-$1.apk $1 >> $OUT/equipo.txt 2>&1 && adb install -r /tmp/eq-$1.apk >> $OUT/equipo.txt 2>&1; av -a com.falso.equipo.PON -n $1/com.falso.equipo.Oye --es t Cancion_T3_1 --ei cel 1 -f 32; }
+  song() { av -a com.tw.launcher.musicinfo --es msg_Song $1 --es msg_Artist Artista_USB --es msg_path /storage/usb/$1.mp3; }
+  tick() { av -a com.tw.launcher.music_progress_duration --ei msg_music_progress $1 --ei msg_music_duration 200000; }
+  song Cancion_USB_0; tick 1000; ve "sin esa app instalada no se escucha nada" "Cancion_USB_0" no
+  falsa com.tw.music; step c263-eq-antes equipo-musica:0 4; song Cancion_USB_A; tick 1000; ve "Anselmo, ANTES (2.62)" "Cancion_USB_A" no
+  step c263-eq-arreglo equipo-musica:1 4; song Cancion_USB_1; tick 1000; tick 2000; ve "Anselmo: música USB de com.tw.music" "Cancion_USB_1» — «Artista_USB» · eqm .*suena" si
+  boton "Anselmo: siguiente" 1 "com.tw.music: next"; boton "Anselmo: anterior" -1 "com.tw.music: prev"; boton "Anselmo: pausa" 0 "com.tw.music: pp"
+  sleep 5; ve "Anselmo: sin avisos de tiempo queda en pausa" "Cancion_USB_1.*pausa" si
+  step c263-eq-diag diag-reproductor 5 1
+  # Bluetooth de las T3: com.tw.bt que solo contesta a las órdenes del asistente de voz
+  falsa com.tw.bt; adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 24
+  ve "T3: la canción del Bluetooth" "Cancion_T3_1» — «Artista_T3» · bt" si
+  av -a com.falso.equipo.PON -n com.tw.bt/com.falso.equipo.Oye --es t Cancion_T3_2 --ei cel 1; sleep 7; ve "T3: la canción cambia y suena" "Cancion_T3_2.*suena" si
+  boton "T3: siguiente" 1 "com.tw.bt: txz 6"; boton "T3: anterior" -1 "com.tw.bt: txz 7"; boton "T3: pausa" 0 "com.tw.bt: txz 4"
+  song Cancion_USB_2; ( for k in 1 2 3 4 5 6 7 8 9 10 11 12; do tick ${k}000; done ) & TK=$!; sleep 3; ve "T3: la música USB suena: la tarjeta es de ella" "Cancion_USB_2.*eqm" si; wait $TK 2>/dev/null
+  step c263-t3-diag diag-reproductor 5 1
+  av -a com.falso.equipo.PON -n com.tw.bt/com.falso.equipo.Oye --es t Cancion_T3_2 --ei cel 2; sleep 7; ve "T3: el celular se desconecta" "Cancion_T3" no
+  # radio de la T3: solo si la tarjeta está vacía
+  adb uninstall com.tw.bt >/dev/null 2>&1; falsa com.tw.radio; adb shell am force-stop $PKG; sleep 1; adb shell am start -n $ACT --es prueba inicio >/dev/null 2>&1; sleep 22
+  ve "T3: la radio abierta" "98.1 MHz.*eqr" si
+  adb uninstall com.tw.radio >/dev/null 2>&1; sleep 15; ve "T3: la radio se cerró" "98.1" no; adb uninstall com.tw.music >/dev/null 2>&1
+  # #145: com.tw.media avisa solo al empezar la canción
+  falsa com.tw.media; step c263-145 musica-reiniciar 4; av -a com.tw.music.info --es musicTitle Cancion_145 --es musicaArtist Artista_145 --es musicAlbum Album; ve "#145 música USB de com.tw.media" "Cancion_145» — «Artista_145» · eqm" si
+  av -a com.tw.music.info --es musicPath /storage/usb/Archivo_sin_etiquetas.mp3; ve "#145 archivo sin etiquetas: su nombre" "Archivo_sin_etiquetas» — «null»" si; adb uninstall com.tw.media >/dev/null 2>&1
+  # #110: música y radio de la AC8227L
+  falsa com.acloud.stub.localmusic; falsa com.android.fmradio; step c263-110 musica-reiniciar 4
+  av -a update.widget.songname --es curplaysong Cancion_110 --ez PlayState true --es curplaysongpath /storage/x/Cancion_110.mp3; ve "#110 música local" "Cancion_110.*eqm .*suena" si
+  boton "#110 siguiente" 1 "localmusic: nextmedia"; boton "#110 pausa" 0 "localmusic: playpause"
+  av -a update.widget.playbtnstate --ez PlayState false; ve "#110 en pausa" "Cancion_110.*pausa" si
+  av -a com.android.radio.widget.freq_volue --ei freq 9810 --es fmoram FM --es freqstr 98.1; ve "#110 radio FM" "98.1 MHz.*eqr .*suena" si
+  boton "#110 radio, siguiente emisora" 1 "fmradio: nextmedia"; step c263-110-diag diag-reproductor 5 1
+  av -a xy.android.radio.isplay --ei isplay 0; ve "#110 radio apagada" "98.1.*pausa" si
+  adb uninstall com.acloud.stub.localmusic >/dev/null 2>&1; adb uninstall com.android.fmradio >/dev/null 2>&1; step c263-eq-fin musica-reiniciar 4
+  # ── #183: el sonido del Bluetooth en las Topway que contestan la canción ──
+  falsa com.tw.bt; step c263-183 musica-reiniciar 5
+  avanza() { for k in $(seq 1 14); do av -a com.unisound.intent.action.SEND_ID3_INFO --es musicTitle Cancion_183 --es musicArtist A --ei musicProgress $((k * 1000)) --ei musicDuration 200000; sleep 0.6; done; }
+  step c263-183-radio tw-sonido:1 2; n0=$(van 'tw-sonido: se pide'); avanza
+  [ "$(van 'tw-sonido: se pide')" = "$n0" ] && bien "#183 con la radio puesta no se pide nada" sí || mal "#183 con la radio puesta no se pide nada" "se pidió"
+  sleep 5; step c263-183-nada tw-sonido:0 2; avanza
+  [ "$(van 'tw-sonido: se pide')" -gt "$n0" ] && bien "#183 sin ninguna fuente se pide el Bluetooth" sí || mal "#183 sin ninguna fuente se pide el Bluetooth" "no se pidió"
+  step c263-183-fin tw-sonido:-2 2; adb uninstall com.tw.bt >/dev/null 2>&1; step c263-183-fin2 musica-reiniciar 4
+  # ── ayuda, pregunta de la ruta ──
+  step c263-ayuda ayuda:menu 4 1; step c263-ayuda-musica ayuda:musica 4 1; step c263-ayuda-gps ayuda:gps 4 1
+  step c263-reporte-web reporte:musica 5 1; step c263-api pref:report_api=https://tnlauncher-reportes.tnlauncherlauncher.workers.dev 3
+  step c263-reporte reporte:musica 5 1; step c263-reporte-gps reporte:gps 5 1
+  for k in 1 2 3; do adb shell input keyevent 4; sleep 1; done   # el primer «atrás» solo cierra el teclado: la ventana quedaba abierta y tapaba lo demás
+  step c263-api-fin pref:report_api= 2
+  step c263-ruta ruta-pregunta 4 1
+  for l in de ar ru; do step c263-idioma-$l idioma:$l 6; step c263-$l-ayuda ayuda:gps 4 1; step c263-$l-ruta ruta-pregunta 4 1; done; step c263-idioma-es idioma:es 6
+  # ── tamaños nuevos en todos los temas: 3XL con «Gigante»; y «XL» con «Enorme», que no deben cambiar ──
+  step c263-t-clasico-xl diseno:letra-3 4; step c263-t-clasico-enorme diseno:iconos-4 4; step c263-t-clasico-3xl diseno:letra-5 4; step c263-t-clasico-gigante diseno:iconos-5 5
+  step c263-t-ajustes ajustes:5 5; step c263-t-clasico inicio 3
+  for t in aurora cobalto faro carbono cards cockpit arco mirage cristal halo; do step c263-p-$t tema-premium:$t 6; step c263-t-$t inicio 5; done
+  # «XXL» y «3XL» tienen que notarse: se mide cada texto del inicio con «XL» y con «3XL», tema por tema (Andrés, 1 ene.)
+  mide() { adb shell am start -n $ACT --es prueba letra-medir:$1 >/dev/null 2>&1; sleep 2; }
+  if [ $API = 17 ] || [ $API = 34 ]; then
+    for t in aurora cobalto faro carbono cards cockpit arco mirage cristal halo clasico; do
+      [ $t = clasico ] && x= || x=$t
+      step c263-m-$t tema-premium:$x 6; adb shell am start -n $ACT --es prueba diseno:letra-5 >/dev/null 2>&1; sleep 3; step c263-m3-$t inicio 4; mide $t-3xl
+      adb shell am start -n $ACT --es prueba diseno:letra-3 >/dev/null 2>&1; sleep 3; step c263-mx-$t inicio 4; mide $t-xl
+      adb shell am start -n $ACT --es prueba diseno:letra-5 >/dev/null 2>&1; sleep 3
+    done
+    python3 .github/scripts/letra.py $CL | tee -a $CA | tee /dev/stderr | grep "^FALLA" >> $OUT/CIERRES.txt; [ -s $OUT/CIERRES.txt ] || rm -f $OUT/CIERRES.txt
+    for c in 11 5 3 4 1 2 7 8 6 9 10; do step c263-a3-$c ajustes:$c 4; done
+    step c263-a3-inicio inicio 3; step c263-a3-cajon cajon 5 1; step c263-a3-ayuda ayuda:menu 4 1; step c263-a3-musica ayuda:musica 4 1; step c263-a3-rep reporte:musica 5 1; adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; sleep 1
+    step c263-a3-de idioma:de 6; for c in 5 4 8 7; do step c263-a3-de-$c ajustes:$c 4; done; step c263-a3-es idioma:es 6
+    adb shell am start -n $ACT --es prueba diseno:letra-4 >/dev/null 2>&1; sleep 3; step c263-a2-5 ajustes:5 4; step c263-a2-11 ajustes:11 4
+    adb shell wm size 1400x920 >/dev/null 2>&1; sleep 8; adb shell am start -n $ACT --es prueba diseno:letra-5 >/dev/null 2>&1; sleep 3
+    for t in aurora cristal halo; do step c263-pt-$t tema-premium:$t 6; step c263-tb-$t inicio 4; done; step c263-tb-ajustes ajustes:5 4
+    adb shell wm size 600x1024 >/dev/null 2>&1; sleep 8; step c263-vt-ajustes ajustes:5 4; step c263-vt-4 ajustes:4 4; step c263-pvt-aurora tema-premium:aurora 6; step c263-vt-aurora inicio 4
+    adb shell wm size 1024x600 >/dev/null 2>&1; sleep 8
+  fi
+  step c263-p-cristal-5 tema-premium:cristal 6; step c263-t-cristal-izq inicio 4; step c263-t-cristal-xxl diseno:letra-4 6
+  adb shell wm size 600x1024 >/dev/null 2>&1; sleep 8; for t in cristal cards halo; do step c263-pv-$t tema-premium:$t 6; step c263-v-$t inicio 5; done; adb shell wm size 1024x600 >/dev/null 2>&1; sleep 8
+  step c263-d-base diseno:base 5; for t in cristal cards faro; do step c263-pn-$t tema-premium:$t 6; step c263-n-$t inicio 5; done
+  step c263-t-fin tema-premium: 6; step c263-t-base diseno:base 5
+  kill $LC 2>/dev/null; grep -c '^FALLA' $CA | sed 's/^/fallas de 2.63: /'
 fi
 # el asistente va al final: su primer paso (idioma) no se cierra con «atrás» y taparía los pasos siguientes
 if part 2; then step asistente asistente 5; fi

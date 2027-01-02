@@ -24,9 +24,9 @@ adb shell pm grant $MAPS android.permission.POST_NOTIFICATIONS 2>/dev/null
 adb shell input keyevent 82; adb logcat -c
 ( while true; do adb emu geo fix -74.0836 4.6533 >/dev/null 2>&1; sleep 2; done ) &
 GEO=$!
-adb logcat -v time -s TNL-Ventana:I TNL-Cristal:I ActivityManager:E > "$OUT/registro-completo.txt" &
+adb logcat -v time -s TN LauncherVentana:I TN LauncherCristal:I ActivityManager:E > "$OUT/registro-completo.txt" &
 RC=$!
-estado() { adb logcat -d -s TNL-Ventana:I | tr -d '\r' | grep 'estado ' | tail -1 | sed 's/.*estado //'; }
+estado() { adb logcat -d -s TN LauncherVentana:I | tr -d '\r' | grep 'estado ' | tail -1 | sed 's/.*estado //'; }
 marco() { adb shell dumpsys window windows | tr -d '\r' | grep -A40 "Window{.*$MAPS/" | grep -oE "(mFrame|frame)=(Rect\()?\[?[0-9-]+, ?[0-9-]+[^ ]*( - [0-9-]+, [0-9-]+)?" | head -1; }
 # r3: ¿quedó sacada por la esquina de abajo a la derecha (pantalla de 1280 x 720)?
 esq() { marco | grep -qE "=(Rect\()?\[?1[12][0-9][0-9], ?[67][0-9][0-9]"; }
@@ -87,7 +87,7 @@ deja true
 lados g2-cerrada-con-la-x
 # abierta por fuera de TN Launcher (sin su número): avisa, y al cerrarla y volver a abrirla queda bien
 go ventana:olvida 3; go ventana:cambiar 5; go ventana:cambiar 8; foto g3-sin-numero 0; hook ventana:info 3; echo "sin número | $(estado)" | tee -a "$OUT/cuadra.txt"
-adb logcat -d -s TNL-Ventana:I | grep -q "aviso: hay que cerrarla" && echo "BIEN | avisa que hay que cerrarla" | tee -a "$OUT/cuadra.txt" || echo "FALLA | no avisó" | tee -a "$OUT/cuadra.txt"
+adb logcat -d -s TN LauncherVentana:I | grep -q "aviso: hay que cerrarla" && echo "BIEN | avisa que hay que cerrarla" | tee -a "$OUT/cuadra.txt" || echo "FALLA | no avisó" | tee -a "$OUT/cuadra.txt"
 cerrar; hook ventana:info 3
 deja true
 lados g4-recuperada
@@ -106,7 +106,7 @@ if [ "$API" -ge 31 ] && [ "$API" -lt 35 ] && [ -f encima.jar ]; then
   go ventana:arreglo=0 3; deja true; paso t-antes-app
   go ajustes:8 6; foto t-antes-ajustes 0; echo "ANTES (2.53) | TS10 ajustes sin tocar: arriba $(corto) | app: $(marco)" | tee -a "$OUT/resumen.txt"
   go inicio 5; go ventana:arreglo=1 3; go ventana:flota=0 3; deja true; paso t0-ts10-app
-  ts10() { r=$(corto); m=$(marco); v=FALLA; esq && v="BIEN (esquina)"; [ "$v" = FALLA ] && [ "$r" = nuestro ] && v=BIEN; echo "$v | TS10 $1 sin tocar: arriba $r | app: $m | $(adb logcat -d -s TNL-Ventana:I | tr -d '\r' | grep -E 'escondida|sigue' | tail -1 | sed 's/.*TNL-Ventana: //')" | tee -a "$OUT/cuadra.txt"; }
+  ts10() { r=$(corto); m=$(marco); v=FALLA; esq && v="BIEN (esquina)"; [ "$v" = FALLA ] && [ "$r" = nuestro ] && v=BIEN; echo "$v | TS10 $1 sin tocar: arriba $r | app: $m | $(adb logcat -d -s TN LauncherVentana:I | tr -d '\r' | grep -E 'escondida|sigue' | tail -1 | sed 's/.*TN LauncherVentana: //')" | tee -a "$OUT/cuadra.txt"; }
   for k in 1 2 3; do
     go ajustes:8 6; foto t$k-ts10-ajustes 0; ts10 "ajustes $k"
     go inicio 5; deja true
@@ -142,13 +142,13 @@ if [ "$API" -ge 34 ] && [ -f encima.jar ]; then
   hook ventana:info 3; B=$(estado | grep -oE "boton=[0-9]+,[0-9]+" | cut -d= -f2); A0=$(corto); ok=0
   for k in $(seq 1 12); do
     adb logcat -c; adb shell input tap ${B%,*} ${B#*,}; sleep 9; A1=$(corto)   # el emulador tarda ~5 s en volver a armar la pantalla
-    if [ "$A1" != "$A0" ]; then ok=$((ok+1)); else echo "cambio $k no pasó ($A0): $(adb logcat -d -s TNL-Ventana:I | tr -d '\r' | grep TNL-Ventana: | sed 's/.*TNL-Ventana: //' | tr '\n' ';')" | tee -a "$OUT/resumen.txt"; fi
+    if [ "$A1" != "$A0" ]; then ok=$((ok+1)); else echo "cambio $k no pasó ($A0): $(adb logcat -d -s TN LauncherVentana:I | tr -d '\r' | grep TN LauncherVentana: | sed 's/.*TN LauncherVentana: //' | tr '\n' ';')" | tee -a "$OUT/resumen.txt"; fi
     A0=$A1
   done
   echo "cambios seguidos bien: $ok de 12" | tee -a "$OUT/resumen.txt"
   deja true; lados f-encima
   # último recurso: sacarla por la esquina
-  go ventana:esquina 4; foto f-esquina 0; echo "esquina | app: $(marco) | $(adb logcat -d -s TNL-Ventana:I | tr -d '\r' | grep -E "escondida|sigue" | tail -2 | sed 's/.*TNL-Ventana: //' | tr '\n' ';')" | tee -a "$OUT/resumen.txt"
+  go ventana:esquina 4; foto f-esquina 0; echo "esquina | app: $(marco) | $(adb logcat -d -s TN LauncherVentana:I | tr -d '\r' | grep -E "escondida|sigue" | tail -2 | sed 's/.*TN LauncherVentana: //' | tr '\n' ';')" | tee -a "$OUT/resumen.txt"
   deja true; cuadra f-vuelve-de-la-esquina
   # con un diálogo abierto, la app no lo puede tapar
   go ventana:elegir 5; foto f-dialogo 0; echo "$( { [ "$(corto)" = nuestro ] || marco | grep -qE "=\[1[12][0-9][0-9],"; } && echo BIEN || echo FALLA) | diálogo a la vista" | tee -a "$OUT/cuadra.txt"; adb shell input keyevent 4; sleep 5; deja true
@@ -170,7 +170,7 @@ kill $GEO $RC
 # «no responde»: por qué, y qué estaba haciendo el hilo principal
 adb shell 'for f in /data/anr/anr_*; do echo "== $f"; grep -m1 -A1 "Subject" $f; grep -m1 -A32 "\"main\" prio" $f; done' 2>/dev/null | tr -d '\r' > "$OUT/no-responde.txt"
 grep -h "Subject" "$OUT/no-responde.txt" | head -8 | tee -a "$OUT/resumen.txt"
-adb logcat -d -s TNL-Ventana:I | tr -d '\r' > "$OUT/registro.txt"
+adb logcat -d -s TN LauncherVentana:I | tr -d '\r' > "$OUT/registro.txt"
 adb logcat -d -v brief | grep -E "AndroidRuntime|FATAL" | head -40 > "$OUT/cierres.txt"
 cat "$OUT/cierres.txt"
 exit 0

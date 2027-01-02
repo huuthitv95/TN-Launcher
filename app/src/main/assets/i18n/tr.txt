@@ -1674,8 +1674,6 @@ Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	Ne al�
 Desbloquear	Kilidi aç
 Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	Bağışla açılır. TN Launcher'un tüm özellikleri ücretsiz kalır.
 Desbloqueado en esta pantalla. ¡Gracias por tu donación!	Bu ekranda açıldı. Bağışınız için teşekkürler!
-Prueba: volver a aplicar sin código	Test: yeniden kodsuz uygula
-Prueba: desbloquear como en la versión normal	Test: normal sürümdeki gibi kilidi aç
 1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. Ko-fi'de 5 USD bağışlayın: kodu telefonunuzla tarayın veya {} adresine gidin.
 2. En el mensaje de la donación escribe el ID de esta pantalla:	2. Bağış mesajına bu ekranın kimliğini yazın:
 3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. Size genellikle aynı gün bir TNL-XXXX-XXXX kodu göndeririz. Bunu «Kodum var» bölümüne yazın.
@@ -1993,7 +1991,7 @@ Como la velocidad	Hızla aynı
 Reproducir al abrir	Açılınca çal
 Le pide a la app que empiece a sonar. Casi todas las apps de música lo aceptan; algunas radios de fábrica no	Uygulamadan çalmaya başlamasını ister. Neredeyse tüm müzik uygulamaları kabul eder; bazı fabrika radyoları etmez
 No elegiste ninguna imagen: el ícono queda como estaba. Toca Claro u Oscuro para elegir una	Hiç resim seçmediniz: simge olduğu gibi kalır. Seçmek için Açık veya Koyu'ya dokunun
-# 2.41: aviso contra páginas falsas (https://huuthitv95.github.io/TN-Launcher/)
+# 2.41: aviso contra páginas falsas (tnfastvn.com)
 Cuidado con las estafas	Dolandırıcılığa dikkat
 TN Launcher es gratis y no se vende. tnfastvn.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	TN Launcher ücretsizdir ve satılmaz. tnfastvn.com ve benzeri siteler bize ait değildir: oradan hiçbir şey ödemeyin ve indirmeyin. Tek resmi kaynaklar şunlardır:
 Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado TN Launcher.	Bir gün yeni bir site olursa, bunu burada ve TN Launcher'u her zaman tanıttığımız yerlerde duyuracağız.
@@ -2123,7 +2121,6 @@ Restaurar compras	Satın alımları geri yükle
 Pago pendiente	Ödeme beklemede
 {} es tuyo. Gracias por apoyar TN Launcher.	{} artık sizin. TN Launcher'u desteklediğiniz için teşekkürler.
 Buscando tus compras en Google Play…	Google Play'deki satın alımlarınız aranıyor…
-No encontramos temas comprados con esta cuenta de Google.	Bu Google hesabıyla satın alınmış tema bulunamadı.
 Listo: tienes 1 tema comprado.	Tamam: satın alınmış 1 temanız var.
 Listo: tienes {} temas comprados.	Tamam: satın alınmış {} temanız var.
 Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Bu tema henüz Google Play'de satışta değil. Daha sonra tekrar deneyin.
@@ -2138,7 +2135,7 @@ Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit�
 Ver la página	Sayfayı gör
 Descárgala e instálala en esta pantalla.	İndirip bu ekrana kurun.
 Guarda información de las apps de audio en la carpeta Download	Ses uygulamaları hakkındaki bilgileri Download klasörüne kaydeder
-Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Her değişiklikte Download/TN-Launcher klasöründeki kopya güncellenir
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	Her değişiklikte Download/TN Launcher klasöründeki kopya güncellenir
 Estado de la luz del motor y monitores	Motor arıza lambası ve monitör durumu
 Estado del sistema de combustible	Yakıt sistemi durumu
 Carga del motor (%)	Motor yükü (%)
@@ -2411,7 +2408,7 @@ Esperando datos del escáner	Tarayıcı verileri bekleniyor
 En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	Her temanın üst çubuğunda. Araç panelini açmak için dokunun
 Botón en la barra	Çubukta düğme
 Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	Wi-Fi'nin yanında: verileri göstermek veya gizlemek için dokunun; buraya gelmek için basılı tutun
-Datos (hasta 4)	Veriler (en fazla 4)
+Datos (hasta 8)	Veriler (en fazla 8)
 Lugar {}	Sıra {}
 Ya hay {}: quita uno para elegir este	Zaten {} tane var: bunu seçmek için birini kaldırın
 Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	Seçtiğiniz sırayla görünürler. Ekranınıza hepsi birden sığmazsa birkaç saniyede bir sırayla gösterilirler
@@ -2520,6 +2517,257 @@ Se cortó la conexión con el cable USB	USB kabloyla bağlantı kesildi
 El escáner no contesta: revisa que esté encendido y cerca	Tarayıcı yanıt vermiyor: açık ve yakında olduğunu kontrol edin
 No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	Tarayıcıya bağlanılamadı: cihazın onun Wi-Fi ağında olduğunu kontrol edin
 Se cortó la conexión con el escáner	Tarayıcıyla bağlantı kesildi
+# 2.56.1: música de fábrica NWD (diagnóstico)
+Música de fábrica NWD: {}	NWD fabrika müziği: {}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	süre bildirimleri: {} · gönderilen düğmeler: {} · dosya: {}
+avisos que no se pudieron leer: {}	okunamayan bildirimler: {}
+NWD: botón {} a la música de fábrica	NWD: fabrika müziğine {} düğmesi
+NWD: error {}	NWD: hata {}
+con carátula	kapaklı
+sin carátula	kapaksız
+no se pudo leer ({})	okunamadı ({})
+Recorrido	Mesafe
+En marcha	Sürüş süresi
+Promedio	Ortalama
+Altitud	Rakım
+Tu viaje	Yolculuğun
+Tu viaje (GPS)	Yolculuğun (GPS)
+Motor (escáner OBD)	Motor (OBD tarayıcı)
+Poner el viaje en cero	Yolculuğu sıfırla
+Datos del inicio	Ana ekran verileri
+Ajustes de TN Launcher	TN Launcher ayarları
+Ajustes de la pantalla (Android)	Ekranın ayarları (Android)
+Ajustar	Düzenle
+Según la hora	Saate göre
+Día	Gündüz
+Tarde	Akşam
+Noche	Gece
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	Saate göre: gündüz, akşam (şafakta da) ve gece. Ayrıca Görünüm → Mod ayarını Oto yaparsan gündüz açık renge geçer
+Esconder las tarjetas	Kartları gizleme
+Hacia dónde se van	Hangi yöne gitsinler
+Hacia abajo	Aşağı
+Hacia arriba	Yukarı
+¿Qué abrimos aquí?	Burada ne açalım?
+Mostrar u ocultar	Göster veya gizle
+Mostrar u ocultar las dos	İkisini de göster veya gizle
+Cambiar de lado	Taraf değiştir
+Una sobre otra	Üst üste
+En esta pantalla no caben dos apps una sobre otra	Bu ekrana üst üste iki uygulama sığmıyor
+Con {} eliges desde la barra qué va en cada tarjeta	{} ile her karta ne geleceğini çubuktan seçersin
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	Kartta başka bir uygulama açmak için Android 9 veya daha yenisi gerekir. Buraya TN Launcher haritasını veya videolarını koyabilirsin
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	Taşıyıp gizleyebilmek için uygulamayı Son Uygulamalar’dan kapat ve TN Launcher’tan yeniden aç
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	Aynı anda iki uygulama, her biri kendi kartında: hangisinin hangi tarafa geleceğini çubuktan seçer, gösterir, gizler, yerlerini değiştirir veya üst üste koyarsın. Bir karta TN Launcher haritasını veya belleğindeki videoları da koyabilirsin. Kartlar olmadan sade bir gösterge paneli kalır: senin renginle aydınlanan halka hız göstergesi, noktalı saat, yolculuğunun veya motorun verileri, bakımların ve müzik; hepsi gündüz, akşam ve gece değişen bir renk geçişi üzerinde. Kartlardaki uygulamalar için serbest pencereli Android 9 veya daha yenisi gerekir; diğer ekranlarda kartlar TN Launcher haritasını ve videolarını gösterir.
+Video	Video
+Botón de navegación en la barra	Çubukta navigasyon düğmesi
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	Çubuğun ilk düğmesi. Kapatırsanız haritadaki «Git…» ile gezinilir
+Bluetooth de la pantalla ({}): {}	Ünitenin Bluetooth’u ({}): {}
+avisos: {} · botones enviados: {}	bildirimler: {} · gönderilen düğmeler: {}
+último aviso: hace {} s	son bildirim: {} sn önce
+canción: {} — {}	şarkı: {} — {}
+celular: {} · {}	telefon: {} · {}
+escuchando	dinliyor
+otra versión de la app de fábrica	fabrika uygulamasının başka bir sürümü
+la app de fábrica no respondió	fabrika uygulaması yanıt vermedi
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	FYT ses kaynağı: {} · uyarıdan sonra geri verildi: {} · {}
+Microntek: botón {}	Microntek: {} düğmesi
+nFore: botón {}	nFore: {} düğmesi
+Goodocom: botón {}	Goodocom: {} düğmesi
+FYT: botón {}	FYT: {} düğmesi
+# 2.59: arreglos de casos reales
+Ocultar	Gizle
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	Yeniden görmek için: Ayarlar → Kişiselleştirme → Halo ayarları
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	Otomatik: OBD tarayıcı bağlıyken motor verileri; değilse yolculuğunun verileri
+La app no se abrió en una ventana	Uygulama bir pencerede açılmadı
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	Tam ekran açıldı. Bunun üç nedeni olabilir:\n\n• Uygulama önceden açıktı. Son Uygulamalar’dan kapatıp yeniden dene.\n• Serbest pencereler kapalı. Geliştirici seçeneklerinden açılır, ardından ekranı yeniden başlatmak gerekir.\n• Ekranın, açsan bile buna izin vermiyor. Bu üreticiye bağlıdır ve TN Launcher bunu değiştiremez.\n\nAna ekranda TN Launcher haritasını kullanmaya devam edebilir, diğer uygulamayı tam ekran açabilirsin.
+Ver cómo encenderlas	Nasıl açılacağını gör
+Dejar el mapa de TN Launcher	TN Launcher haritası kalsın
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	Bağlantı var, ancak ekran bunun güvenli olduğunu doğrulayamadı. Bunun nedeni neredeyse her zaman yanlış tarihtir. Ekranın gösterdiği: {}\n\nEkranın ayarlarından tarihi, saati ve yılı kontrol edip yeniden dene. Lisans dosyasını isteyip USB ile de kopyalayabilirsin.
+No encontramos compras	Satın alım bulunamadı
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	Google Play'in şu anda kullandığı hesapla satın alınmış tema yok. Daha önce satın aldıysan hesabı kontrol et, özellikle birden fazla hesabın varsa:\n\n1. Play Store'u aç ve sağ üstteki fotoğrafına dokun.\n2. Satın alırken kullandığın hesabı seç. Google makbuzunun geldiği e-posta adresidir.\n3. TN Launcher'a dön ve «Satın alımları geri yükle» seçeneğine yeniden dokun.\n\nHâlâ görünmüyorsa ekranı yeniden başlatıp tekrar dene.
+Abrir Play Store	Play Store'u aç
+Volumen de Android: {} · fijo: {} · último toque: {}	Android ses düzeyi: {} · sabit: {} · son dokunuş: {}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	Serbest pencereler açık olduğu hâlde tam ekran açıldı. Şu sırayla deneyin:\n\n1. Ekranı kapatıp açın. Serbest pencereleri açtıktan sonra bir kez gerekir.\n2. Uygulamayı Son uygulamalar’dan kapatıp TN Launcher’tan yeniden açın.\n3. Başka bir uygulama deneyin: bazıları pencere kabul etmez.\n\nHiçbiri pencerede açılmıyorsa ekranınız buna izin vermiyordur. Bu üreticiye bağlıdır ve TN Launcher değiştiremez.
+¿Se ven las barras de Android?	Android çubukları görünüyor mu?
+Al tener otra app en una ventana	Başka bir uygulama pencerede açıkken
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	Başka bir uygulama pencerede olduğu sürece Android kendi çubuklarını gösterir ve TN Launcher bunları her zaman gizleyemez. Pencereyi kaldırınca üstteki (saat ve bildirimler) kendiliğinden gizlenir.\n\nGeri, Ana ekran ve Son uygulamalar çubuğu Ayarlar → Sistem → «Sistem çubuğunu gizle» ile gizlenir. Bazı ekranlarda sabit kalır.
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	Dikkat: kartlarda başka uygulamaları görmek için serbest pencereli Android 9 veya daha yenisi gerekir ve bazı ekranlar buna izin vermez. TN Launcher haritası ve videoları tüm ekranlarda görünür.
+Llenar el círculo con el ícono	Daireyi simgeyle doldur
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	Simgenin arka planı dairenin kenarına kadar uzanır. Arka planı olmayan simgeler aynı kalır
+Fuente del reproductor	Oynatıcı kaynağı
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	Otomatik: ne çalıyorsa o. Bir uygulama seçerseniz telefon Bluetooth ile başka bir şarkı gönderse bile kart o uygulamanın şarkısında kalır. O uygulamada şarkı yokken otomatik devam eder
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	Dikkat: TN Launcher’u kaldırırsanız Android bu yedeği siler. Kaldırmadan önce «Yedek kaydet» → «Başka klasör seç…» seçeneğini kullanın
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	Dikkat: TN Launcher’u kaldırırsanız Android bu klasörü siler. Kaldıracaksanız «Başka klasör seç…» ile bir yedek daha kaydedin veya bu dosyayı başka bir yere kopyalayın.
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	TN Launcher’u yeniden yüklemeden önce kaydettiyseniz Android onu burada göstermez: bellekteki TN Launcher klasöründe veya USB’nizde arayın
+Faltan temas por activar	Etkinleştirilecek temalar var
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	Ayarlarınız geri geldi. Etkinleştirilmesi gereken: {}.\n\n{1} kimliğiyle etkinleştirilmişlerdi ve bu ekranın kimliği artık {2}. Kimlik, ekran fabrika ayarlarına döndürülünce veya yedek başka bir ekrana taşınınca değişir.\n\nhttps://huuthitv95.github.io/TN-Launcher (İletişim) üzerinden iki kimlikle bize yazın, ücretsiz olarak yeniden etkinleştirelim.
+ID de esta pantalla	Bu ekranın kimliği
+Te lo pedimos si escribes por un tema que ya tenías	Daha önce sahip olduğunuz bir tema için yazarsanız bunu isteriz
+# 2.61: datos propios del OBD (#152)
+Datos propios	Özel veriler
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	Gelişmiş: markanıza ait verileri ekleyin (şanzıman, depo…) veya bir Torque Pro listesi içe aktarın
+En pausa	Duraklatıldı
+Volver a intentar	Yeniden dene
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	Tarayıcı verilerinizi okurken iki kez bağlantıyı kesti, bu yüzden TN Launcher onları duraklattı. Diğer her şey çalışmaya devam ediyor
+Tus datos	Verileriniz
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	Araç panelinde, «Canlı veriler» içinde ve seçerseniz üst çubukta da görünür. Birinden uyarı almak için ona dokunup «Uyarılar»ı seçin
+Agregar un dato	Veri ekle
+Con su cabecera, su PID y su fórmula	Başlığı, PID'si ve formülüyle
+Importar una lista de Torque Pro	Torque Pro listesi içe aktar
+Un archivo .csv de la memoria o de una USB	Bellekten veya USB'den bir .csv dosyası
+Agregar ejemplos	Örnek ekle
+Cuatro datos que contesta el auto simulado, para conocer la función	Özelliği tanımak için sanal aracın yanıtladığı dört veri
+Eliminar todos	Tümünü sil
+Qué son y de dónde salen	Nedir ve nereden gelir
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher yalnızca okur: araçta hiçbir şeyi değiştirmez
+Buscando listas…	Listeler aranıyor…
+No se encontró ninguna lista	Liste bulunamadı
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	Torque Pro .csv dosyasını ekranın belleğine veya bir USB'ye kopyalayıp yeniden deneyin.
+Elige la lista	Listeyi seçin
+Sin aviso	Uyarı yok
+Quitar los avisos	Uyarıları kaldır
+Revisa el dato	Veriyi kontrol edin
+Cabecera (computador)	Başlık (kontrol ünitesi)
+General	Genel
+Fórmula	Formül
+Mínimo	En düşük
+Máximo	En yüksek
+Leerlo	Oku
+Eliminar	Sil
+Ya hay {} encendidos: apaga uno primero	Zaten {} veri açık: önce birini kapatın
+PID (en hexadecimal)	PID (onaltılık)
+Aceite de la caja	Şanzıman yağı
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = motor · 7E1 = şanzıman · boş = genel
+21D9 o 221E1C	21D9 veya 221E1C
+El máximo tiene que ser mayor que el mínimo	En yüksek değer en düşükten büyük olmalı
+Ya hay {} datos guardados: elimina alguno	Zaten {} kayıtlı veri var: bazılarını silin
+Quedó guardado, pero apagado: ya hay {} encendidos	Kaydedildi ama kapalı: zaten {} veri açık
+¿Eliminar este dato?	Bu veri silinsin mi?
+¿Eliminar todos tus datos?	Tüm verileriniz silinsin mi?
+Se borran de esta pantalla. En el auto no cambia nada.	Bu ekrandan silinir. Araçta hiçbir şey değişmez.
+Preguntándole al auto…	Araca soruluyor…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	Belirlediğiniz en düşük ve en yüksek değerin dışında: formülü kontrol edin
+El auto contestó. Falta la fórmula	Araç yanıt verdi. Formül eksik
+Respuesta	Yanıt
+El auto contestó	Araç yanıt verdi
+No salió el dato	Veri alınamadı
+El escáner no contestó a tiempo. Vuelve a intentarlo	Tarayıcı zamanında yanıt vermedi. Yeniden deneyin
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	Bu dosya bir Torque Pro listesi değil. Name, ModeAndPID ve Equation sütunları olan bir .csv olmalı.
+Datos agregados: {}	Eklenen veriler: {}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	Kapalı bırakıldılar: görmek istediklerinizi açın, aynı anda en fazla {}.
+No se agregaron porque pueden cambiar algo en el auto: {}	Araçta bir şeyi değiştirebilecekleri için eklenmedi: {}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	TN Launcher kodunu veya formülünü anlamadığı için eklenmedi: {}
+Ya los tenías: {}	Zaten vardı: {}
+Lista de Torque Pro	Torque Pro listesi
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	Standart verilerin yanı sıra birçok araç, marka ve modele göre değişen başka veriler de verir: otomatik şanzıman sıcaklığı, depodaki litre, turbo basıncı…\n\nBirini okumak için başlığı (kontrol ünitesi), PID'si ve formülü gerekir. Diğer araç sahipleri bunları modelinizin forumlarında, çoğunlukla Torque Pro listesi (.csv) olarak yayımlar: buraya içe aktarabilirsiniz.\n\n1. Veriyi ekleyin veya listeyi içe aktarın.\n2. Motor çalışırken ona dokunup «Dene»yi seçin.\n3. Başka bir tarayıcıyla veya beklenen değerle karşılaştırın: başka bir modelin formülü yanlış sayı verebilir.\n\nTN Launcher yalnızca okur. Araçta bir şeyi değiştirebilecek kodlar gönderilmez.
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	Bu tarayıcı o başlığın kullanılmasına izin vermiyor (çok basit bazı ELM327'lerde olur)
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	Bu araç CAN kullanmıyor: burada yalnızca başlıksız özel veriler okunabilir
+Este auto usa cabeceras de 29 bits, como 18DA10F1	Bu araç 18DA10F1 gibi 29 bit başlıklar kullanıyor
+Este auto usa cabeceras de 3 cifras, como 7E0	Bu araç 7E0 gibi 3 haneli başlıklar kullanıyor
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	Bu tarayıcı o başlığı kullandıktan sonra normal okumaya düzgün dönmüyor, bu yüzden TN Launcher onu kullanmıyor
+El escáner no volvió a la lectura normal	Tarayıcı normal okumaya dönmedi
+Se cortó la conexión con el escáner al pedir este dato	Bu veri istenirken tarayıcı bağlantısı kesildi
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	PID onaltılık yazılır: 4 hane (21D9) veya 6 hane (221E1C)
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	Bu kod araçta bir şeyi değiştirebilir. TN Launcher yalnızca okuduğu için onu göndermez
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	Başlık bir teşhis başlığı olmalı: 3 hane (7E1) veya 29 bit araçlarda 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	Araçta bu veri yok (reddetti)
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	Araç yanıt vermedi. Başlığı ve PID'yi, motorun çalıştığını kontrol edin
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	Formülü anlamıyorum. Örnek: A*256+B veya (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher bu Torque işlevini henüz anlamıyor: {}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	Formül {} kullanıyor, ancak aracın yanıtında o kadar bayt yok
+La fórmula no da un número con esta respuesta	Formül bu yanıtla bir sayı vermiyor
+# 2.61: prueba gratis de temas y aviso en celulares
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	{} temasını {1} dakika ücretsiz kullanın. Hiçbir ücret alınmaz ve kart eklemeniz gerekmez.
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	Her tema yalnızca bir kez denenebilir ve dakikalar yalnızca ekran açıkken sayılır. Süre bitince şimdiki temanız geri gelir; araç hareket hâlindeyse durduğunda değişir.
+Si empiezas, se termina la prueba de {}.	Başlatırsanız {} denemesi sona erer.
+Empezar la prueba	Denemeyi başlat
+¿Quieres probarlo antes?	Önce denemek ister misiniz?
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	{} temasını bu cihazda zaten denediniz. Ücretsiz deneme her tema için bir kezdir.
+¿Vas a usar TN Launcher en tu carro?	TN Launcher'u aracınızda mı kullanacaksınız?
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher, aracın Android ekranı için yapıldı. Artık kullanmadığınız bir tablet veya telefon da olur; yatay olarak ön panele sabitleyin.\n\nAracınızda Android ekran varsa en iyi sonuç için oraya yükleyin.
+Usarla en este equipo	Bu cihazda kullan
+Cómo instalarla en mi pantalla	Ekranıma nasıl yüklerim
+Instalar TN Launcher en la pantalla del carro	TN Launcher'u araç ekranına yükleme
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. Araç ekranında Google Play'i açın ve “TN Launcher” aratın.\n2. Yükleyin ve ana ekran olarak seçin.\n3. Tema satın aldıysanız orada aynı Google hesabıyla oturum açın ve “Satın alımları geri yükle” seçeneğine dokunun.\n\nKılavuzun tamamı https://huuthitv95.github.io/TN-Launcher'da.
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. Araç ekranında https://huuthitv95.github.io/TN-Launcher'u açıp TN Launcher'u indirin. Buradan indirip dosyayı USB bellekle de aktarabilirsiniz.\n2. Yüklemek için dosyayı açın. Android 4.1 ve üzerinde çalışır.\n3. Ana ekran olarak TN Launcher'u seçin.
+Recorridos y puntos	Rotalar ve noktalar
+Agregar un archivo	Dosya ekle
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	Bellekten veya USB'den GPX, KML, KMZ ya da GeoJSON: ana ekrandaki haritada görünür
+Puntos: {}	Nokta: {}
+El archivo no tiene recorridos ni puntos	Dosyada rota veya nokta yok
+El archivo es muy grande para esta pantalla	Dosya bu ekran için çok büyük
+Buscando recorridos…	Rotalar aranıyor…
+No se encontró ningún recorrido	Rota bulunamadı
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	.gpx, .kml, .kmz veya .geojson dosyasını ekranın belleğine ya da bir USB'ye kopyalayıp yeniden dene.
+Elige el recorrido	Rotayı seç
+Ya hay {} archivos: quita uno primero	Zaten {} dosya var: önce birini kaldır
+Ver en el mapa	Haritada gör
+Mostrar en el mapa	Haritada göster
+Ir al inicio del recorrido	Rotanın başına git
+Ir a un punto…	Bir noktaya git…
+Punto {}	Nokta {}
+Recorrido agregado: {}	Rota eklendi: {}
+Leyendo el archivo…	Dosya okunuyor…
+¿Quitar este recorrido?	Bu rota kaldırılsın mı?
+Espera a que el mapa encuentre tu ubicación	Haritanın konumunu bulmasını bekle
+Mostrar el saludo	Selamlamayı göster
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	“Günaydın” ve adın, ana ekranın üstünde
+{} no muestra el saludo	{} selamlamayı göstermez
+# 2.63
+Gigante	Dev
+Ubicación por internet · aproximada	İnternet konumu · yaklaşık
+Sin GPS	GPS yok
+¿Dónde quieres ver la ruta?	Rotayı nerede görmek istiyorsunuz?
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	TN Launcher haritasında rota burada görünür. Başka uygulama Google Maps, Waze veya benzerini açar.\n\nDaha sonra Ayarlar → Harita ve hava durumu bölümünden değiştirebilirsiniz.
+En otra app	Başka uygulamada
+¿Qué no funciona?	Ne çalışmıyor?
+La música no aparece o los botones no responden	Müzik görünmüyor veya düğmeler yanıt vermiyor
+El mapa o la velocidad no funcionan	Harita veya hız çalışmıyor
+Otra cosa	Başka bir şey
+TN Launcher puede leer la canción de tus apps	TN Launcher uygulamalarınızdaki şarkıyı okuyabiliyor
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	TN Launcher'un şarkıyı okuma izni yok. Açmak için dokunun
+Hay música sonando	Müzik çalıyor
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	Müzik algılanmadı. Bir şarkı açın, bir kez değiştirin ve buraya dönün
+La fuente del reproductor está en automática	Oynatıcı kaynağı otomatik
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	Oynatıcı tek bir uygulamaya sabit. Otomatik yapmak için dokunun
+TN Launcher tiene permiso de ubicación	TN Launcher'un konum izni var
+Falta el permiso de ubicación. Toca para darlo	Konum izni eksik. Vermek için dokunun
+La ubicación de la pantalla está encendida	Ekranın konumu açık
+La ubicación de la pantalla está apagada. Toca para encenderla	Ekranın konumu kapalı. Açmak için dokunun
+La ubicación por internet está encendida	İnternet konumu açık
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	İnternet konumu kapalı. Dokunun ve varsa “Yüksek doğruluk” seçin
+El GPS de la pantalla funciona	Ekranın GPS'i çalışıyor
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	GPS henüz sinyal almıyor. Aracı 5 dakika açık havaya çıkarın; değişmezse GPS antenini kontrol edin
+El mapa en vivo está encendido	Canlı harita açık
+El mapa en vivo está apagado. Toca para abrir sus ajustes	Canlı harita kapalı. Ayarlarını açmak için dokunun
+Revisa esto primero	Önce bunları kontrol edin
+Sigue sin funcionar	Hâlâ çalışmıyor
+Ya funciona	Artık çalışıyor
+Enviar el reporte desde tu celular	Raporu telefonunuzdan gönderin
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	Dosyayı “Fabrika Bluetooth uygulamasını dışa aktar” ile kaydedin, Oynatıcı tanılamasının fotoğraflarını çekin ve bu sayfaya yükleyin:
+Toma fotos del diagnóstico y súbelas en esta página:	Tanılamanın fotoğraflarını çekin ve bu sayfaya yükleyin:
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	TN Launcher ekibine şunlar gönderilir: tanılama, ekranınızın modeli ve buraya yazdıklarınız. Konumunuz, kişileriniz ve telefonunuzdaki hiçbir şey gönderilmez.
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	Ayrıca okumayı öğrenmek için fabrika Bluetooth, müzik ve radyo uygulamaları
+¿Qué pasa? Marca y modelo del carro o la pantalla	Ne oluyor? Araç veya ekran markası ve modeli
+Tu correo o usuario, para responderte (opcional)	Yanıt için e-postanız veya kullanıcı adınız (isteğe bağlı)
+Enviar reporte	Rapor gönder
+Enviar	Gönder
+Enviando… no apagues la pantalla	Gönderiliyor… ekranı kapatmayın
+Enviando…	Gönderiliyor…
+Ya enviaste varios reportes hoy. Inténtalo mañana	Bugün zaten birkaç rapor gönderdiniz. Yarın tekrar deneyin
+No se pudo enviar. Revisa el internet de la pantalla	Gönderilemedi. Ekranın internetini kontrol edin
+¡Gracias! Reporte enviado	Teşekkürler! Rapor gönderildi
+Tu número de reporte es	Rapor numaranız
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	Yanıtı https://huuthitv95.github.io/TN-Launcher/reporte adresinde bu numarayla görün.
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	Dosya yüklenemedi ama tanılama ulaştı.
+¿No aparece la música?	Müzik görünmüyor mu?
+Revisa qué falta y, si sigue igual, envía el reporte	Eksik olanı kontrol edin, düzelmezse raporu gönderin
+¿El mapa o la velocidad no funcionan?	Harita veya hız çalışmıyor mu?
+Ayuda y reportes	Yardım ve raporlar
+Prueba: volver a aplicar sin código	Test: yeniden kodsuz uygula
+Prueba: desbloquear como en la versión normal	Test: normal sürümdeki gibi kilidi aç
+No encontramos temas comprados con esta cuenta de Google.	Bu Google hesabıyla satın alınmış tema bulunamadı.
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	Her değişiklikte Download/TN-Launcher klasöründeki kopya güncellenir
+Datos (hasta 4)	Veriler (en fazla 4)
 Policía	Polis
 Cámara de velocidad	Hız kamerası
 Cámara de semáforo	Kırmızı ışık kamerası
@@ -2592,7 +2840,6 @@ Estrechamiento del arcén	Banket daralır
 Puente estrecho	Dar köprü
 Paso de peatones elevado	Yükseltilmiş yaya geçidi
 Paso de peatones en vía rápida	Hızlı yolda yaya geçidi
-
 Waze Mod	Waze Mod
 Datos de Waze Mod	Waze Mod data
 Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Shows the maneuver, speed limit and Waze Mod v14+ alerts on the screen
@@ -2638,7 +2885,6 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
-# Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	Sokak adı: {}
 Calles que cruzan: {}	Kesişen sokaklar: {}
 Calles que cruzan: internet	Kesişen sokaklar: internet

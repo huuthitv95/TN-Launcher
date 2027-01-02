@@ -112,7 +112,7 @@ final class CrossNames {
                 lastInfo = src + " · " + ways.size() + " tramos · " + out.length + " cruces · " + (SystemClock.uptimeMillis() - t0) + " ms";
             } catch (Throwable e) {
                 lastInfo = "error " + e;
-                android.util.Log.w("TNL-Mapa", "calles que cruzan: " + e);
+                android.util.Log.w("TN LauncherMapa", "calles que cruzan: " + e);
             }
             final Label[] fo = out;
             UI.post(new Runnable() { public void run() {
@@ -131,7 +131,7 @@ final class CrossNames {
                 labels = keep(fo, labels, la, lo, br, t);
                 changed();
             }});
-        }}, "TNCruces").start();
+        }}, "TN LauncherCruces").start();
     }
 
     private static void changed() { if (onChange != null) onChange.run(); }

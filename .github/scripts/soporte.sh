@@ -12,7 +12,7 @@ sleep 15; adb shell input keyevent 82 || true
 if [ "$API" -ge 18 ]; then adb shell wm size 1024x600; adb shell wm density 160
 else adb shell am display-size 1024x600; adb shell am display-density 160; fi
 # con la pantalla apagada el emulador viejo duerme el procesador y adb se queda colgado: se le pide que siga despierto
-[ "$API" -lt 28 ] && { adb root >/dev/null 2>&1; sleep 4; adb wait-for-device; adb shell 'echo strada > /sys/power/wake_lock' 2>&1 | head -1; }
+[ "$API" -lt 28 ] && { adb root >/dev/null 2>&1; sleep 4; adb wait-for-device; adb shell 'echo tnlauncher > /sys/power/wake_lock' 2>&1 | head -1; }
 adb shell svc power stayon true     # si la pantalla se apaga sola, las teclas de apagar y prender quedan al revés
 sleep 5
 G=""; [ "$API" -ge 23 ] && G="-g"
@@ -46,7 +46,7 @@ medir() {   # nombre, apk
   adb shell am start -n $ACT >/dev/null; sleep 9; go cajon 5; shot c-$1-primera; back
   sleep 12
   for k in 1 2 3; do go cajon 4; [ $k = 1 ] && for j in 1 2 3 4; do adb shell input swipe 500 500 500 120 120; sleep 0.4; done; back; go inicio 1; done
-  logn | grep TNL-Mide | sed "s/.*TNL-Mide[^:]*: /$1 · /" | tee -a $R
+  logn | grep TN LauncherMide | sed "s/.*TN LauncherMide[^:]*: /$1 · /" | tee -a $R
   say "$1 · cuadros perdidos: $(logn | grep -o 'Skipped [0-9]* frames' | awk '{s+=$2} END {print s+0}')"
 }
 medir antes "$OLD"
@@ -68,29 +68,29 @@ else
 inst "$APK"; adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 35; go idioma:es 5
 # ════ 2. ventana que se pide tarde ════
 go inicio 3; a=$(pid); adb logcat -c; go obd-ventana-tarde 7; b=$(pid)
-if [ -n "$a" ] && [ "$a" = "$b" ] && [ "$(cuenta TNLauncher 'ventana tarde: bien')" -ge 1 ]; then say "BIEN ventana tarde ($a)"; else say "FALLA ventana tarde ($a→$b)"; fi
+if [ -n "$a" ] && [ "$a" = "$b" ] && [ "$(cuenta TN Launcher 'ventana tarde: bien')" -ge 1 ]; then say "BIEN ventana tarde ($a)"; else say "FALLA ventana tarde ($a→$b)"; fi
 adb shell am start -n $ACT >/dev/null; sleep 8
 
 # ════ 3. OBD que se reconecta solo ════
 echo multi > /tmp/elm-mode; rm -f /tmp/elm-log.jsonl
 sim() { python3 -u $HERE/elm327sim.py > "$OUT/elm.txt" 2>&1 & SIM=$!; sleep 2; }
 sim; adb logcat -c
-go obd-addr:tcp:10.0.2.2:35000 3; t=$(espera TNL-OBD conectado: 40 0); say "OBD conectado al principio: $t s"
-c=$(cuenta TNL-OBD conectado:); go obd-matar 3; apagar; prender
-t=$(espera TNL-OBD conectado: 30 $c); [ "$t" != no ] && say "BIEN la radio cerró el servicio y la pantalla despertó: $t s" || say "FALLA tras cerrar el servicio"
-go inicio 3; c=$(cuenta TNL-OBD conectado:); go obd-colgar 5
-t=$(espera TNL-OBD conectado: 130 $c); [ "$t" != no ] && say "BIEN conexión colgada: volvió en $t s" || say "FALLA conexión colgada"
-say "  reinicios por colgada: $(cuenta TNL-OBD 'se reinicia')"
-logn | grep TNL-OBD > "$OUT/obd-log.txt"; sleep 45; say "  líneas de error tras volver: $(cuenta TNL-OBD 'error:')"
-kill $SIM; sleep 60; c=$(cuenta TNL-OBD conectado:); say "  sin escáner 60 s: $(cuenta TNL-OBD 'error:') errores"
-sim; apagar; prender; t=$(espera TNL-OBD conectado: 30 $c); [ "$t" != no ] && say "BIEN vuelve el escáner y se enciende la pantalla: $t s" || say "FALLA vuelve el escáner"
+go obd-addr:tcp:10.0.2.2:35000 3; t=$(espera TN LauncherOBD conectado: 40 0); say "OBD conectado al principio: $t s"
+c=$(cuenta TN LauncherOBD conectado:); go obd-matar 3; apagar; prender
+t=$(espera TN LauncherOBD conectado: 30 $c); [ "$t" != no ] && say "BIEN la radio cerró el servicio y la pantalla despertó: $t s" || say "FALLA tras cerrar el servicio"
+go inicio 3; c=$(cuenta TN LauncherOBD conectado:); go obd-colgar 5
+t=$(espera TN LauncherOBD conectado: 130 $c); [ "$t" != no ] && say "BIEN conexión colgada: volvió en $t s" || say "FALLA conexión colgada"
+say "  reinicios por colgada: $(cuenta TN LauncherOBD 'se reinicia')"
+logn | grep TN LauncherOBD > "$OUT/obd-log.txt"; sleep 45; say "  líneas de error tras volver: $(cuenta TN LauncherOBD 'error:')"
+kill $SIM; sleep 60; c=$(cuenta TN LauncherOBD conectado:); say "  sin escáner 60 s: $(cuenta TN LauncherOBD 'error:') errores"
+sim; apagar; prender; t=$(espera TN LauncherOBD conectado: 30 $c); [ "$t" != no ] && say "BIEN vuelve el escáner y se enciende la pantalla: $t s" || say "FALLA vuelve el escáner"
 go inicio 3; n1=$(wc -l < /tmp/elm-log.jsonl); sleep 5; n2=$(wc -l < /tmp/elm-log.jsonl); say "  consultas en 5 s: $((n2-n1))"
 [ $((n2-n1)) -gt 5 ] && say "BIEN sigue leyendo" || say "FALLA no está leyendo"
 go pref:obd_autostart=false 4; go obd-matar 4; adb logcat -c; m1=$(wc -l < /tmp/elm-log.jsonl); apagar; prender; sleep 70
-m2=$(wc -l < /tmp/elm-log.jsonl); say "  consultas al escáner con el arranque apagado: $((m2-m1))"; logn | grep TNL-OBD | tee -a $R
-[ "$(cuenta TNL-OBD conectado:)" = 0 ] && [ $m1 = $m2 ] && say "BIEN con el arranque apagado no se enciende" || say "FALLA se encendió con el arranque apagado"
+m2=$(wc -l < /tmp/elm-log.jsonl); say "  consultas al escáner con el arranque apagado: $((m2-m1))"; logn | grep TN LauncherOBD | tee -a $R
+[ "$(cuenta TN LauncherOBD conectado:)" = 0 ] && [ $m1 = $m2 ] && say "BIEN con el arranque apagado no se enciende" || say "FALLA se encendió con el arranque apagado"
 go pref:obd_autostart=true 3; go obd-off 3; adb logcat -c; apagar; prender; sleep 10
-[ "$(cuenta TNL-OBD conectado:)" = 0 ] && say "BIEN apagado a mano no se enciende" || say "FALLA se encendió apagado a mano"
+[ "$(cuenta TN LauncherOBD conectado:)" = 0 ] && say "BIEN apagado a mano no se enciende" || say "FALLA se encendió apagado a mano"
 kill $SIM 2>/dev/null
 
 # ════ 4. Bluetooth NWD, avisos de Z-Link y exportador ════

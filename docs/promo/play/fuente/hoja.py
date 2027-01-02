@@ -10,8 +10,8 @@ nav="".join(f'<a href="#{i}">{n.split(",")[0]}</a>' for i,n,_,_ in X); o=[]; NOT
 "reddit-es":"Lo mismo: si la comunidad no permite regalos, quita la imagen 4, el paréntesis del título y la parte «Regalo». Si no deja poner fotos en los comentarios, acepta un enlace a la foto.",
 "x":"Publica la 1 y responde cada una con la siguiente. Cuenta solo las respuestas a la publicación 4 que traigan foto y país.",
 "tiktok":"Sube tiktok-es-1 a 4 como carrusel de fotos y ponle una canción de la biblioteca de TikTok. Si a alguien no le deja comentar con foto, que te la mande por mensaje o al correo.",
-"testers":"Envíalo desde tnlauncher@gmail.com al Grupo de Google «TN Launcher Testers».",
-"codigos":"Guarda una captura de las 20 fotos que escojas en cada red. Envía los códigos de a pocos, no 20 mensajes iguales seguidos, porque las redes lo pueden tomar como spam. En TikTok, si no se pueden escribir, pídeles que escriban a tnlauncher@gmail.com."}
+"testers":"Envíalo desde tnlauncherlauncher@gmail.com al Grupo de Google «TN Launcher Testers».",
+"codigos":"Guarda una captura de las 20 fotos que escojas en cada red. Envía los códigos de a pocos, no 20 mensajes iguales seguidos, porque las redes lo pueden tomar como spam. En TikTok, si no se pueden escribir, pídeles que escriban a tnlauncherlauncher@gmail.com."}
 for i,n,k,ts in X:
     im="" if not k else '<div class="im">'+"".join(f'<figure><img src="{th(k,j)}" alt="{k}-{j}"><figcaption>{j}</figcaption></figure>' for j in range(1,5))+"</div>"
     b="".join(f'<article><header><h3>{html.escape(a)}</h3><button type="button">Copiar</button></header>{pres(t)}</article>' for a,t in ts)

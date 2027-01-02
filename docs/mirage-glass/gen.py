@@ -121,7 +121,7 @@ PHONE_H = """<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" ari
 </svg>"""
 
 
-def strada_map(acc="{{acento}}"):
+def tnlauncher_map(acc="{{acento}}"):
     # el mapa en vivo de TN Launcher (oscuro, flecha del carro con el color de acento)
     return f"""<svg viewBox="0 0 260 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
 <rect width="260" height="520" fill="#15181E"/>
@@ -156,7 +156,7 @@ def window(cls, width, video_h=None, content="v", radius=30, pad=10, status="Con
     elif content == "h":
         inner = PHONE_H + nav_banner(250)
     else:
-        inner = strada_map() + """<div class="gd sh" style="position:absolute;left:50%;transform:translateX(-50%);bottom:56px;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;white-space:nowrap">Calle 45</div>"""
+        inner = tnlauncher_map() + """<div class="gd sh" style="position:absolute;left:50%;transform:translateX(-50%);bottom:56px;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;white-space:nowrap">Calle 45</div>"""
     vh = f"height:{video_h}px;" if video_h else "flex:1;"
     return f"""<div class="{cls}" style="width:{width}px;border-radius:{radius}px;padding:{pad}px;display:flex;flex-direction:column;gap:8px;{extra_style}">
 <div style="{vh}border-radius:{radius - pad + 2}px;overflow:hidden;position:relative;border:1px solid rgba(0,0,0,.55)">{inner}</div>

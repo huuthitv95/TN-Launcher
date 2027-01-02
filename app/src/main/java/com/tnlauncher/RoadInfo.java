@@ -40,7 +40,7 @@ import java.util.Map;
  * ya está en memoria (unas miles de restas por lectura del GPS).
  */
 final class RoadInfo {
-    static final String TAG = "TNL-Vias";
+    static final String TAG = "TN LauncherVias";
     static final int CAM = 1, RAIL = 2, BUMP = 3, TOLL = 4, TUNNEL = 5;
     private static final double T = 0.015;               // lado de la tesela en grados (~1,6 km)
     private static final int FMT = 2;   // 2.49: + nombre de cada vía (calles que cruzan)
@@ -395,7 +395,7 @@ final class RoadInfo {
             queue.addFirst(k);
             while (queue.size() > 8) pending.remove(queue.removeLast());
             if (worker == null || !worker.isAlive()) {
-                worker = new Thread(new Runnable() { public void run() { loop(); } }, "TNL-Vias");
+                worker = new Thread(new Runnable() { public void run() { loop(); } }, "TN LauncherVias");
                 worker.setDaemon(true);
                 worker.setPriority(Thread.MIN_PRIORITY);
                 worker.start();
@@ -710,7 +710,7 @@ final class RoadInfo {
 
     /**
      * Gancho «vias-real» (TN Launcher Prueba): baja ya la tesela del punto por internet, sin mirar lo guardado, y anota en
-     * el logcat (TNL-Vias) cuántas vías y puntos trajo y qué límite le sale al punto.
+     * el logcat (TN LauncherVias) cuántas vías y puntos trajo y qué límite le sale al punto.
      */
     static void probe(final Context c, final double la, final double lo) {
         app = c.getApplicationContext();
@@ -735,7 +735,7 @@ final class RoadInfo {
             } catch (Throwable e) {
                 Log.w(TAG, "tesela " + x + "," + y + " ERROR " + e);
             }
-        }}, "TNL-ViasPrueba").start();
+        }}, "TN LauncherViasPrueba").start();
     }
 
     // ───────────── geometría ─────────────

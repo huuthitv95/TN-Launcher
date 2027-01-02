@@ -17,7 +17,7 @@ AutoName: TN Launcher
 
 RepoType: git
 Repo: https://github.com/huuthitv95/TN-Launcher.git
-Binaries: https://github.com/huuthitv95/TN-Launcher/releases/download/v%v/TN-Launcher-%v.apk
+Binaries: https://github.com/huuthitv95/TN-Launcher/releases/download/v%v/TN Launcher-%v.apk
 
 Builds:
   - versionName: 2.10.1

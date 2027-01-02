@@ -111,7 +111,7 @@ go al-encender 3; shot f02-abre-la-app
 sleep 7; shot f03-vuelve-al-inicio
 go pref:boot_app= 3; go pref:boot_play= 3
 kill $GEO 2>/dev/null
-adb logcat -d -s TNL-Bt 2>/dev/null | grep "Al encender" > $OUT/al-encender.txt
+adb logcat -d -s TN LauncherBt 2>/dev/null | grep "Al encender" > $OUT/al-encender.txt
 adb logcat -d 2>/dev/null | grep -E "FATAL EXCEPTION|AndroidRuntime|CIERRE" -A12 > $OUT/logcat-fallos.txt
 adb shell cat /sdcard/TNL-Diag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
 echo "listo"

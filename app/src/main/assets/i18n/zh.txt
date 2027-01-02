@@ -1674,8 +1674,6 @@ Qué comprar, cómo conectarlo y qué significa cada cosa · sin internet	买什
 Desbloquear	解锁
 Se desbloquea con una donación. Todas las funciones de TN Launcher siguen siendo gratis.	通过捐赠解锁。TN Launcher 的所有功能仍然免费。
 Desbloqueado en esta pantalla. ¡Gracias por tu donación!	已在此屏幕解锁。感谢你的捐赠！
-Prueba: volver a aplicar sin código	测试：再次无需代码直接应用
-Prueba: desbloquear como en la versión normal	测试：像正式版一样解锁
 1. Dona 5 USD en Ko-fi: escanea el código con tu celular o entra a {}.	1. 在 Ko-fi 捐赠 5 美元：用手机扫描二维码，或访问 {}。
 2. En el mensaje de la donación escribe el ID de esta pantalla:	2. 在捐赠留言中写下这块屏幕的 ID：
 3. Te enviamos un código TNL-XXXX-XXXX, casi siempre el mismo día. Escríbelo en «Tengo un código».	3. 我们会发给你一个 TNL-XXXX-XXXX 代码，通常当天就到。在“我有代码”中输入。
@@ -1991,7 +1989,7 @@ Como la velocidad	与速度相同
 Reproducir al abrir	打开时播放
 Le pide a la app que empiece a sonar. Casi todas las apps de música lo aceptan; algunas radios de fábrica no	请应用开始播放。几乎所有音乐应用都支持；部分原厂收音机不支持
 No elegiste ninguna imagen: el ícono queda como estaba. Toca Claro u Oscuro para elegir una	你没有选择任何图片：图标保持不变。点按“浅色”或“深色”来选择一张
-# 2.41: aviso contra páginas falsas (https://huuthitv95.github.io/TN-Launcher/)
+# 2.41: aviso contra páginas falsas (tnfastvn.com)
 Cuidado con las estafas	谨防诈骗
 TN Launcher es gratis y no se vende. tnfastvn.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	TN Launcher 免费且不出售。tnfastvn.com 及类似网站不属于我们：请勿在那里付款或下载任何内容。唯一的官方来源是：
 Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado TN Launcher.	如果将来有新网站，我们会在这里以及我们一直推广 TN Launcher 的地方公布。
@@ -2121,7 +2119,6 @@ Restaurar compras	恢复购买
 Pago pendiente	付款处理中
 {} es tuyo. Gracias por apoyar TN Launcher.	{} 已归你所有。感谢支持 TN Launcher。
 Buscando tus compras en Google Play…	正在 Google Play 中查找你的购买…
-No encontramos temas comprados con esta cuenta de Google.	此 Google 账号没有已购买的主题。
 Listo: tienes 1 tema comprado.	完成：你已购买 1 个主题。
 Listo: tienes {} temas comprados.	完成：你已购买 {} 个主题。
 Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	此主题尚未在 Google Play 上架。请稍后再试。
@@ -2136,7 +2133,7 @@ Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit�
 Ver la página	查看页面
 Descárgala e instálala en esta pantalla.	下载并安装到这台车机上。
 Guarda información de las apps de audio en la carpeta Download	将音频应用的信息保存到 Download 文件夹
-Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	每次更改设置时，都会更新 Download/TN-Launcher 文件夹中的副本
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN Launcher	每次更改设置时，都会更新 Download/TN Launcher 文件夹中的副本
 Estado de la luz del motor y monitores	发动机故障灯和监测状态
 Estado del sistema de combustible	燃油系统状态
 Carga del motor (%)	发动机负荷 (%)
@@ -2409,7 +2406,7 @@ Esperando datos del escáner	正在等待扫描仪数据
 En la barra de arriba de cualquier tema. Tócalos para abrir el panel del vehículo	显示在任意主题的顶栏。点按可打开车辆面板
 Botón en la barra	顶栏按钮
 Al lado del Wi-Fi: tócalo para mostrar u ocultar los datos; sostenlo para venir aquí	位于 Wi-Fi 旁边：点按可显示或隐藏数据；长按可进入此页
-Datos (hasta 4)	数据（最多 4 项）
+Datos (hasta 8)	数据（最多 8 项）
 Lugar {}	第 {} 位
 Ya hay {}: quita uno para elegir este	已选 {} 项：请先移除一项再选择此项
 Se muestran en el orden en que los eliges. Si en tu pantalla no caben todos juntos, se turnan cada pocos segundos	按你选择的顺序显示。如果屏幕放不下全部，会每隔几秒轮流显示
@@ -2518,6 +2515,257 @@ Se cortó la conexión con el cable USB	与 USB 线的连接已中断
 El escáner no contesta: revisa que esté encendido y cerca	诊断仪没有应答：请检查它是否已开机并在附近
 No se pudo conectar con el escáner: revisa que la pantalla esté en su red Wi-Fi	无法连接诊断仪：请检查车机是否已连接到它的 Wi-Fi
 Se cortó la conexión con el escáner	与诊断仪的连接已中断
+# 2.56.1: música de fábrica NWD (diagnóstico)
+Música de fábrica NWD: {}	NWD 原厂音乐：{}
+avisos de tiempo: {} · botones enviados: {} · archivo: {}	时间通知：{} · 已发送按键：{} · 文件：{}
+avisos que no se pudieron leer: {}	无法读取的通知：{}
+NWD: botón {} a la música de fábrica	NWD：向原厂音乐发送 {}
+NWD: error {}	NWD：错误 {}
+con carátula	有封面
+sin carátula	无封面
+no se pudo leer ({})	无法读取（{}）
+Recorrido	行程
+En marcha	行驶时间
+Promedio	平均
+Altitud	海拔
+Tu viaje	您的行程
+Tu viaje (GPS)	您的行程（GPS）
+Motor (escáner OBD)	发动机（OBD 扫描仪）
+Poner el viaje en cero	行程清零
+Datos del inicio	主屏幕数据
+Ajustes de TN Launcher	TN Launcher 设置
+Ajustes de la pantalla (Android)	车机设置（Android）
+Ajustar	调整
+Según la hora	按时间
+Día	白天
+Tarde	傍晚
+Noche	夜晚
+Según la hora: de día, de tarde (también al amanecer) y de noche. Si además pones Apariencia → Modo en Auto, de día pasa a claro	按时间：白天、傍晚（以及清晨）和夜晚。如果同时将“外观 → 模式”设为自动，白天会切换为浅色
+Esconder las tarjetas	隐藏卡片
+Hacia dónde se van	隐藏方向
+Hacia abajo	向下
+Hacia arriba	向上
+¿Qué abrimos aquí?	在这里打开什么？
+Mostrar u ocultar	显示或隐藏
+Mostrar u ocultar las dos	显示或隐藏两张卡片
+Cambiar de lado	左右互换
+Una sobre otra	上下排列
+En esta pantalla no caben dos apps una sobre otra	此屏幕放不下上下排列的两个应用
+Con {} eliges desde la barra qué va en cada tarjeta	使用 {} 时，可在应用栏中选择每张卡片显示的内容
+Abrir otra app en una tarjeta necesita Android 9 o más nuevo. Aquí puedes poner el mapa o los videos de TN Launcher	在卡片中打开其他应用需要 Android 9 或更高版本。您可以在这里放置 TN Launcher 地图或视频
+Para poder moverla y esconderla, cierra la app en Recientes y ábrela otra vez desde TN Launcher	若要移动和隐藏它，请在最近任务中关闭该应用，然后从 TN Launcher 重新打开
+Dos apps a la vez, cada una en su tarjeta: desde la barra eliges cuál va en cada lado, las muestras, las escondes, las cambias de lado o las pones una sobre otra. En una tarjeta también puedes poner el mapa de TN Launcher o los videos de tu memoria. Sin tarjetas queda un tablero limpio: el velocímetro de aro iluminado con tu color, la hora en puntos, los datos de tu viaje o del motor, tus mantenimientos y la música, sobre un degradado que cambia de día, de tarde y de noche. Las apps en tarjetas necesitan Android 9 o más nuevo con ventanas libres; en las demás pantallas, las tarjetas muestran el mapa y los videos de TN Launcher.	同时显示两个应用，各占一张卡片：在应用栏中选择每一侧的应用，可显示、隐藏、左右互换或上下排列。卡片中还可以放置 TN Launcher 地图或存储中的视频。不显示卡片时是简洁的仪表盘：以您的颜色点亮的环形车速表、点阵时钟、行程或发动机数据、保养和音乐，背景渐变会随白天、傍晚和夜晚变化。在卡片中显示应用需要支持自由窗口的 Android 9 或更高版本；在其他车机上，卡片显示 TN Launcher 的地图和视频。
+Video	视频
+Botón de navegación en la barra	应用栏中的导航按钮
+El primero de la barra. Sin él se navega con «Ir a…», sobre el mapa	应用栏的第一个按钮。关闭后，可通过地图上的“前往…”导航
+Bluetooth de la pantalla ({}): {}	车机蓝牙（{}）：{}
+avisos: {} · botones enviados: {}	通知：{} · 已发送按键：{}
+último aviso: hace {} s	上次通知：{} 秒前
+canción: {} — {}	歌曲：{} — {}
+celular: {} · {}	手机：{} · {}
+escuchando	监听中
+otra versión de la app de fábrica	原厂应用版本不同
+la app de fábrica no respondió	原厂应用没有响应
+fuente del sonido FYT: {} · devuelta después de un aviso: {} · {}	FYT 音源：{} · 提示后已恢复：{} · {}
+Microntek: botón {}	Microntek: 按键 {}
+nFore: botón {}	nFore: 按键 {}
+Goodocom: botón {}	Goodocom: 按键 {}
+FYT: botón {}	FYT: 按键 {}
+# 2.59: arreglos de casos reales
+Ocultar	隐藏
+Para volver a verlos: Ajustes → Personalización → Ajustes de Halo	要重新显示：设置 → 个性化 → Halo 设置
+Automático: los del motor con el escáner OBD conectado; si no, los de tu viaje	自动：OBD 扫描仪已连接时显示发动机数据，否则显示您的行程
+La app no se abrió en una ventana	应用没有在窗口中打开
+Se abrió a pantalla completa. Puede ser por tres razones:\n\n• Ya estaba abierta de antes. Ciérrala en Recientes y vuelve a intentarlo.\n• Faltan las ventanas libres. Se encienden en las opciones de desarrollador, y después hay que apagar y encender la pantalla.\n• Tu pantalla no las permite aunque las enciendas. Eso depende del fabricante y TN Launcher no lo puede cambiar.\n\nPuedes seguir usando el mapa de TN Launcher en el inicio y abrir la otra app a pantalla completa.	应用以全屏方式打开了。可能有三个原因：\n\n• 应用之前已经打开。请在最近任务中关闭它，然后重试。\n• 自由窗口尚未开启。请在开发者选项中开启，然后重启车机。\n• 即使开启，您的车机也不允许使用自由窗口。这取决于制造商，TN Launcher 无法更改。\n\n您可以继续在主屏幕使用 TN Launcher 地图，并以全屏方式打开另一个应用。
+Ver cómo encenderlas	查看开启方法
+Dejar el mapa de TN Launcher	保留 TN Launcher 地图
+Hay conexión, pero la pantalla no pudo comprobar que es segura. Casi siempre es porque la fecha está mal. Tu pantalla dice: {}\n\nRevisa la fecha, la hora y el año en los ajustes de la pantalla y vuelve a intentarlo. También puedes pedir el archivo de licencia y pasarlo por USB.	网络已连接，但车机无法确认连接是否安全。这几乎都是因为日期不正确。您的车机显示：{}\n\n请在车机设置中检查日期、时间和年份，然后重试。您也可以索取许可证文件并通过 USB 导入。
+No encontramos compras	未找到购买记录
+Google Play no tiene temas comprados con la cuenta que está usando ahora. Si ya compraste uno, revisa la cuenta, sobre todo si tienes varias:\n\n1. Abre Play Store y toca tu foto, arriba a la derecha.\n2. Elige la cuenta con la que compraste. Es la del correo donde te llegó el recibo de Google.\n3. Vuelve a TN Launcher y toca «Restaurar compras» otra vez.\n\nSi todavía no sale, apaga y enciende la pantalla e inténtalo de nuevo.	Google Play 当前使用的账号没有购买过主题。如果您已经购买过，请检查账号，尤其是有多个账号时：\n\n1. 打开 Play 商店，点按右上角的头像。\n2. 选择购买时使用的账号，也就是收到 Google 收据的邮箱。\n3. 返回 TN Launcher，再次点按“恢复购买”。\n\n如果仍未显示，请重启车机后重试。
+Abrir Play Store	打开 Play 商店
+Volumen de Android: {} · fijo: {} · último toque: {}	Android 音量：{} · 固定：{} · 上次点按：{}
+Se abrió a pantalla completa, aunque las ventanas libres están encendidas. Prueba en este orden:\n\n1. Apaga y enciende la pantalla. Después de encender las ventanas libres hace falta una vez.\n2. Cierra la app en Recientes y vuelve a abrirla desde TN Launcher.\n3. Prueba con otra app: algunas no aceptan ventanas.\n\nSi ninguna se abre en ventana, tu pantalla no las permite. Eso depende del fabricante y TN Launcher no lo puede cambiar.	自由窗口已开启，但应用仍以全屏打开。请按以下顺序尝试：\n\n1. 关闭并重新开启屏幕。开启自由窗口后需要重启一次。\n2. 在“最近”中关闭该应用，再从 TN Launcher 重新打开。\n3. 换一个应用试试：有些应用不支持窗口。\n\n如果都无法以窗口打开，说明您的屏幕不允许。这取决于制造商，TN Launcher 无法更改。
+¿Se ven las barras de Android?	看到 Android 的系统栏了吗？
+Al tener otra app en una ventana	当另一个应用在窗口中时
+Mientras haya otra app en una ventana, Android muestra sus barras y TN Launcher no siempre las puede esconder. Al quitar la ventana, la de arriba (la hora y los avisos) se esconde sola.\n\nLa barra con Atrás, Inicio y Recientes se esconde en Ajustes → Sistema → «Ocultar la barra del sistema». Algunas pantallas la dejan fija.	只要有另一个应用在窗口中，Android 就会显示自己的系统栏，TN Launcher 不一定能隐藏。移除窗口后，顶部的栏（时间和通知）会自动隐藏。\n\n带有返回、主页和最近的栏可在 设置 → 系统 →“隐藏系统栏”中隐藏。有些屏幕会一直显示。
+Ojo: para ver otras apps en las tarjetas hace falta Android 9 o más nuevo con ventanas libres, y algunas pantallas no las permiten. El mapa y los videos de TN Launcher se ven en todas.	注意：要在卡片中显示其他应用，需要 Android 9 或更高版本并支持自由窗口，有些屏幕不允许。TN Launcher 的地图和视频在所有屏幕上都能显示。
+Llenar el círculo con el ícono	用图标填满圆圈
+El fondo del ícono llega hasta el borde del círculo. Los íconos sin fondo quedan igual	图标背景延伸到圆圈边缘。没有背景的图标保持不变
+Fuente del reproductor	播放器来源
+Automática: lo que suene. Si eliges una app, la tarjeta se queda con la canción de esa app aunque el celular mande otra por Bluetooth. Mientras esa app no tenga canción, sigue en automática	自动：正在播放的内容。如果选择某个应用，即使手机通过蓝牙发送另一首歌，卡片也会保持该应用的歌曲。该应用没有歌曲时仍为自动
+Ojo: Android borra esta copia si desinstalas TN Launcher. Antes de desinstalarlo usa «Guardar una copia» → «Elegir otra carpeta…»	注意：卸载 TN Launcher 时 Android 会删除此备份。卸载前请使用“保存备份”→“选择其他文件夹…”
+Ojo: Android borra esa carpeta si desinstalas TN Launcher. Si vas a desinstalarlo, guarda otra copia con «Elegir otra carpeta…» o copia este archivo a otro lugar.	注意：卸载 TN Launcher 时 Android 会删除该文件夹。如果要卸载，请用“选择其他文件夹…”再保存一份备份，或把此文件复制到别处。
+Si la guardaste antes de reinstalar TN Launcher, Android no la muestra aquí: búscala en la carpeta TN Launcher de la memoria o en tu USB	如果是在重新安装 TN Launcher 之前保存的，Android 不会在此显示：请在存储中的 TN Launcher 文件夹或您的 USB 中查找
+Faltan temas por activar	有主题需要激活
+Tus ajustes ya volvieron. Falta activar: {}.\n\nSe activaron con el ID {1} y esta pantalla ahora tiene el ID {2}. El ID cambia al restablecer la pantalla de fábrica o al pasar la copia a otra pantalla.\n\nEscríbenos desde https://huuthitv95.github.io/TN-Launcher (Contacto) con los dos ID y te los activamos otra vez sin costo.	您的设置已恢复。尚需激活：{}。\n\n它们是用 ID {1} 激活的，而此屏幕现在的 ID 是 {2}。恢复出厂设置或把备份转到另一块屏幕时，ID 会改变。\n\n请通过 https://huuthitv95.github.io/TN-Launcher（联系）把两个 ID 发给我们，我们会免费重新激活。
+ID de esta pantalla	此屏幕的 ID
+Te lo pedimos si escribes por un tema que ya tenías	如果您就已拥有的主题联系我们，我们会需要它
+# 2.61: datos propios del OBD (#152)
+Datos propios	自定义数据
+Avanzado: agrega los de tu marca (caja, tanque…) o importa una lista de Torque Pro	高级：添加你的品牌专有数据（变速箱、油箱…）或导入 Torque Pro 列表
+En pausa	已暂停
+Volver a intentar	重试
+El escáner se desconectó dos veces al leer tus datos, así que TN Launcher los dejó en pausa. Lo demás sigue funcionando	读取你的数据时诊断仪断开了两次，因此 TN Launcher 已将其暂停。其他功能照常工作
+Tus datos	你的数据
+También salen en el panel del vehículo, en «Datos en vivo» y, si los eliges, en la barra de arriba. Para que uno avise, tócalo y elige «Avisos»	它们也会显示在车辆面板和“实时数据”中；如果选中，还会显示在顶栏。要让某项数据发出提醒，请点按它并选择“提醒”
+Agregar un dato	添加数据
+Con su cabecera, su PID y su fórmula	包括报头、PID 和公式
+Importar una lista de Torque Pro	导入 Torque Pro 列表
+Un archivo .csv de la memoria o de una USB	来自存储或 U 盘的 .csv 文件
+Agregar ejemplos	添加示例
+Cuatro datos que contesta el auto simulado, para conocer la función	模拟车辆会应答的四项数据，用来了解此功能
+Eliminar todos	全部删除
+Qué son y de dónde salen	它们是什么，从哪里来
+TN Launcher solo lee: nunca cambia nada en el auto	TN Launcher 只读取：绝不更改车辆中的任何内容
+Buscando listas…	正在查找列表…
+No se encontró ninguna lista	未找到列表
+Copia el archivo .csv de Torque Pro en la memoria de la pantalla o en una USB y vuelve a intentarlo.	请将 Torque Pro 的 .csv 文件复制到屏幕存储或 U 盘，然后重试。
+Elige la lista	选择列表
+Sin aviso	无提醒
+Quitar los avisos	移除提醒
+Revisa el dato	检查数据
+Cabecera (computador)	报头（控制单元）
+General	通用
+Fórmula	公式
+Mínimo	最小值
+Máximo	最大值
+Leerlo	读取
+Eliminar	删除
+Ya hay {} encendidos: apaga uno primero	已开启 {} 项：请先关闭一项
+PID (en hexadecimal)	PID（十六进制）
+Aceite de la caja	变速箱油
+7E0 = motor · 7E1 = caja · vacío = general	7E0 = 发动机 · 7E1 = 变速箱 · 留空 = 通用
+21D9 o 221E1C	21D9 或 221E1C
+El máximo tiene que ser mayor que el mínimo	最大值必须大于最小值
+Ya hay {} datos guardados: elimina alguno	已保存 {} 项数据：请删除一些
+Quedó guardado, pero apagado: ya hay {} encendidos	已保存但处于关闭状态：已开启 {} 项
+¿Eliminar este dato?	删除此数据？
+¿Eliminar todos tus datos?	删除你的所有数据？
+Se borran de esta pantalla. En el auto no cambia nada.	它们会从此屏幕中删除。车辆不会有任何变化。
+Preguntándole al auto…	正在询问车辆…
+Está fuera del mínimo y el máximo que pusiste: revisa la fórmula	超出你设置的最小值和最大值：请检查公式
+El auto contestó. Falta la fórmula	车辆已应答。缺少公式
+Respuesta	应答
+El auto contestó	车辆已应答
+No salió el dato	未获得数据
+El escáner no contestó a tiempo. Vuelve a intentarlo	诊断仪未及时应答。请重试
+Este archivo no es una lista de Torque Pro. Tiene que ser un .csv con las columnas Name, ModeAndPID y Equation.	此文件不是 Torque Pro 列表。它必须是包含 Name、ModeAndPID 和 Equation 列的 .csv 文件。
+Datos agregados: {}	已添加数据：{}
+Quedaron apagados: enciende los que quieras ver, hasta {} a la vez.	它们处于关闭状态：请开启你想查看的数据，最多同时 {} 项。
+No se agregaron porque pueden cambiar algo en el auto: {}	因可能更改车辆内容而未添加：{}
+No se agregaron porque TN Launcher no entiende su código o su fórmula: {}	因 TN Launcher 无法识别其代码或公式而未添加：{}
+Ya los tenías: {}	已存在：{}
+Lista de Torque Pro	Torque Pro 列表
+Además de los datos estándar, muchos autos entregan otros que cambian con la marca y el modelo: la temperatura de la caja automática, los litros del tanque, la presión de un turbo…\n\nPara leer uno hacen falta su cabecera (el computador), su PID y su fórmula. Los publican otros dueños en foros de tu modelo, casi siempre como listas para Torque Pro (.csv): puedes importarlas aquí.\n\n1. Agrega el dato o importa la lista.\n2. Tócalo y elige «Probar» con el motor en marcha.\n3. Compáralo con otro escáner o con lo esperable: una fórmula de otro modelo puede dar un número equivocado.\n\nTN Launcher solo lee. Los códigos que pueden cambiar algo en el auto no se envían.	除标准数据外，许多车辆还提供因品牌和车型而异的其他数据：自动变速箱温度、油箱升数、涡轮压力…\n\n读取这些数据需要报头（控制单元）、PID 和公式。其他车主会在你的车型论坛上发布它们，通常是 Torque Pro 列表（.csv）：你可以在这里导入。\n\n1. 添加数据或导入列表。\n2. 在发动机运转时点按该数据并选择“测试”。\n3. 与其他诊断仪或预期值比较：其他车型的公式可能给出错误的数字。\n\nTN Launcher 只读取。可能更改车辆内容的代码不会被发送。
+Este escáner no deja usar esa cabecera (les pasa a algunos ELM327 muy básicos)	此诊断仪不允许使用该报头（一些非常基础的 ELM327 会这样）
+Este auto no usa CAN: aquí solo se pueden leer datos propios sin cabecera	此车不使用 CAN：这里只能读取不带报头的自定义数据
+Este auto usa cabeceras de 29 bits, como 18DA10F1	此车使用 29 位报头，例如 18DA10F1
+Este auto usa cabeceras de 3 cifras, como 7E0	此车使用 3 位数的报头，例如 7E0
+Este escáner no vuelve bien a la lectura normal después de usar esa cabecera, así que TN Launcher no la usa	使用该报头后，此诊断仪无法正常恢复常规读取，因此 TN Launcher 不使用它
+El escáner no volvió a la lectura normal	诊断仪未恢复常规读取
+Se cortó la conexión con el escáner al pedir este dato	请求此数据时与诊断仪的连接中断
+El PID va en hexadecimal: 4 cifras (21D9) o 6 (221E1C)	PID 使用十六进制：4 位（21D9）或 6 位（221E1C）
+Ese código puede cambiar algo en el auto. TN Launcher solo lee, así que no lo envía	该代码可能更改车辆内容。TN Launcher 只读取，因此不会发送它
+La cabecera debe ser de diagnóstico: 3 cifras (7E1) o, en autos de 29 bits, 18DAxxF1	报头必须是诊断报头：3 位（7E1），29 位车辆则为 18DAxxF1
+El auto no tiene ese dato (lo rechazó)	车辆没有此数据（已拒绝）
+El auto no contestó. Revisa la cabecera y el PID, y que el motor esté encendido	车辆未应答。请检查报头和 PID，并确认发动机正在运转
+No entiendo la fórmula. Ejemplo: A*256+B o (A-40)/2	无法识别公式。示例：A*256+B 或 (A-40)/2
+TN Launcher todavía no entiende esta función de Torque: {}	TN Launcher 尚不支持此 Torque 函数：{}
+La fórmula usa {}, pero la respuesta del auto no trae tantos bytes	公式使用了 {}，但车辆的应答没有那么多字节
+La fórmula no da un número con esta respuesta	公式无法用此应答得出数字
+# 2.61: prueba gratis de temas y aviso en celulares
+Usa {} gratis durante {1} minutos. No se cobra nada ni tienes que poner una tarjeta.	免费使用 {} {1} 分钟。不收取任何费用，也不需要绑定银行卡。
+La prueba es una sola vez por tema y los minutos solo cuentan con la pantalla encendida. Al terminar vuelve el tema que tienes ahora; si vas andando, cambia cuando el carro se detenga.	每个主题只能试用一次，只有屏幕亮着时才计时。结束后会恢复你现在的主题；如果正在行驶，会等停车后再切换。
+Si empiezas, se termina la prueba de {}.	如果现在开始，{} 的试用将结束。
+Empezar la prueba	开始试用
+¿Quieres probarlo antes?	想先试用一下吗？
+Ya probaste {} en este equipo. La prueba gratis es una sola vez por tema.	你已经在这台设备上试用过 {}。每个主题只能免费试用一次。
+¿Vas a usar TN Launcher en tu carro?	你要在车上使用 TN Launcher 吗？
+TN Launcher está hecha para la pantalla Android del carro. También sirve una tablet o un celular que ya no uses, fijo en el tablero y acostado.\n\nSi tu carro tiene pantalla Android, instálala allá para aprovecharla mejor.	TN Launcher 是为车载安卓屏幕设计的。也可以用闲置的平板或手机，横着固定在仪表台上。\n\n如果你的车有安卓屏幕，安装在那里效果更好。
+Usarla en este equipo	在这台设备上使用
+Cómo instalarla en mi pantalla	如何安装到我的车机
+Instalar TN Launcher en la pantalla del carro	在车载屏幕上安装 TN Launcher
+1. En la pantalla del carro, abre Google Play y busca «TN Launcher».\n2. Instálala y elígela como pantalla de inicio.\n3. Si compraste un tema, entra allá con la misma cuenta de Google y toca «Restaurar compras».\n\nEn https://huuthitv95.github.io/TN-Launcher está la guía completa.	1. 在车载屏幕上打开 Google Play，搜索“TN Launcher”。\n2. 安装后将它设为主屏幕。\n3. 如果你购买过主题，请在那里登录同一个 Google 账号，然后点按“恢复购买”。\n\n完整指南见 https://huuthitv95.github.io/TN-Launcher。
+1. En la pantalla del carro, abre https://huuthitv95.github.io/TN-Launcher y descarga TN Launcher. También puedes descargarla aquí y pasar el archivo con una memoria USB.\n2. Ábrelo para instalarla. Funciona desde Android 4.1.\n3. Elige TN Launcher como pantalla de inicio.	1. 在车载屏幕上打开 https://huuthitv95.github.io/TN-Launcher 下载 TN Launcher。也可以在这里下载，再用 U 盘拷过去。\n2. 打开文件进行安装。支持 Android 4.1 及以上版本。\n3. 将 TN Launcher 设为主屏幕。
+Recorridos y puntos	轨迹和地点
+Agregar un archivo	添加文件
+GPX, KML, KMZ o GeoJSON, de la memoria o de una USB: se ve sobre el mapa del inicio	存储空间或 U 盘中的 GPX、KML、KMZ 或 GeoJSON 文件：显示在主屏幕地图上
+Puntos: {}	地点：{}
+El archivo no tiene recorridos ni puntos	文件中没有轨迹或地点
+El archivo es muy grande para esta pantalla	文件太大，此车机无法使用
+Buscando recorridos…	正在查找轨迹…
+No se encontró ningún recorrido	未找到轨迹
+Copia el archivo .gpx, .kml, .kmz o .geojson en la memoria de la pantalla o en una USB y vuelve a intentarlo.	请将 .gpx、.kml、.kmz 或 .geojson 文件复制到车机存储空间或 U 盘，然后重试。
+Elige el recorrido	选择轨迹
+Ya hay {} archivos: quita uno primero	已有 {} 个文件：请先移除一个
+Ver en el mapa	在地图上查看
+Mostrar en el mapa	在地图上显示
+Ir al inicio del recorrido	前往轨迹起点
+Ir a un punto…	前往某个地点…
+Punto {}	地点 {}
+Recorrido agregado: {}	已添加轨迹：{}
+Leyendo el archivo…	正在读取文件…
+¿Quitar este recorrido?	要移除此轨迹吗？
+Espera a que el mapa encuentre tu ubicación	请等待地图找到您的位置
+Mostrar el saludo	显示问候语
+«Buenos días» y tu nombre, arriba en la pantalla de inicio	主屏幕顶部显示“早上好”和您的名字
+{} no muestra el saludo	{} 不显示问候语
+# 2.63
+Gigante	超大
+Ubicación por internet · aproximada	网络定位 · 大致位置
+Sin GPS	无 GPS
+¿Dónde quieres ver la ruta?	您想在哪里查看路线？
+En el mapa de TN Launcher la ruta sale aquí mismo. En otra app se abre Google Maps, Waze u otra.\n\nLo puedes cambiar después en Ajustes → Mapa y clima.	在 TN Launcher 地图上，路线会直接显示在这里。其他应用会打开 Google 地图、Waze 等。\n\n以后可在“设置 → 地图和天气”中更改。
+En otra app	在其他应用中
+¿Qué no funciona?	哪里不正常？
+La música no aparece o los botones no responden	音乐不显示或按钮没反应
+El mapa o la velocidad no funcionan	地图或速度不正常
+Otra cosa	其他问题
+TN Launcher puede leer la canción de tus apps	TN Launcher 可以读取您应用中的歌曲
+TN Launcher no tiene permiso para leer la canción. Toca para activarlo	TN Launcher 没有读取歌曲的权限。点按开启
+Hay música sonando	正在播放音乐
+No se detecta música. Pon una canción, cámbiala una vez y vuelve aquí	未检测到音乐。请播放一首歌，切换一次后返回此处
+La fuente del reproductor está en automática	播放器来源为自动
+El reproductor está fijo en una sola app. Toca para ponerlo en automático	播放器固定在一个应用上。点按改为自动
+TN Launcher tiene permiso de ubicación	TN Launcher 已有定位权限
+Falta el permiso de ubicación. Toca para darlo	缺少定位权限。点按授予
+La ubicación de la pantalla está encendida	车机定位已开启
+La ubicación de la pantalla está apagada. Toca para encenderla	车机定位已关闭。点按开启
+La ubicación por internet está encendida	网络定位已开启
+La ubicación por internet está apagada. Toca y elige «Alta precisión», si tu pantalla la tiene	网络定位已关闭。点按并选择“高精确度”（如果车机有此选项）
+El GPS de la pantalla funciona	车机 GPS 正常
+El GPS todavía no da señal. Saca el carro a cielo abierto 5 minutos; si sigue igual, revisa la antena GPS	GPS 还没有信号。请把车停到露天处 5 分钟；如仍无变化，请检查 GPS 天线
+El mapa en vivo está encendido	实时地图已开启
+El mapa en vivo está apagado. Toca para abrir sus ajustes	实时地图已关闭。点按打开其设置
+Revisa esto primero	请先检查以下内容
+Sigue sin funcionar	仍然不正常
+Ya funciona	已经正常
+Enviar el reporte desde tu celular	用手机发送报告
+Guarda el archivo con «Exportar la app de Bluetooth de fábrica», toma fotos del Diagnóstico del reproductor y súbelos en esta página:	用“导出原厂蓝牙应用”保存文件，拍下播放器诊断的照片，并在此页面上传：
+Toma fotos del diagnóstico y súbelas en esta página:	拍下诊断照片并在此页面上传：
+Se envía al equipo de TN Launcher: el diagnóstico, el modelo de tu pantalla y lo que escribas aquí. No se envía tu ubicación, tus contactos ni nada de tu celular.	将发送给 TN Launcher 团队：诊断信息、车机型号以及您在此填写的内容。不会发送您的位置、联系人或手机中的任何内容。
+También las apps de fábrica de Bluetooth, música y radio, para aprender a leerlas	还有原厂的蓝牙、音乐和收音机应用，用于学习如何读取它们
+¿Qué pasa? Marca y modelo del carro o la pantalla	发生了什么？汽车或车机的品牌和型号
+Tu correo o usuario, para responderte (opcional)	您的邮箱或用户名，便于回复（可选）
+Enviar reporte	发送报告
+Enviar	发送
+Enviando… no apagues la pantalla	正在发送… 请勿关闭车机
+Enviando…	正在发送…
+Ya enviaste varios reportes hoy. Inténtalo mañana	您今天已发送多份报告。请明天再试
+No se pudo enviar. Revisa el internet de la pantalla	发送失败。请检查车机网络
+¡Gracias! Reporte enviado	谢谢！报告已发送
+Tu número de reporte es	您的报告编号是
+Consulta la respuesta en https://huuthitv95.github.io/TN-Launcher/reporte con ese número.	请凭此编号在 https://huuthitv95.github.io/TN-Launcher/reporte 查看回复。
+El archivo no alcanzó a subir, pero el diagnóstico sí llegó.	文件未能上传，但诊断信息已收到。
+¿No aparece la música?	音乐不显示？
+Revisa qué falta y, si sigue igual, envía el reporte	检查缺少什么；如仍不正常，请发送报告
+¿El mapa o la velocidad no funcionan?	地图或速度不正常？
+Ayuda y reportes	帮助与报告
+Prueba: volver a aplicar sin código	测试：再次无需代码直接应用
+Prueba: desbloquear como en la versión normal	测试：像正式版一样解锁
+No encontramos temas comprados con esta cuenta de Google.	此 Google 账号没有已购买的主题。
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/TN-Launcher	每次更改设置时，都会更新 Download/TN-Launcher 文件夹中的副本
+Datos (hasta 4)	数据（最多 4 项）
 Policía	警察
 Cámara de velocidad	测速摄像头
 Cámara de semáforo	闯红灯摄像头
@@ -2590,7 +2838,6 @@ Estrechamiento del arcén	路肩变窄
 Puente estrecho	窄桥
 Paso de peatones elevado	抬高式人行横道
 Paso de peatones en vía rápida	快速路人行横道
-
 Waze Mod	Waze Mod
 Datos de Waze Mod	Waze Mod data
 Muestra en la pantalla la maniobra, el límite y las alertas de Waze Mod v14+	Shows the maneuver, speed limit and Waze Mod v14+ alerts on the screen
@@ -2636,7 +2883,6 @@ Rotonda, giro en U	Roundabout, U-turn
 Radar de semáforo	Traffic-light camera
 Nieve / hielo	Snow / ice
 Alerta de vía	Road alert
-# Diagnóstico del mapa: formas dinámicas
 Nombre de la calle: {}	街道名称：{}
 Calles que cruzan: {}	交叉街道：{}
 Calles que cruzan: internet	交叉街道：网络

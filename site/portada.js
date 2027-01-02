@@ -57,7 +57,7 @@ $('#shCp').addEventListener('click',function(){var b=this;function ok(){b.textCo
 })();
 /* ---- Descarga directa: el APK de la última versión ---- */
 fetch('https://api.github.com/repos/'+REPO+'/releases/latest',{headers:{Accept:'application/vnd.github+json'}}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(r){
- var apk=(r.assets||[]).filter(function(a){return /^TN-Launcher-\d.*\.apk$/i.test(a.name)})[0]||(r.assets||[]).filter(function(a){return /\.apk$/i.test(a.name)})[0];if(!apk)return;
+ var apk=(r.assets||[]).filter(function(a){return /^TN Launcher-\d.*\.apk$/i.test(a.name)})[0]||(r.assets||[]).filter(function(a){return /\.apk$/i.test(a.name)})[0];if(!apk)return;
  var mb=(apk.size/1048576).toLocaleString(document.documentElement.lang,{minimumFractionDigits:1,maximumFractionDigits:1}),v=(r.tag_name||'').replace(/^v/i,'');
  $$('[data-dl]').forEach(function(a){a.href=apk.browser_download_url});
  $$('[data-dlmeta]').forEach(function(s){s.textContent='v'+v+' · APK · '+mb+' MB'});

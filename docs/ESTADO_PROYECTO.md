@@ -1,6 +1,6 @@
 # Estado del proyecto TN Launcher
 
-Última actualización: 2026-12-27 (**TIENDA: adding Vietnamese as the primary/default app language — 2597/2597 keys, i18n_check 0 errores; QA Verde en AVD TN_Launcher_AVD 2340x1080; CI 52093047248 verde antes del cambio**). Anterior: 2026-12-23 (**TN Launcher PÚBLICA EN GOOGLE PLAY; TN Launcher Link enviada a producción; 2.56.0 publicada**) · Versión publicada: **2.56.0** (versionCode 96) en GitHub (Release v2.56.0, 4c72de3 + update.json ee1afa8), **.aab 96 SUBIDO (prueba interna, cerrada y PRODUCCIÓN)** · Anterior: 2.55.1 (versionCode 95) en GitHub (Release v2.55.1, a24ce8e + update.json e3d236e) + **.aab 95 SUBIDO a la prueba cerrada de Play (confirmado por Andrés el 21 dic.)** · TN Launcher Link 1.1.0 (GitHub) / **1.2.0 (código 8) en la prueba cerrada de Play**
+Última actualización: 2027-01-02 (**TN Launcher 2.63.0 / versionCode 103: paridad funcional con StradaOS 2.63.0 bajo identidad canónica TN Launcher (huuthitv95), QA verde en AVD TN_Launcher_AVD 2340x1080**). Anterior: 2026-12-27 (**TIENDA: adding Vietnamese as the primary/default app language — 2597/2597 keys, i18n_check 0 errores; QA Verde en AVD TN_Launcher_AVD 2340x1080; CI 52093047248 verde antes del cambio**). Anterior: 2026-12-23 (**TN Launcher PÚBLICA EN GOOGLE PLAY; TN Launcher Link enviada a producción; 2.56.0 publicada**) · Versión publicada: **2.56.0** (versionCode 96) en GitHub (Release v2.56.0, 4c72de3 + update.json ee1afa8), **.aab 96 SUBIDO (prueba interna, cerrada y PRODUCCIÓN)** · Anterior: 2.55.1 (versionCode 95) en GitHub (Release v2.55.1, a24ce8e + update.json e3d236e) + **.aab 95 SUBIDO a la prueba cerrada de Play (confirmado por Andrés el 21 dic.)** · TN Launcher Link 1.1.0 (GitHub) / **1.2.0 (código 8) en la prueba cerrada de Play**
 
 ## Publicado
 - Release v2.8.0 en GitHub, firmado con la llave de publicación (secretos de GitHub). La firma coincide con las versiones instaladas a mano, así que se instala encima sin perder la configuración.
@@ -417,6 +417,10 @@
 
 ## Ideas sin compromiso
 - Mapa con vista inclinada (3D) como opción en Ajustes. Antes hay que medir el rendimiento en pantallas lentas.
+
+## Reglas y progreso para Agents (2027-01-02)
+
+- **Paridad 2.63.0 (103) aplicada:** se integraron los cambios de StradaOS 2.57.0–2.63.0 (tema Halo, recorridos GPX/KML/KMZ/GeoJSON, GPS sin antena, letra XXL/3XL e íconos Gigante, OBD hasta 8 datos, música/radio en más pantallas, guías y reportes) con identidad canónica TN Launcher (`com.tnlauncher`, `TNLAUNCHER-*`, `huuthitv95/TN-Launcher`, `huuthitv95.github.io/TN-Launcher`), conservando Waze Mod, clave RSA dedicada `TNLAUNCHER-LIC-1`, idioma principal Tiếng Việt e ícono oficial.
 
 ## Reglas y progreso para Agents (2026-12-27)
 

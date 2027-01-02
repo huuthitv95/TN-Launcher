@@ -126,7 +126,7 @@ const T=(es,en)=>L==='es'?es:en;
 const brand=`<div class="brand"><img src="logo-512.png">TN Launcher</div>`;
 const total=5;
 const dots=()=>`<div class="dots">${Array.from({length:total},(_,i)=>`<i class="${i+1===N?'on':''}"></i>`).join('')}</div>`;
-const foot=()=>`<div class="foot"><span>${T('TN Launcher es gratis y de código abierto','TN Launcher is free and open source')} — <b>https://huuthitv95.github.io/TN-Launcher/</b></span>${dots()}</div>`;
+const foot=()=>`<div class="foot"><span>${T('TN Launcher es gratis y de código abierto','TN Launcher is free and open source')} — <b>https://huuthitv95.github.io/TN-Launcher</b></span>${dots()}</div>`;
 const ico=(n,s)=>`<div class="ico"><span style="--u:url(ic/${n}.png)${s?';width:'+s+'px;height:'+s+'px':''}"></span></div>`;
 const bd=(a,b,c)=>`<div class="bd"><b>${a}</b><i style="background:${c}">${b}</i></div>`;
 const badges=`<div class="badges">${bd(T('tema Cristal','Cristal theme'),'Android 4.1+','#2FA84F')}${bd(T('apps en el mapa','apps on the map'),'Android 9+','#E0402A')}${bd(T('descargas','downloads'),T('+30.000','30,000+'),'#8A5A12')}</div>`;
@@ -267,7 +267,7 @@ S[4]=()=>{const h=T('Tu celular, <em>en la pantalla del carro.</em>','Your phone
   ${scr('v',44,730,820,T('Pantalla del celular','Phone screen'),1)}${phone(790,760,190,6)}${foot()}`};
 /* 5 · descarga */
 S[5]=()=>{const h=T('Descárgalo <em>solo de aquí.</em>','Get it <em>only from here.</em>');
- const ln=`<div class="links"><div class="lnk k">${ico('public')}<div><b>https://huuthitv95.github.io/TN-Launcher/</b><span>${T('Nuestra nueva página oficial','Our new official website')}</span></div></div>
+ const ln=`<div class="links"><div class="lnk k">${ico('public')}<div><b>https://huuthitv95.github.io/TN-Launcher</b><span>${T('Nuestra nueva página oficial','Our new official website')}</span></div></div>
   <div class="lnk">${ico('code')}<div><b>github.com/huuthitv95/TN-Launcher</b><span>${T('Código abierto y APK firmado','Open source and signed APK')}</span></div></div>
   <div class="lnk">${ico('favorite')}<div><b>ko-fi.com/tnlauncher</b><span>${T('Si te sirve, apoya el proyecto ☕','If it helps you, support the project ☕')}</span></div></div></div>`;
  const w=`<div class="warn"><div class="g">!</div><div><b>${T('tnfastvn.com no es nuestra','tnfastvn.com is not ours')}</b><span>${T('No entres ni descargues nada de ahí. TN Launcher es gratis.','Don’t visit it or download from it. TN Launcher is free.')}</span></div></div>`;

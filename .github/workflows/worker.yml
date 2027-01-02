@@ -49,6 +49,6 @@ jobs:
       - name: Probar
         run: |
           sleep 8
-          URL=https://tnlauncher-pruebas.huuthitv95.workers.dev
+          URL=https://tnlauncher-pruebas.tnlauncherlauncher.workers.dev
           curl -s "$URL/estado"; echo
           curl -s -o /dev/null -w "poll sin código: %{http_code}\n" "$URL/poll?i=AAAAAAAA&n=ZZZZZZ"

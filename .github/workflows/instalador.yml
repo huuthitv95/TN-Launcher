@@ -31,9 +31,9 @@ jobs:
           mkdir -p apks
           for v in ${{ inputs.versiones }}; do
             if [ "$v" = prueba ]; then
-              curl -fsSL -o apks/TN-Launcher-prueba.apk "https://github.com/${GITHUB_REPOSITORY}/releases/download/prueba/TN-Launcher-prueba.apk"
+              curl -fsSL -o apks/TN Launcher-prueba.apk "https://github.com/${GITHUB_REPOSITORY}/releases/download/prueba/TN Launcher-prueba.apk"
             else
-              curl -fsSL -o "apks/TN-Launcher-$v.apk" "https://github.com/${GITHUB_REPOSITORY}/releases/download/v$v/TN-Launcher-$v.apk"
+              curl -fsSL -o "apks/TN Launcher-$v.apk" "https://github.com/${GITHUB_REPOSITORY}/releases/download/v$v/TN Launcher-$v.apk"
             fi
           done
           ls -l apks

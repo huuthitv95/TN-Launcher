@@ -242,7 +242,7 @@ class Hcn {
                     }
                 });
             }
-        }, "TNL-Hcn").start();
+        }, "TN LauncherHcn").start();
     }
 
     private String label() {

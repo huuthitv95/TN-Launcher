@@ -16,11 +16,11 @@ import org.json.JSONObject;
 public class Updates {
 
     public static final String OWNER = "huuthitv95";
-    public static final String REPO = "TN-Launcher";
+    public static final String REPO = "TN Launcher";
     public static final String REPO_URL = "https://github.com/" + OWNER + "/" + REPO;
     public static final String RELEASES_URL = REPO_URL + "/releases/latest";
     /** Página oficial (GitHub Pages). Con el repositorio, las únicas fuentes oficiales de TN Launcher. */
-    public static final String SITE_URL = "https://huuthitv95.github.io/TN-Launcher/";
+    public static final String SITE_URL = "https://huuthitv95.github.io/TN-Launcher/";   // dominio propio desde la 2.51 (antes OWNER.github.io/REPO, que redirige)
     /** Ficha de TN Launcher en Google Play (mismo paquete que la de GitHub). */
     public static final String PLAY_URL = "https://play.google.com/store/apps/details?id=com.tnlauncher";
     /** Ficha de TN Launcher Link en Google Play (P5): la versión de Play manda ahí el código QR del panel del celular. */
@@ -166,10 +166,10 @@ public class Updates {
         return v;
     }
 
-    /** Página y APK de la versión, siempre en el repositorio oficial de GitHub. */
+    /** Página y APK de la versión, siempre en github.com/huuthitv95/TN-Launcher. */
     static void links(Release r) {
         r.pageUrl = REPO_URL + "/releases/tag/v" + r.version;
-        r.apkUrl = APK_PREFIX + r.version + "/TN-Launcher-" + r.version + ".apk";
+        r.apkUrl = APK_PREFIX + r.version + "/TN Launcher-" + r.version + ".apk";
     }
 
     static boolean trustedDonate(String u) {

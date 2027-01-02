@@ -76,12 +76,10 @@ final class Link {
     static final int R_SIGNATURE = 1, R_VERSION = 2, R_BUSY = 3;
     static final int MAX_MSG = 4 * 1024 * 1024;
 
-    /** Llave pública de TN Launcher Link oficial (X.509, RSA 2048; certificado a6f4b5a3…27b66). */
+    /** Llave pública de TN Launcher Link oficial (X.509, RSA 2048). */
     private static final String KEY_OFFICIAL =
-        "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgTdtIHyDUcfrwt+gDYTONfy6EW9u+ajRq+jVrIsexHjmLrpRVWEeVe4R" +
-        "THnvAFXGaTeawrWRj7ldjeWiC6HgmiRq/+6u36IbBPMkOOT+6iImFsAonzSMLwRZD8nNHVdX/RASuqdnhHd75HXS4l0dxaDDIUK5" +
-        "1ghcwJQPu3hT8OR3tqG9aUX3bjo/IsAPfaphBw83T20ax8Zpb4r/pkNOVnstrFHk5Dw5lOAVkcLW+JZR5WFpiAXkNKbMI6sjTM/X" +
-        "QV9+wyZtYGXOU8yXB55g536qEAH4dCqmvyFAif/3re59UJEiez7VoQS05+R7xy6gNoq4mMzzw6XwdPBpijq+yQIDAQAB";
+        "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA8CZBwe+d/2p5YlNsx72XZNg2YnAbkaB+fdNdapkn1YKfOf9D9sA4yEI9Kw6kI7yUI1PDzjwXIT1MZZD5BLdt3HCtwBOrSsKbP8JmSxgMJxXwnGC7EjWWFDNHjvD+kQ4B0DLtTFb/OWX/0c3NKH0zgwHZ"
+        + "+xLVJvWhLAh7oFtr77HrOSL5tQBGQdiRnCJSljaYIW57pUWl6T2tef0tk68F1VfeZymSyqZh0loKOFm/rOxTIhlXTHNLVVrcWU76FC273Q0T3ISuYCjIci+zks9vDxKV37IqR/0V4KsHw1K3CWm3lV0QPbrHg8bfY+xI4yaCr6ng/5h1u7a2V9lRDOyLrwIDAQAB";
     /** Llave de las pruebas automáticas (la privada, PKCS8 en base64, está en .github/scripts/link-prueba.key): solo en TN Launcher Prueba. */
     private static final String KEY_TEST =
         "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuIFw1NcokQHBQFSf+2shzuEsipinVjkDLAeDHi3Ms4MDgra9Fv6WH76Vyd+2coCeuM+eKAQdTTEuo+9jqfSH1+1XVS6cpL5625YrNtjouDQj5/CmikqNAi2yun7FTIsIWk2Wa4ZPr30s29psFm5+tbs0"

@@ -58,6 +58,6 @@ go tema-premium:aurora 6; go 'hcn-sim:/sdcard/Music/prueba_hcn.mp3,start,30,244'
 go tema-premium:cobalto 6; go inicio 4; shot h13-cobalto
 go tema-premium: 6
 
-adb logcat -d -v brief | grep -E "AndroidRuntime|FATAL|TNL-Hcn" > $OUT/errores.txt || true
+adb logcat -d -v brief | grep -E "AndroidRuntime|FATAL|TN LauncherHcn" > $OUT/errores.txt || true
 adb logcat -d -v brief | grep -iE "tnlauncher" | tail -200 > $OUT/logcat.txt || true
 echo "errores: $(grep -c . $OUT/errores.txt)"

@@ -113,9 +113,9 @@ final class RoadName {
                 ok = false;
                 if (!file) failAt = SystemClock.uptimeMillis();
                 info = (file ? "archivo" : "Photon") + " · error: " + e;
-                android.util.Log.w("TNL-Mapa", "nombre de la calle: " + e);
+                android.util.Log.w("TN LauncherMapa", "nombre de la calle: " + e);
             }
-            if (ok) android.util.Log.i("TNL-Mapa", "calle " + (file ? "(archivo)" : "(Photon)") + ": " + n);
+            if (ok) android.util.Log.i("TN LauncherMapa", "calle " + (file ? "(archivo)" : "(Photon)") + ": " + n);
             if (ok) info = (file ? "archivo" : "Photon") + " · " + (SystemClock.uptimeMillis() - t0) + " ms · "
                 + (n == null || n.length() == 0 ? "sin vía con nombre a menos de 30 m" : "«" + n + "»");
             final String fn = n;
@@ -124,7 +124,7 @@ final class RoadName {
                 busy = false;
                 if (fok) set(fn == null || fn.length() == 0 ? null : fn, lat, lon, file);
             }});
-        }}, "TNCalle").start();
+        }}, "TN LauncherCalle").start();
     }
 
     private static void set(String n, double lat, double lon, boolean file) {
@@ -148,7 +148,7 @@ final class RoadName {
         String n = null;
         if (!noLayer) {
             try { n = pick(new String(Nav.navGet(c, base + "&radius=0.06&layer=street", 8000), "UTF-8")); }
-            catch (Exception e) { noLayer = true; android.util.Log.w("TNL-Mapa", "Photon sin «layer»: " + e); }
+            catch (Exception e) { noLayer = true; android.util.Log.w("TN LauncherMapa", "Photon sin «layer»: " + e); }
         }
         if (n == null) n = pick(new String(Nav.navGet(c, base + "&radius=0.06", 8000), "UTF-8"));
         return n;
