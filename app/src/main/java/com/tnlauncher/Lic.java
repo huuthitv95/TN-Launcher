@@ -36,7 +36,7 @@ final class Lic {
     private Lic() { }
 
     static final String HEAD = "TNLAUNCHER-LIC-1";
-    private static final String PUB = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsYl/IJpH3kTDyG+fyqQyNtz3BR7ct3c/4Aw8WH73sUgCiEjOeZmwPyLWJVICMhG7rz0nuLSZwqWHS98P/Sy9To675HwsMMdNLjjlm/5wD9ZqBVitdGEDpNJsQKANfM/UbPZ5zJSEMZ+3oiXvfbfGGRf9x607FoW4J69VsMA9GlFxBQtuTJ+h2aJaumHOPXXPk0eFESpGasaCXzodhky6ycNP6Ahd/nx0EW/0pZnQTqG1kiJIq3Gf97p1/ePhYqqez6iOemRr2QVdFzmtjsnheVhJ16TvmcvRewfiTE+Vd6AooR+JCTYkgLp4FDIctoS2XZhYgBSd+OkBEQ79+Go2cQIDAQAB";
+    private static final String PUB = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxF408WFSLZg/ZpDheMS+HPXjyqzkNbDQFI/Nn1azVDWx8bgS5U8flMFoaNT4UR/SOZMMX2dAYvr3ijDx99V8a+lh/FyqEvkR7ZEYgzUKDinWJjn55KV7YS1OxsHPc8mVM3FUGqa2988XBSB2z7ud/UqXSSSbglod2XrVT1TudQnecJZpT5JxO3oG6YFp3CWYOW8n+qgjAaGzlkQCwd4O8vGB5xlXe+dyTbc/d4OKt5u8O8qQsA4+Co8lQzhHH/nxdfPdZjzZyz72dwC6rEfWTkHenawhBOeGBuHEhrLQnsvV6mRA47YtsBt+ccmU42AYSwF5t5jFdONjf2ve2CfbuwIDAQAB";
     private static final String ALPHA = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";   // base32 de Crockford (sin I, L, O, U)
     private static final String[] URLS = {
         "https://raw.githubusercontent.com/huuthitv95/TN-Launcher/licencias/l/",
