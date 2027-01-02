@@ -97,15 +97,20 @@ public class Main extends Activity {
     };
     static final String[] SLOT_ICONS = {"radio", "bluetooth", "photo_camera", "folder", "settings"};
 
-    private SharedPreferences prefs;
+    SharedPreferences prefs;
     private final Handler h = new Handler();
     /** Cliente oficial de la Data API de Waze Mod (v14+), conectado solo si el usuario lo activa. */
     private WazeMod wazeMod;
+    /** Única fuente de datos reales del widget del vehículo. */
+    private final VehicleDataSource vehicleSource = new VehicleSources.Live(this);
+    /** Tarjeta de navegación Waze Mod y widget del vehículo, comunes a todos los temas. */
+    private HomeWidgets homeWidgets;
     /** Valor original de waze_mod_on antes de una inyección de prueba (-1 = sin inyección activa). */
     private int wazeModHookPrevOn = -1;
     private final WazeMod.Listener wazeGlobal = new WazeMod.Listener() {
         public void onState(int st, String detail) {
             if (st == WazeMod.CONNECTED || st == WazeMod.NEEDS_PERMISSION) paintWazeRoadAlert();
+            if (homeWidgets != null) homeWidgets.refreshNav();
             if (st == WazeMod.NEEDS_PERMISSION && wazeMod != null && wazeMod.isEnabled())
                 toast(I18n.t("Waze Mod pide permiso desde el celular"));
         }
@@ -116,22 +121,25 @@ public class Main extends Activity {
             paintWazeSpeedWarn(Float.NaN);
             paintWazeLanes();
             updateNavHud();
+            layoutWazeOverlays();
+            if (homeWidgets != null) { homeWidgets.refreshNav(); homeWidgets.reposition(); }
         }
     };
     private final List<ResolveInfo> apps = new ArrayList<ResolveInfo>();
     private final HashMap<String, Bitmap> iconCache = new HashMap<String, Bitmap>();
 
-    private FrameLayout root;
+    FrameLayout root;
     private FrameLayout board;
     private FrameLayout drawer;
-    private float s = 1f;
+    float s = 1f;
     private int builtW, builtH;
     /** Ancho extra (en unidades de 1024x600) en pantallas más anchas. */
     private float ex;
     // ── diseño del inicio (Bloque 2) ──
     /** Ancho de la barra lateral de botones (modo «Lateral»). */
     static final float RAIL = 96;
-    private boolean sideDock, compactDock, playerLeft, showCar, showMap, railLeft, dockLabels, showPlayer, carSpeed, oilHome, noDock;
+    boolean noDock;
+    private boolean sideDock, compactDock, playerLeft, showCar, showMap, railLeft, dockLabels, showPlayer, carSpeed, oilHome;
     private int dockCount = 7;
     /** Tamaño de la letra (2.19, Tinoyevski #18): multiplica todos los textos. 1 = el de siempre. */
     static float FONT = 1f;
@@ -139,13 +147,13 @@ public class Main extends Activity {
     static final float FONT_XL = 1.25f;
     static float fontUi() { return Math.min(FONT, FONT_XL); }
     /** x donde empieza el área de tarjetas (con la barra lateral a la izquierda), alto de las tarjetas y arriba del dock. */
-    private float ox, cardH = 380, dockTop = 456, boardH = 600;
+    float ox, cardH = 380, dockTop = 456, boardH = 600;
     /**
      * Diseño vertical (2.21, issue #17): pantallas en retrato tipo Tesla. El lienzo mide 720 de ancho y el alto que
      * tenga la pantalla: arriba el mapa grande, debajo la tarjeta del vehículo y el reproductor, y abajo la barra.
      * En horizontal mapY = rowY = 64 y mapH = cardH, o sea, todo queda como siempre.
      */
-    private boolean vertical;
+    boolean vertical;
     private float mapY = 64, mapH = 380, rowY = 64;
     /** Vertical con solo la tarjeta del vehículo: flota sobre una esquina del mapa y los botones del mapa le dejan sitio. */
     private float insL, insR;
@@ -171,7 +179,7 @@ public class Main extends Activity {
     /** Última ubicación conocida para calcular el amanecer y el atardecer del tema automático (#33). */
     private double sunLat = Double.NaN, sunLon = Double.NaN;
     private long weatherAt;
-    private Weather.Now weatherNow;
+    Weather.Now weatherNow;
     private LinearLayout panelWx, panelWxHours;
     private ImageView panelWxIc;
     private TextView panelWxTemp, panelWxDesc, panelWxHiLo;
@@ -217,7 +225,7 @@ public class Main extends Activity {
     private ImageView playIc;
 
     private LocationManager lm;
-    private long lastFix, lastFixAny, gpsStartAt;
+    long lastFix, lastFixAny, gpsStartAt;
     private boolean installing;
 
     // ───────────────────────── ciclo de vida ─────────────────────────
@@ -1939,6 +1947,7 @@ public class Main extends Activity {
                     paintWazeSpeedWarn(Float.NaN);
                     paintWazeLanes();
                     updateNavHud();
+                    if (homeWidgets != null) { homeWidgets.refreshNav(); homeWidgets.reposition(); layoutWazeOverlays(); }
                     // Prueba determinista: el registro estructural TNL-Waze solo existe en .debug y con opt-in
                     // explícito. En un build normal no hay fixture, así que la inyección nunca produce datos.
                     if (!"off".equals(sc) && getPackageName().endsWith(".debug")
@@ -2157,6 +2166,7 @@ public class Main extends Activity {
             }
             updatePlayIcon();
             updateStatusIcons();
+            if (homeWidgets != null) { homeWidgets.refreshNav(); homeWidgets.refreshVehicle(); homeWidgets.reposition(); }
             if (++themeTick % 30 == 0) {
                 int was = themeKey();
                 applyTheme();
@@ -2351,6 +2361,9 @@ public class Main extends Activity {
         if (!showMap) updateNavHud();
         // vertical con solo la tarjeta del vehículo: flota encima del mapa
         if (!premium && vertical && showCar && !showPlayer && carCard != null) carCard.bringToFront();
+        if (homeWidgets != null) homeWidgets.detach();
+        homeWidgets = new HomeWidgets(this, vehicleSource);
+        homeWidgets.build();
 
         drawer = null;
         settingsView = null;
@@ -4703,7 +4716,7 @@ public class Main extends Activity {
     }
 
     /** km/h o mph: lo elegido, o mph en EE. UU., Reino Unido, Liberia y Birmania. */
-    private boolean useMph() {
+    boolean useMph() {
         String u = prefs.getString("speed_unit", "auto");
         if ("mph".equals(u)) return true;
         if ("kmh".equals(u)) return false;
@@ -5386,8 +5399,8 @@ public class Main extends Activity {
     // speedTv, oil…, panelWx…), así que el reloj, la música, el GPS, los mantenimientos y el clima se actualizan con el
     // código de siempre. Sin controles de aire acondicionado: TN Launcher no los maneja.
 
-    private boolean premium, mapOnly;
-    private float premHeadY = 60, premHeadH, premPillH;
+    boolean premium, mapOnly;
+    float premHeadY = 60, premHeadH, premPillH;
     /** Pantallas muy anchas y bajas (1280×480, 1920×720): hora y tarjetas en una columna a la izquierda y el mapa
      *  a la derecha con todo el alto; con la cabecera arriba el mapa quedaba como una franja. */
     private boolean premWide;
@@ -5615,6 +5628,76 @@ public class Main extends Activity {
         return getPackageName().endsWith(".debug") && ("ranchu".equals(android.os.Build.HARDWARE) || "goldfish".equals(android.os.Build.HARDWARE));
     }
 
+    // ─────────────────── tokens de color por tema para los widgets universales ───────────────────
+
+    /** Fondo de tarjeta del tema activo, incluidos Halo, Mirage y Cristal (Prem.glass no los cubre). */
+    View widgetBg(float radius) {
+        if (Prem.halo()) {
+            View v = new View(this);
+            v.setBackground(new Halo.Glass(radius * s, Math.max(1, s), LIGHT));
+            return v;
+        }
+        if (Prem.mirage()) return new Mirage.Card(this, s, radius, LIGHT, premBgHolder != null ? premBgHolder : root);
+        View c = new View(this);
+        if (Prem.cristal()) {
+            GradientDrawable d = round(Cristal.base(LIGHT), radius);
+            d.setStroke(Math.max(1, (int) s), Prem.glassEdge(LIGHT));
+            c.setBackground(d);
+        } else c.setBackground(glass(radius));
+        return c;
+    }
+
+    int widgetText() {
+        if (Prem.halo()) return Halo.text(LIGHT);
+        if (Prem.cristal()) return Cristal.text(LIGHT);
+        if (Prem.mirage()) return Mirage.text(LIGHT);
+        return TEXT;
+    }
+
+    int widgetMuted() {
+        if (Prem.halo()) return Halo.text(LIGHT) & 0x00FFFFFF | 0xB0000000;
+        if (Prem.cristal()) return Cristal.muted(LIGHT);
+        if (Prem.mirage()) return Mirage.muted(LIGHT);
+        return MUTED;
+    }
+
+    int widgetAccent() { return RED; }
+    int wazeState() { return wazeMod != null ? wazeMod.state() : WazeMod.DISCONNECTED; }
+
+    int widgetDivider() {
+        if (Prem.halo()) return Halo.line(LIGHT);
+        if (Prem.mirage()) return Mirage.muted(LIGHT) & 0x00FFFFFF | 0x38000000;
+        int base = widgetText();
+        return (base & 0x00FFFFFF) | 0x33000000;
+    }
+
+    int widgetBadgeBg() {
+        if (Prem.halo()) return Halo.tray(LIGHT);
+        if (Prem.mirage()) return Mirage.muted(LIGHT) & 0x00FFFFFF | 0x2A000000;
+        if (Prem.cristal()) return Cristal.NAV;
+        return Prem.pill(LIGHT);
+    }
+
+    int widgetBadgeText() {
+        return Prem.cristal() ? 0xFFFFFFFF : widgetText();
+    }
+
+    /** Margen superior común de los widgets del inicio. */
+    float widgetTop() { return premium ? 12f : 8f; }
+
+    /** ¿El mapa principal del inicio intenta abrir Waze Mod? Siempre que haya host o datos de la Data API. */
+    boolean wazeOnHome() {
+        return wazeMod != null && (wazeMod.isEnabled() || wazeMod.state() == WazeMod.NEEDS_PERMISSION
+            || wazeSnapshotFresh(60000L) != null);
+    }
+
+    WazeMod.Snapshot wazeSnapshotFresh(long maxAge) {
+        if (wazeMod == null) return null;
+        WazeMod.Snapshot w = wazeMod.snapshot();
+        if (w == null || w.timestamp <= 0) return null;
+        return SystemClock.elapsedRealtime() - w.timestamp <= maxAge ? w : null;
+    }
+
     /** Tarjeta translúcida con un borde fino de luz. */
     private GradientDrawable glass(float r) {
         GradientDrawable d;
@@ -5628,7 +5711,7 @@ public class Main extends Activity {
     }
 
     /** Ancho del lienzo del inicio (720 en vertical; 1024 + lo que sobre en pantallas anchas). */
-    private float premW() { return vertical ? 720 : 1024 + ex; }
+    float premW() { return vertical ? 720 : 1024 + ex; }
 
     /** Medidas: cabecera arriba, el mapa a lo ancho (desde arriba con «Solo mapa») y la píldora abajo. */
     private void premiumMetrics() {
@@ -7522,11 +7605,43 @@ public class Main extends Activity {
         return MapWin.possible() && (MapWin.supported(this) || prefs.getBoolean("map_win_force", false));
     }
 
+    /** Host de Waze Mod detectado por la Data API (v14+), sin hard-codear paquetes. */
+    private String wazeHostPkg() {
+        if (wazeMod == null) return null;
+        java.util.List<ResolveInfo> hosts = WazeMod.discover(this);
+        if (hosts.isEmpty()) return null;
+        for (int i = 0; i < hosts.size(); i++) {
+            ResolveInfo r = hosts.get(i);
+            String p = r.serviceInfo != null ? r.serviceInfo.packageName : null;
+            if (p != null && installed(p)) return p;
+        }
+        return null;
+    }
+
+    /** Paquete al que se intenta abrir ventana: el elegido, o Waze Mod si la Data API lo detectó. */
+    private String winMapPkg() {
+        String chosen = winPkg();
+        if (chosen != null) return chosen;
+        return wazeOnHome() ? wazeHostPkg() : null;
+    }
+
+    /** Ventana libre del mapa principal: antes solo Cristal; ahora todos los temas cuando hay host. */
     private boolean winReady() {
-        if (!(premium && Prem.cristal())) return false;
-        if (winPkg() == null || !winOk() || board == null || root == null || !prefs.getBoolean("setup_done", false)) return false;
+        String p = winMapPkg();
+        if (p == null || !winOk() || board == null || root == null || !prefs.getBoolean("setup_done", false)) return false;
         if (getPackageName().endsWith(".debug") && prefs.getInt("sim_screen", 0) > 0) return false;
         return !(SDK >= 24 && isInMultiWindowMode());
+    }
+
+    /** Fallo de ventana o falta de soporte: Waze Mod sigue siendo el mapa vía mapa integrado + Data API. */
+    private void winFallback(String reason) {
+        winShown = false;
+        winWant = false;
+        winFocus(true);
+        winLook();
+        winFails++;
+        android.util.Log.i("TNL-Ventana", "sin ventana (" + reason + "): mapa integrado + Data API de Waze Mod");
+        if (homeWidgets != null) { homeWidgets.refreshNav(); homeWidgets.refreshVehicle(); }
     }
 
     /** Algo de TN Launcher está abierto encima del inicio. */
@@ -7553,7 +7668,7 @@ public class Main extends Activity {
             android.graphics.Rect r = winHole();
             if (r == null) {
                 if (board.getWidth() <= 0) { winSoon(300); return; }
-                winWant = false;   // no cabe una ventana en este tema y esta pantalla
+                winFallback("sin hueco");
                 if (winShown) winCover();
             } else if (!winShown) winOpen(r);
             else if (!r.equals(winSent)) winPut(r);
@@ -7573,8 +7688,8 @@ public class Main extends Activity {
     }
 
     private void winOpen(final android.graphics.Rect r) {
-        final String p = winPkg();
-        if (p == null) return;
+        final String p = winMapPkg();
+        if (p == null) { winFallback("sin host"); return; }
         boolean same = p.equals(winLast);
         if (!same) winSure = false;
         winLast = p;
@@ -7591,7 +7706,7 @@ public class Main extends Activity {
         winMark = before;
         String e = MapWin.open(this, p, r, winForm());
         android.util.Log.i("TNL-Ventana", "abrir " + p + " en " + r.toShortString() + (e == null ? "" : " ERROR " + e));
-        if (e != null) { winShown = false; winWant = false; winFocus(true); winLook(); toast("No se pudo abrir la app"); return; }
+        if (e != null) { winFallback(e); toast("No se pudo abrir la app"); return; }
         final int nth = ++winOpens;
         if (winTrying() || !prefs.getBoolean("map_win_ok", false)) h.postDelayed(new Runnable() { public void run() { if (nth == winOpens && winShown && winStarted) winProved(); } }, HaloWin.PROVED);
         h.postDelayed(new Runnable() { public void run() {
@@ -7939,11 +8054,11 @@ public class Main extends Activity {
 
     /** Al encender (o al despertar después de un buen rato): la app elegida, cuando terminen la bienvenida y la app de arranque. */
     private void winBoot(long delay) {
-        if (winPkg() == null || !winOk()) return;
+        if (winMapPkg() == null || !winOk()) return;
         if (welcome != null) delay = Math.max(delay, welcome.remaining() + 500);
         if (prefs.getString("boot_app", "").length() > 0 && SystemClock.elapsedRealtime() < 5 * 60000L) delay = Math.max(delay, 8000);
         h.postDelayed(new Runnable() { public void run() {
-            if (isFinishing() || !(premium && Prem.cristal())) return;
+            if (isFinishing() || !winReady()) return;
             winWant = true;
             winFails = 0;
             winSoon(0);
@@ -7952,14 +8067,19 @@ public class Main extends Activity {
 
     // ── dónde va ──
 
-    /** El lugar de la ventana en unidades del lienzo: lo que el panel y la barra de apps dejan libre. */
+    /** El lugar de la ventana en unidades del lienzo: hueco del mapa para todos los temas; Cristal conserva su geometría. */
     private android.graphics.RectF winArea() {
-        float[] p = crPlaces(crRight(), crHid);
-        if (vertical) return new android.graphics.RectF(0, 0, premW(), (crHid ? p[4] : p[1]) - CR_M);
-        boolean rt = crRight();
-        float l = !rt && !crHid ? crPX0 + crPW : !rt ? crEdgeL + crHW : crRailX + crRailW;
-        float r = rt && !crHid ? crPX1 : rt ? crEdgeR - crHW : premW();
-        return new android.graphics.RectF(l, 0, r, boardH);
+        if (premium && Prem.cristal()) {
+            float[] p = crPlaces(crRight(), crHid);
+            if (vertical) return new android.graphics.RectF(0, 0, premW(), (crHid ? p[4] : p[1]) - CR_M);
+            boolean rt = crRight();
+            float l = !rt && !crHid ? crPX0 + crPW : !rt ? crEdgeL + crHW : crRailX + crRailW;
+            float r = rt && !crHid ? crPX1 : rt ? crEdgeR - crHW : premW();
+            return new android.graphics.RectF(l, 0, r, boardH);
+        }
+        // Demás temas: el hueco libre que dejan las tarjetas de arriba y la barra de abajo.
+        float top = widgetTop();
+        return new android.graphics.RectF(16f, top, premW() - 16f, Math.max(top + 120f, boardH - (premPillH + 18f)));
     }
 
     /** El hueco en píxeles de la pantalla, sin las barras del sistema y con aire hacia lo que se toca. null si aún no hay medidas. */
@@ -8270,8 +8390,12 @@ public class Main extends Activity {
         prefs.edit().putString("map_home", pkg).apply();
         winLast = null;
         winFails = 0;
-        if (pkg.length() > 0 && !winOk()) { winHelp(); if (settingsView != null) showSettings(settingsCat); return; }
-        winWant = pkg.length() > 0;
+        if (pkg.length() > 0 && !winOk()) {
+            winWant = wazeOnHome();   // sin ventana, Waze Mod sigue activo en el mapa integrado + Data API
+            if (settingsView != null) showSettings(settingsCat);
+            return;
+        }
+        winWant = pkg.length() > 0 || wazeOnHome();
         rebuild();
         if (settingsView != null) showSettings(settingsCat);
         winSoon(200);
@@ -15843,7 +15967,7 @@ public class Main extends Activity {
     /** Como tv, pero sin pasar del tamaño de «XL»: para lo que no tiene a dónde crecer con «XXL» y «3XL» (horas del clima, hora en la franja). */
     private TextView tvx(String t, float size, int color, boolean medium) { return tv(t, size * fontUi() / FONT, color, medium); }
 
-    private TextView tv(String t, float size, int color, boolean medium) {
+    TextView tv(String t, float size, int color, boolean medium) {
         // 2.63: con los tamaños nuevos, lo que no quepa se achica solo (ver FitText), en el inicio, los Ajustes y el cajón
         return tvAt(t, size, color, medium, FONT > FONT_XL);
     }
@@ -15863,14 +15987,14 @@ public class Main extends Activity {
         return v;
     }
 
-    private GradientDrawable round(int color, float r) {
+    GradientDrawable round(int color, float r) {
         GradientDrawable d = new GradientDrawable();
         d.setColor(color);
         d.setCornerRadius(r * s);
         return d;
     }
 
-    private void place(ViewGroup parent, View v, float x, float y, float w, float hh) {
+    void place(ViewGroup parent, View v, float x, float y, float w, float hh) {
         if (v instanceof FitText) {   // 2.63: la caja medía lo justo para «XL»; con «XXL» y «3XL» crece a partes iguales arriba y abajo
             float more = Math.min(((FitText) v).tall() / s - hh, hh * 0.3f);
             if (more > 0) { y -= more / 2; hh += more; }
@@ -15919,7 +16043,7 @@ public class Main extends Activity {
         return f;
     }
 
-    private Bitmap asset(String path) {
+    Bitmap asset(String path) {
         Bitmap b = iconCache.get(path);
         if (b != null) return b;
         try {
@@ -15940,7 +16064,7 @@ public class Main extends Activity {
     // ───────────────────────── reloj, GPS, audio ─────────────────────────
 
     /** Pruebas: «hora-demo:22:00». */
-    private Date clockDemo;
+    Date clockDemo;
 
     private void updateClock() {
         updateIdleClock();
@@ -16224,8 +16348,8 @@ public class Main extends Activity {
         Sats.stop();
     }
 
-    private float lastKmh;
-    private boolean lastOk;
+    float lastKmh;
+    boolean lastOk;
 
     private void setGps(boolean ok, float kmh) {
         lastKmh = kmh;
@@ -16282,7 +16406,7 @@ public class Main extends Activity {
     static final int[] WARN_MPH = steps(15, 100);
     // 2.50 (#121): la alerta se puede quitar sola (y deja de pitar) tras 30 s o 1 min por encima; vuelve al bajar y pasarla otra vez
     static final int[] WARN_HIDE_S = {0, 30, 60};
-    private TextView speedWarnTv;
+    TextView speedWarnTv;
     private boolean speedWarnOn, speedWarnGone;
     private long speedWarnBeepAt, speedWarnSince;
 
@@ -16348,7 +16472,7 @@ public class Main extends Activity {
     // señal redonda del mapa (Faro y Sport Cockpit: en su velocímetro) y se pone roja al pasarte; el sonido es opcional:
     // un pitido al pasarte, o además uno repetido cada 5 s desde el margen elegido. Las alertas de vía (radares, pasos a
     // nivel, reductores, peajes, túneles) salen en un aviso arriba al centro, debajo del de la alerta de velocidad.
-    private TextView roadAlertTv, wazeAlertTv, wazeSpeedWarnTv;
+    TextView roadAlertTv, wazeAlertTv, wazeSpeedWarnTv;
     private boolean limitOver;
     private long limitBeepAt;
 
@@ -18708,14 +18832,14 @@ public class Main extends Activity {
         return "fyt".equals(hw) || ("auto".equals(hw) && Fyt.detect(this));
     }
 
-    private Fyt fyt;
+    Fyt fyt;
     private TextView carDataTv;
 
     /** Datos del carro de la FYT (batería y temperatura exterior): solo con la opción activada. */
     private void startFyt() {
         if (fyt != null || !fytOn() || !prefs.getBoolean("fyt_data", false)) return;
         try {
-            fyt = new Fyt(this, new Fyt.Listener() { public void onCarData() { updateCarData(); } });
+            fyt = new Fyt(this, new Fyt.Listener() { public void onCarData() { updateCarData(); if (homeWidgets != null) homeWidgets.refreshVehicle(); } });
             fyt.start();
         } catch (Throwable e) { Guard.log("FYT: " + e); fyt = null; }
     }
@@ -20522,7 +20646,10 @@ public class Main extends Activity {
             boolean on = i == 1;
             prefs.edit().putBoolean("waze_mod_on", on).apply();
             if (wazeMod != null) wazeMod.setEnabled(on);
+            winWant = on || winPkg() != null;
             if (on && wazeMod != null && wazeMod.state() == WazeMod.NEEDS_PERMISSION) wazeModDialog();
+            rebuild();
+            if (on) winSoon(200);
             showSettings(C_CONN);
         }});
         if (wOn) {

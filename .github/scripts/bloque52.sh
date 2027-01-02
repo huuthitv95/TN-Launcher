@@ -58,7 +58,7 @@ GEO=$!
 adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 25
 go idioma:es 6; go tema:oscuro 6; go inicio 4
 
-THEMES="tema-gratis:1 tema-premium:aurora tema-premium:cobalto tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium:mirage"
+THEMES="tema-gratis:1 tema-premium:aurora tema-premium:cobalto tema-premium:arco tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium:mirage tema-premium:cristal tema-premium:halo"
 nombre() { echo "$1" | sed 's/tema-gratis:1/clasico/; s/tema-premium://'; }
 todos() {  # captura todos los temas con el sufijo $1
   for t in $THEMES; do go "$t" 9; go inicio 5; shot "$1-$(nombre $t)"; vivo "$1 $t"; done

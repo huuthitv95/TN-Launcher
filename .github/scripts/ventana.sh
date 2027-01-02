@@ -1,8 +1,9 @@
 #!/bin/bash
 # Waze/Maps en el lugar del mapa (MapWin, 2.53) dentro de TN Launcher Prueba, en un emulador con ventanas libres encendidas:
 # se abre, se acomoda al mover el panel de Cristal, se esconde con los diálogos y los Ajustes, vuelve y cambia con el botón
-# redondo; en los demás temas no debe aparecer. Con Android 14 y 16 se repite con la ventana SIEMPRE encima, como en Samsung
-# (encima/Encima.java). $1 = API, $2 = carpeta de salida
+# redondo; desde 2.63 Waze Mod es el mapa principal en todos los temas y si la ventana libre no abre queda el mapa
+# integrado con la tarjeta de navegación de la Data API. Con Android 14 y 16 se repite con la ventana SIEMPRE encima,
+# como en Samsung (encima/Encima.java). $1 = API, $2 = carpeta de salida
 API=${1%%.*}; OUT=$2; mkdir -p "$OUT"   # 37.0 → 37
 P=com.tnlauncher.debug; A=$P/com.tnlauncher.Main; MAPS=com.google.android.apps.maps
 [ "$API" = 29 ] && MAPS=com.android.settings   # el Maps viejo de esa imagen se cierra por memoria
@@ -69,12 +70,13 @@ vivo cristal
 # vertical (pantalla girada)
 adb shell wm size ${TAMV:-720x1280}; sleep 8; paso v1-vertical; boton 5; paso v2-vertical-nuestro; hook ventana:info 3; boton 6; paso v3-vertical-app
 adb shell wm size ${TAM:-1280x720}; sleep 8; paso v4-horizontal
-# solo en Cristal: en los demás temas, ni ventana ni botón ni ajuste
+# desde 2.63: Waze Mod es el mapa principal en todos los temas; si la ventana libre no abre,
+# queda el mapa integrado con la tarjeta de navegación de la Data API. En ningún tema se desactiva el botón.
 for t in tema-gratis:1 tema-premium:aurora tema-premium:cards tema-premium:mirage; do
   n=$(echo $t | sed 's/tema-gratis:1/clasico/; s/tema-premium://')
   go $t 10; go inicio 3; paso t-$n; vivo $n
 done
-go ajustes:7 5; foto t-ajustes-sin-opcion 1; go inicio 3
+go ajustes:7 5; foto t-ajustes-opcion 1; go inicio 3
 go tema-premium:cristal 10; go inicio 5; paso t-cristal-otra-vez
 # se abre sola al volver a encender TN Launcher
 adb shell am force-stop $P; sleep 2; adb shell am start -n $A >/dev/null; sleep 16; paso z1-al-abrir

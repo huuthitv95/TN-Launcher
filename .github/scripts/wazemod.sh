@@ -9,7 +9,7 @@ ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 # adb en Git Bash espera la forma C:/... para rutas locales
 ROOT_WIN=$(cygpath -m "$ROOT")
 QA="$ROOT/.tmp-qa/runtime"
-APK=${1:-"$ROOT/app/build/outputs/apk/debug/TN-Launcher-2.56.0-prueba.apk"}
+APK=${1:-"$ROOT/app/build/outputs/apk/debug/TN-Launcher-2.63.0-prueba.apk"}
 REVIEW=${2:-}
 DEV=${TN_ADB_SERIAL:-emulator-5554}
 PKG=com.tnlauncher.debug
