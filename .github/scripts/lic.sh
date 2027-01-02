@@ -1,7 +1,7 @@
 #!/bin/bash
 # 2.27: desbloqueo de los temas de pago (Fase 3) en TN Launcher Prueba con «lic-prueba:1».
 # En API 23 se fija el ANDROID_ID (a1b2c3d4e5f60718 → ID P0ZQ-SX0M) y se prueba de punta a punta con el código
-# TNL-X3KM-H3GD que generó la Action «Licencia» (y luego con el archivo por USB).
+# TNL-2J0W-65FH que generó la Action «Licencia» (y luego con el archivo por USB).
 # Uso: lic.sh API APK CARPETA
 API=$1; APK=$2; OUT=$3; mkdir -p $OUT
 PKG=com.tnlauncher.debug
@@ -40,7 +40,7 @@ back
 go lic-usb 10; shot 05-usb-sin-archivo
 back
 if [ "$API" = 23 ]; then
-  go lic-codigo:TNL-X3KM-H3GD 15; shot 06-codigo-bueno
+  go lic-codigo:TNL-2J0W-65FH 15; shot 06-codigo-bueno
   back
   go ajustes:11 6; sc; sc; sc; sc; sc; shot 07-faro-desbloqueado
   go tema-premium:faro 6; go inicio 4; shot 08-faro-aplicado
@@ -48,7 +48,7 @@ if [ "$API" = 23 ]; then
   adb uninstall $PKG >/dev/null; inst
   adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 20
   go idioma:es 6; go lic-prueba:1 3
-  curl -sS -f -o /tmp/lic.txt https://raw.githubusercontent.com/huuthitv95/TN-Launcher/licencias/l/d6712d203ce2cee861b532b10263bfc6.txt && \
+  curl -sS -f -o /tmp/lic.txt https://raw.githubusercontent.com/huuthitv95/TN-Launcher/licencias/l/051f232fa34444a01ada31fbf5a7971b.txt && \
     adb push /tmp/lic.txt /sdcard/Download/tnlauncher-licencia.txt >/dev/null
   go lic-usb 12; shot 09-usb-bueno
   back
